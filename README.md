@@ -8,7 +8,7 @@ Reklara checks a small seller's Instagram ad against the rules the Turkish Adver
 
 **Case: A4: Martech & AI Tools** · Team **Softmax & Chill** · Meta × YTU Startup House Student Hackathon 2026
 
-[**Live app: reklara.com**](https://reklara.com) · [Pitch deck](docs/pitch/reklara-sunum.html) · [DM demo film](docs/media/Reklara-film-dm-sound.mp4) · [Model Usage](#model-usage)
+[**Live app: reklara.com**](https://reklara.com) · [Pitch deck (PPTX)](docs/pitch/Reklara-Sunum-v4.pptx) · [DM demo film](docs/media/Reklara-film-dm-sound.mp4) · [Model Usage](#model-usage)
 
 ![Reklara](web/og.png)
 
@@ -176,7 +176,7 @@ web/               the Reklara web app (plain files, no build step)
 scripts/           data pipeline (00–07), RAG build and eval, benchmarks, pricing model
 data/              regulation text, 4,507 parsed Board decisions, splits, RAG index
 docs/              design, evaluation and business docs; start with status.md
-  pitch/             the pitch deck (HTML) and speaker script
+  pitch/             the pitch deck (PPTX and HTML) and speaker script
 mockups/           Muse Image concept visuals
 tests/             pytest on CPU with a tiny random checkpoint
 ```
