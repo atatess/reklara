@@ -1,0 +1,336 @@
+{
+ "n": {
+  "decisions": 504,
+  "cleared": 36
+ },
+ "against_cleared": {
+  "genel": {
+   "n": {
+    "violations": 468,
+    "cleared": 36,
+    "other_rule": 0
+   },
+   "cleared": {
+    "A1 base": [
+     0.79,
+     0.706,
+     0.867
+    ],
+    "A5 V2": [
+     0.906,
+     0.869,
+     0.938
+    ]
+   },
+   "cleared_minus_base": {
+    "A5 V2": [
+     0.117,
+     0.051,
+     0.19
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     4,
+     36
+    ],
+    "A5 V2": [
+     5,
+     36
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     179,
+     468
+    ],
+    "A5 V2": [
+     379,
+     468
+    ]
+   }
+  },
+  "ortulu_reklam": {
+   "n": {
+    "violations": 18,
+    "cleared": 36,
+    "other_rule": 450
+   },
+   "cleared": {
+    "A1 base": [
+     0.998,
+     0.988,
+     1.0
+    ],
+    "A5 V2": [
+     0.991,
+     0.965,
+     1.0
+    ]
+   },
+   "cleared_minus_base": {
+    "A5 V2": [
+     -0.007,
+     -0.033,
+     0.009
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.874,
+     0.824,
+     0.922
+    ],
+    "A5 V2": [
+     0.991,
+     0.973,
+     1.0
+    ]
+   },
+   "other_rule_minus_base": {
+    "A5 V2": [
+     0.118,
+     0.069,
+     0.169
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     36
+    ],
+    "A5 V2": [
+     0,
+     36
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     7,
+     18
+    ],
+    "A5 V2": [
+     16,
+     18
+    ]
+   }
+  },
+  "indirim_fiyat": {
+   "n": {
+    "violations": 50,
+    "cleared": 36,
+    "other_rule": 418
+   },
+   "cleared": {
+    "A1 base": [
+     0.88,
+     0.798,
+     0.941
+    ],
+    "A5 V2": [
+     0.854,
+     0.764,
+     0.927
+    ]
+   },
+   "cleared_minus_base": {
+    "A5 V2": [
+     -0.026,
+     -0.079,
+     0.024
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.943,
+     0.901,
+     0.974
+    ],
+    "A5 V2": [
+     0.973,
+     0.948,
+     0.991
+    ]
+   },
+   "other_rule_minus_base": {
+    "A5 V2": [
+     0.031,
+     0.004,
+     0.059
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     2,
+     36
+    ],
+    "A5 V2": [
+     12,
+     36
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     23,
+     50
+    ],
+    "A5 V2": [
+     44,
+     50
+    ]
+   }
+  },
+  "ispat": {
+   "n": {
+    "violations": 203,
+    "cleared": 36,
+    "other_rule": 265
+   },
+   "cleared": {
+    "A1 base": [
+     0.77,
+     0.693,
+     0.84
+    ],
+    "A5 V2": [
+     0.762,
+     0.677,
+     0.843
+    ]
+   },
+   "cleared_minus_base": {
+    "A5 V2": [
+     -0.007,
+     -0.091,
+     0.083
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.56,
+     0.508,
+     0.612
+    ],
+    "A5 V2": [
+     0.897,
+     0.867,
+     0.924
+    ]
+   },
+   "other_rule_minus_base": {
+    "A5 V2": [
+     0.337,
+     0.281,
+     0.391
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     36
+    ],
+    "A5 V2": [
+     22,
+     36
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     28,
+     203
+    ],
+    "A5 V2": [
+     190,
+     203
+    ]
+   }
+  },
+  "sunum": {
+   "n": {
+    "violations": 63,
+    "cleared": 36,
+    "other_rule": 405
+   },
+   "cleared": {
+    "A1 base": [
+     0.633,
+     0.516,
+     0.742
+    ],
+    "A5 V2": [
+     0.56,
+     0.444,
+     0.675
+    ]
+   },
+   "cleared_minus_base": {
+    "A5 V2": [
+     -0.073,
+     -0.212,
+     0.071
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.568,
+     0.486,
+     0.646
+    ],
+    "A5 V2": [
+     0.904,
+     0.868,
+     0.935
+    ]
+   },
+   "other_rule_minus_base": {
+    "A5 V2": [
+     0.336,
+     0.244,
+     0.427
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     36
+    ],
+    "A5 V2": [
+     9,
+     36
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     6,
+     63
+    ],
+    "A5 V2": [
+     24,
+     63
+    ]
+   }
+  }
+ },
+ "general_by_kind": {
+  "A1 base": {
+   "served_rule_violations": [
+    0.705,
+    109
+   ],
+   "other_violations": [
+    0.815,
+    359
+   ]
+  },
+  "A5 V2": {
+   "served_rule_violations": [
+    0.797,
+    109
+   ],
+   "other_violations": [
+    0.939,
+    359
+   ]
+  }
+ }
+}

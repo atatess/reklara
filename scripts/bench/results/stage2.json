@@ -1,0 +1,303 @@
+{
+ "cap": 512,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "arms": {
+  "base": {
+   "rules": {
+    "ortulu_reklam": {
+     "n": [
+      16,
+      64
+     ],
+     "plain": [
+      0.717,
+      0.607,
+      0.827
+     ],
+     "think": [
+      0.836,
+      0.732,
+      0.925
+     ],
+     "diff": [
+      0.119,
+      0.022,
+      0.217
+     ],
+     "sign_flips": 21,
+     "think_tokens_mean": 435.8,
+     "cap_hits": 30
+    },
+    "indirim_fiyat": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.882,
+      0.804,
+      0.947
+     ],
+     "think": [
+      0.878,
+      0.8,
+      0.943
+     ],
+     "diff": [
+      -0.003,
+      -0.056,
+      0.05
+     ],
+     "sign_flips": 22,
+     "think_tokens_mean": 340.8,
+     "cap_hits": 19
+    },
+    "sunum": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.447,
+      0.323,
+      0.582
+     ],
+     "think": [
+      0.489,
+      0.359,
+      0.623
+     ],
+     "diff": [
+      0.042,
+      -0.085,
+      0.159
+     ],
+     "sign_flips": 6,
+     "think_tokens_mean": 417.5,
+     "cap_hits": 29
+    }
+   },
+   "timing": {
+    "ads": 5,
+    "checks": 15,
+    "check_p50": 41.937,
+    "check_p95": 52.686,
+    "ad_p50": 131.187,
+    "ad_p95": 143.165,
+    "prompt_tokens_mean": 0.0,
+    "peak_gb": 57.3,
+    "think_tokens_mean": 404.0,
+    "tokens_per_second": 9.8
+   },
+   "cap_hits": 78,
+   "early_ends": 0,
+   "no_margin": 0,
+   "think_tokens_mean": 398.0,
+   "think_tokens_p95": 518.0,
+   "answer_mass_mean": 1.0,
+   "first_tokens": {
+    "H": 178,
+    "EV": 62
+   },
+   "rows": 240
+  },
+  "v2": {
+   "rules": {
+    "ortulu_reklam": {
+     "n": [
+      16,
+      64
+     ],
+     "plain": [
+      0.968,
+      0.928,
+      0.994
+     ],
+     "think": [
+      0.975,
+      0.94,
+      0.996
+     ],
+     "diff": [
+      0.007,
+      -0.024,
+      0.041
+     ],
+     "sign_flips": 9,
+     "think_tokens_mean": 310.1,
+     "cap_hits": 10
+    },
+    "indirim_fiyat": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.931,
+      0.87,
+      0.978
+     ],
+     "think": [
+      0.921,
+      0.862,
+      0.97
+     ],
+     "diff": [
+      -0.01,
+      -0.048,
+      0.024
+     ],
+     "sign_flips": 9,
+     "think_tokens_mean": 306.3,
+     "cap_hits": 18
+    },
+    "sunum": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.845,
+      0.75,
+      0.925
+     ],
+     "think": [
+      0.797,
+      0.69,
+      0.894
+     ],
+     "diff": [
+      -0.048,
+      -0.1,
+      -0.006
+     ],
+     "sign_flips": 18,
+     "think_tokens_mean": 358.1,
+     "cap_hits": 25
+    }
+   },
+   "timing": {
+    "ads": 5,
+    "checks": 15,
+    "check_p50": 45.497,
+    "check_p95": 90.063,
+    "ad_p50": 161.686,
+    "ad_p95": 182.179,
+    "prompt_tokens_mean": 0.0,
+    "peak_gb": 67.7,
+    "think_tokens_mean": 299.7,
+    "tokens_per_second": 5.7
+   },
+   "cap_hits": 53,
+   "early_ends": 0,
+   "no_margin": 0,
+   "think_tokens_mean": 324.9,
+   "think_tokens_p95": 518.0,
+   "answer_mass_mean": 1.0,
+   "first_tokens": {
+    "H": 174,
+    "EV": 66
+   },
+   "rows": 240
+  },
+  "v1": {
+   "rules": {
+    "ortulu_reklam": {
+     "n": [
+      16,
+      64
+     ],
+     "plain": [
+      0.95,
+      0.88,
+      0.996
+     ],
+     "think": [
+      0.966,
+      0.925,
+      0.993
+     ],
+     "diff": [
+      0.016,
+      -0.038,
+      0.086
+     ],
+     "sign_flips": 8,
+     "think_tokens_mean": 280.6,
+     "cap_hits": 13
+    },
+    "indirim_fiyat": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.948,
+      0.896,
+      0.987
+     ],
+     "think": [
+      0.887,
+      0.807,
+      0.95
+     ],
+     "diff": [
+      -0.061,
+      -0.11,
+      -0.022
+     ],
+     "sign_flips": 7,
+     "think_tokens_mean": 292.4,
+     "cap_hits": 13
+    },
+    "sunum": {
+     "n": [
+      40,
+      40
+     ],
+     "plain": [
+      0.835,
+      0.741,
+      0.918
+     ],
+     "think": [
+      0.825,
+      0.727,
+      0.911
+     ],
+     "diff": [
+      -0.01,
+      -0.053,
+      0.034
+     ],
+     "sign_flips": 9,
+     "think_tokens_mean": 337.9,
+     "cap_hits": 21
+    }
+   },
+   "timing": {
+    "ads": 5,
+    "checks": 15,
+    "check_p50": 35.069,
+    "check_p95": 90.755,
+    "ad_p50": 123.366,
+    "ad_p95": 155.7,
+    "prompt_tokens_mean": 0.0,
+    "peak_gb": 70.7,
+    "think_tokens_mean": 250.1,
+    "tokens_per_second": 5.6
+   },
+   "cap_hits": 47,
+   "early_ends": 0,
+   "no_margin": 0,
+   "think_tokens_mean": 303.6,
+   "think_tokens_p95": 518.0,
+   "answer_mass_mean": 1.0,
+   "first_tokens": {
+    "H": 170,
+    "EV": 70
+   },
+   "rows": 240
+  }
+ }
+}

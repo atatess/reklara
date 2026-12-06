@@ -1,0 +1,69 @@
+{
+  "version": "board-citations-v3",
+  "status": "candidate, train split only; not used for any training run",
+  "splits": {
+    "train": {
+      "rows": 53489,
+      "sha256": "419be5e756384e407b8764b807a748bc15784308138362fdc9664b4b73eaca43"
+    },
+    "calib": {
+      "rows": 3024,
+      "sha256": "85f31cd1698a7b84a046413243619ddfa4227151ae3e35f1686729ea4525bbb6"
+    },
+    "test": {
+      "rows": 3721,
+      "sha256": "eac8f083cfd264ef7bc9db34c23e448b28113510e58b1036f2502a520a6319d0"
+    }
+  },
+  "old_cases_sha256": "8d9b316c4af548085f382012810b7f5f892ec1614f0acf3a03499ad0faec0c3b",
+  "old_rows": 38943,
+  "old_case_drops": {
+    "advertiser_in_calib_or_test": 1782,
+    "duplicate": 2,
+    "findings_leak": 1031,
+    "meeting_out_of_range": 515,
+    "no_findings": 32,
+    "no_respondent": 3,
+    "no_verdict": 133,
+    "pdf_word_order": 4,
+    "procedural_clear": 26,
+    "superseded_by_later_decision": 14
+  },
+  "old_row_drops": {
+    "advertiser_cap": 850,
+    "rule_without_old_rows": 7914,
+    "under_cited_negative": 64
+  },
+  "overlap_with_calib_test": {
+    "advertiser": 0,
+    "case_id": 0,
+    "findings_text": 0,
+    "not_train": 0
+  },
+  "unique_cases_by_rule_and_label": {
+    "genel": {
+      "0": 780,
+      "1": 9656
+    },
+    "ortulu_reklam": {
+      "0": 9672,
+      "1": 440
+    },
+    "indirim_fiyat": {
+      "0": 9272,
+      "1": 858
+    },
+    "ispat": {
+      "0": 1433,
+      "1": 971
+    },
+    "sunum": {
+      "0": 9593,
+      "1": 493
+    },
+    "haksiz_uygulama": {
+      "0": 8825,
+      "1": 1306
+    }
+  }
+}

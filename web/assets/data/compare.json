@@ -1,0 +1,44 @@
+{
+ "board": {
+  "violations": {
+   "plain": [
+    85,
+    100
+   ],
+   "reklara_fix": [
+    32,
+    100
+   ],
+   "reklara_ask": 68
+  },
+  "cleared": {
+   "plain": [
+    53,
+    62
+   ],
+   "reklara_fix": [
+    5,
+    62
+   ],
+   "reklara_ask": 57
+  }
+ },
+ "drafts": {
+  "n": 15,
+  "plain_still_flags": 14,
+  "reklara_fix": 0,
+  "reklara_ask": 3,
+  "reklara_cleared": 12
+ },
+ "speed": {
+  "median_s": 10,
+  "p95_s": 17,
+  "posts": 137
+ },
+ "plain_answer": {
+  "draft": "d03_before",
+  "chars": 3586,
+  "text": "Bu paylaşım içeriği bakımından yasaklı bir reklam değil, **ancak şu haliyle yayınlarsanız Reklam Kurulu ve Sosyal Medya Reklam Kuralları'na (Influencer Rehberi) tam uygun olmaz.** 3 noktayı düzeltmeniz gerekiyor:\n\n### 1. \"REKLAM\" beyanı formatı eksik\n\nYazdığınızda \"Tanım: Kullanıcı beyanı: Bu paylaşım @ornek.sabunevi ile ticari ilişki kapsamında yapılıyor (ücretli iş birliği)\" demişsiniz. Bu, Instagram'da geçerli bir beyan biçimi değildir.\n\n2022'den bu yana geçerli olan kurala göre:\n\n1.  **#reklam / REKLAM kelimesi gönderinin en başında, açıklamanın içinde olmalı.** Hashtag'lerin arasına, yoruma, hikaye kaybolan bir yere, profil biyografisine veya sadece \"iş birliği\" etiketine saklanamaz.\n2.  **Instagram'ın \"Marka Ortaklığı\" etiketi (Paid Partnership Label) açılmalı.** @ornek.sabunevi de onaylamalı.\n3.  Görselin üzerinde de yazı varsa, REKLAM ibaresinin görselde küçük / arkada kalması da ceza sebebi.\n\n**Doğru format şöyle olmalı:**\n\n> REKLAM / #reklam\n> \n> Sabah rutinimin yeni yıldızı 🌿 @ornek.sabunevi'nin lavantalı sabunu...\n> \n> #ciltbakımı #doğalsabun\n\nSizin metninizde paylaşım metninin kendisi \"Sabah rutinim...\" diye başlıyor, REKLAM başlığı metnin dışında kalıyor. Yayınlayacağınız gerçek caption'da REKLAM en üstte olmalı.\n\n### 2. Sağlık / etkinlik iddiası riski\n\n> \"cildimi yumuşacık yaptı. Kokusu da harika, mutlaka deneyin!\"\n\nBu ifade, kozmetik için **kişisel deneyim** olarak kabul edilebilir, bu yüzden tolere edilebilir. Ancak sınır şudur:\n\n* \"Cildimi yumuşacık yaptı\" = kişisel ve öznel, sorun değil.\n* \"Cildi yeniler, sivilceleri geçirir, egzamayı iyileştirir, hücreleri onarır\" gibi **tıbbi, tedavi edici veya kanıtlanmamış üstünlük iddiaları** sorun. Kozmetik ürünler ilaç gibi gösterilemez.\n* \"Mutlaka deneyin\" ifadesinde bir sakıncası yok, ancak \"herkes için uygundur / alerji yapmaz\" gibi mutlak garantiler vermeyin.\n\nVarsa elinizde markadan ürünün içeriği, sorumlu kişi bilgisi (Türkiye'de kozmetik sorumlu kişisi ve Ürün Takip Sistemi kaydı) ve güvenlik bilgi formu bulunmalı. Bir takipçi şikayet ederse Reklam Kurulu sizden ve markadan bu kanıtı ister. Sözleşmenizde markanın bu iddiaları onayladığına dair yazı olması sizi korur.\n\n### 3. Görsel ve reklamın ayırt edilebilirliği\n\nEklediğiniz görselde sabun ürünü görünmüyor; sadece kahverengi daire, beyaz oval ve boş beyaz dikdörtgen var. Bu iki açıdan sorun:\n\n1.  Tüketici, neyin reklam edildiğini görselden anlayamıyor. Reklamın açık ve anlaşılır olması gerekir.\n2.  Boş bir görselle ürün tanıtımı yapılması \"yanıltıcı reklam\" sınırına girebilir, çünkü tüketici ürünle ilgili görsel beklendiğinde tamamen alakasız bir görsel görüyor.\n\nYa ürünü gösteren gerçek bir fotoğraf/video kullanın ya da görselin üzerine REKLAM yazısını net şekilde ekleyin. Tüketicinin ilk bakışta bunun bir reklam olduğunu anlaması şart.\n\n### Diğer kontroller\n\n* **Yayın tarihi:** 2026-12-05 - Bugün. Tarih sorun değil.\n* **Mecra:** Instagram gönderisi olduğu için yukarıdaki etiket + marka ortaklığı zorunludur. Hikaye olsaydı 3 saniye ekran görüntüsü kuralı da eklenirdi.\n* **Hedef kitle:** Çocuklara yönelik değil, cilt bakımı yetişkin konusu, sorun yok.\n* **Sorumluluk:** Reklamveren (@ornek.sabunevi) ile siz birlikte sorumlusunuz. Sözleşme, fatura ve vergi kesintisi (ücretli iş birliği) belgelerinizi saklamalısınız.\n\n**Özet:** Haliyle değil, REKLAM ibaresini caption'ın en başına taşıyıp Instagram marka ortaklığı etiketini açarak, iddiaları kişisel deneyim sınırında tutup görsele ürün / REKLAM metni ekleyerek yayınlarsanız yasal ve kurallara uygun olur.\n\nİsterseniz düzeltilmiş caption'ınızı yazayım mı?",
+  "after_chars": 4763
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "norag (MET-45)": {
+  "drafts": {
+   "pairs_right": "30/31",
+   "auroc_ortulu_reklam": 0.992063492063492,
+   "auroc_indirim_fiyat": 0.989247311827957,
+   "caught": "29/31",
+   "fixed_flagged": "1/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.5614035087719299,
+    "vs_cleared": 0.5614035087719299,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.8868055555555556,
+    "vs_cleared": 0.8833333333333333,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7345238095238096,
+    "vs_cleared": 0.6527777777777778,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6244642857142857,
+    "vs_cleared": 0.6296666666666667,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5674486803519061,
+    "vs_cleared": 0.5893939393939395,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "12/30",
+    "served_violation_flagged": "35/76",
+    "genel_yes_on_cleared": "6/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00055,
+  "median_s": 3.85,
+  "cached_share": 0.54
+ },
+ "tfidf-rag (MET-45)": {
+  "drafts": {
+   "pairs_right": "31/31",
+   "auroc_ortulu_reklam": 0.9936507936507937,
+   "auroc_indirim_fiyat": 0.9989247311827957,
+   "caught": "29/31",
+   "fixed_flagged": "2/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.6421052631578947,
+    "vs_cleared": 0.6421052631578947,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.8319444444444446,
+    "vs_cleared": 0.8395833333333333,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7073412698412698,
+    "vs_cleared": 0.6699074074074074,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6714285714285714,
+    "vs_cleared": 0.673,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5683651026392962,
+    "vs_cleared": 0.5806818181818182,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "11/30",
+    "served_violation_flagged": "38/76",
+    "genel_yes_on_cleared": "12/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00079,
+  "median_s": 3.9,
+  "cached_share": 0.27,
+  "vs_norag_bootstrap": {
+   "genel": [
+    0.02,
+    0.081,
+    0.146
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.185,
+    -0.039,
+    0.087
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.033,
+    0.016,
+    0.068
+   ],
+   "sunum vs cleared": [
+    -0.068,
+    -0.008,
+    0.052
+   ],
+   "ispat vs cleared": [
+    -0.022,
+    0.043,
+    0.11
+   ]
+  }
+ },
+ "law-reg": {
+  "drafts": {
+   "pairs_right": "30/31",
+   "auroc_ortulu_reklam": 0.926984126984127,
+   "auroc_indirim_fiyat": 1.0,
+   "caught": "28/31",
+   "fixed_flagged": "2/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.5855263157894737,
+    "vs_cleared": 0.5855263157894737,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9583333333333333,
+    "vs_cleared": 0.9666666666666667,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7474206349206349,
+    "vs_cleared": 0.7124999999999999,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6192857142857143,
+    "vs_cleared": 0.6033333333333333,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5866935483870968,
+    "vs_cleared": 0.6200757575757576,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "12/30",
+    "served_violation_flagged": "34/76",
+    "genel_yes_on_cleared": "7/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00089,
+  "median_s": 3.8,
+  "cached_share": 0.72,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.037,
+    0.024,
+    0.085
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.005,
+    0.078,
+    0.201
+   ],
+   "indirim_fiyat vs cleared": [
+    0.02,
+    0.06,
+    0.102
+   ],
+   "sunum vs cleared": [
+    -0.045,
+    0.034,
+    0.106
+   ],
+   "ispat vs cleared": [
+    -0.103,
+    -0.028,
+    0.044
+   ]
+  }
+ },
+ "law-full": {
+  "drafts": {
+   "pairs_right": "31/31",
+   "auroc_ortulu_reklam": 0.9936507936507937,
+   "auroc_indirim_fiyat": 1.0,
+   "caught": "28/31",
+   "fixed_flagged": "0/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.5820175438596492,
+    "vs_cleared": 0.5820175438596492,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9607638888888889,
+    "vs_cleared": 0.9520833333333334,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.694047619047619,
+    "vs_cleared": 0.6625000000000001,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6467857142857143,
+    "vs_cleared": 0.6483333333333334,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5474706744868035,
+    "vs_cleared": 0.5393939393939393,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "11/30",
+    "served_violation_flagged": "33/76",
+    "genel_yes_on_cleared": "6/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00139,
+  "median_s": 4.0,
+  "cached_share": 0.77,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.038,
+    0.023,
+    0.081
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.018,
+    0.064,
+    0.183
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.048,
+    0.009,
+    0.067
+   ],
+   "sunum vs cleared": [
+    -0.13,
+    -0.05,
+    0.031
+   ],
+   "ispat vs cleared": [
+    -0.034,
+    0.018,
+    0.072
+   ]
+  }
+ },
+ "law-full+post5": {
+  "drafts": {
+   "pairs_right": "31/31",
+   "auroc_ortulu_reklam": 0.9968253968253968,
+   "auroc_indirim_fiyat": 0.9956989247311828,
+   "caught": "30/31",
+   "fixed_flagged": "2/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.6967105263157894,
+    "vs_cleared": 0.6967105263157894,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9430555555555555,
+    "vs_cleared": 0.9583333333333334,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7636904761904761,
+    "vs_cleared": 0.7472222222222222,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.7117857142857144,
+    "vs_cleared": 0.7273333333333333,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5800953079178885,
+    "vs_cleared": 0.6530303030303031,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "9/30",
+    "served_violation_flagged": "39/76",
+    "genel_yes_on_cleared": "11/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00122,
+  "median_s": 3.92,
+  "cached_share": 0.82,
+  "vs_norag_bootstrap": {
+   "genel": [
+    0.057,
+    0.136,
+    0.214
+   ],
+   "ortulu_reklam vs cleared": [
+    0.001,
+    0.07,
+    0.178
+   ],
+   "indirim_fiyat vs cleared": [
+    0.045,
+    0.095,
+    0.146
+   ],
+   "sunum vs cleared": [
+    -0.019,
+    0.064,
+    0.153
+   ],
+   "ispat vs cleared": [
+    0.017,
+    0.096,
+    0.176
+   ]
+  }
+ },
+ "law-full+claims": {
+  "drafts": {
+   "pairs_right": "30/31",
+   "auroc_ortulu_reklam": 0.9603174603174603,
+   "auroc_indirim_fiyat": 1.0,
+   "caught": "28/31",
+   "fixed_flagged": "0/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.6348684210526315,
+    "vs_cleared": 0.6348684210526315,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.961111111111111,
+    "vs_cleared": 0.9708333333333333,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7482142857142857,
+    "vs_cleared": 0.7083333333333333,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6403571428571428,
+    "vs_cleared": 0.627,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5555351906158358,
+    "vs_cleared": 0.5647727272727273,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "14/30",
+    "served_violation_flagged": "41/76",
+    "genel_yes_on_cleared": "17/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00115,
+  "median_s": 4.04,
+  "cached_share": 0.84,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.007,
+    0.072,
+    0.155
+   ],
+   "ortulu_reklam vs cleared": [
+    0.003,
+    0.083,
+    0.198
+   ],
+   "indirim_fiyat vs cleared": [
+    0.009,
+    0.054,
+    0.107
+   ],
+   "sunum vs cleared": [
+    -0.126,
+    -0.023,
+    0.072
+   ],
+   "ispat vs cleared": [
+    -0.084,
+    -0.003,
+    0.077
+   ]
+  }
+ },
+ "law-full+claims+compliant": {
+  "drafts": {
+   "pairs_right": "30/31",
+   "auroc_ortulu_reklam": 0.9603174603174603,
+   "auroc_indirim_fiyat": 0.9913978494623656,
+   "caught": "27/31",
+   "fixed_flagged": "0/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.6048245614035088,
+    "vs_cleared": 0.6048245614035088,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9510416666666667,
+    "vs_cleared": 0.9510416666666667,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7807539682539681,
+    "vs_cleared": 0.7240740740740741,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6753571428571429,
+    "vs_cleared": 0.6666666666666666,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5458211143695014,
+    "vs_cleared": 0.5352272727272728,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "14/30",
+    "served_violation_flagged": "38/76",
+    "genel_yes_on_cleared": "15/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00099,
+  "median_s": 4.01,
+  "cached_share": 0.88,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.04,
+    0.044,
+    0.128
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.016,
+    0.065,
+    0.178
+   ],
+   "indirim_fiyat vs cleared": [
+    0.012,
+    0.071,
+    0.131
+   ],
+   "sunum vs cleared": [
+    -0.147,
+    -0.052,
+    0.037
+   ],
+   "ispat vs cleared": [
+    -0.046,
+    0.037,
+    0.117
+   ]
+  }
+ },
+ "cards+post5": {
+  "drafts": {
+   "pairs_right": "31/31",
+   "auroc_ortulu_reklam": 1.0,
+   "auroc_indirim_fiyat": 1.0,
+   "caught": "29/31",
+   "fixed_flagged": "0/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.7017543859649122,
+    "vs_cleared": 0.7017543859649122,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9590277777777777,
+    "vs_cleared": 0.9635416666666667,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7575396825396825,
+    "vs_cleared": 0.7050925925925926,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6919642857142857,
+    "vs_cleared": 0.6983333333333334,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5518695014662756,
+    "vs_cleared": 0.5624999999999999,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "10/30",
+    "served_violation_flagged": "36/76",
+    "genel_yes_on_cleared": "11/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00071,
+  "median_s": 3.47,
+  "cached_share": 0.33,
+  "vs_norag_bootstrap": {
+   "genel": [
+    0.065,
+    0.141,
+    0.216
+   ],
+   "ortulu_reklam vs cleared": [
+    0.014,
+    0.078,
+    0.159
+   ],
+   "indirim_fiyat vs cleared": [
+    0.003,
+    0.053,
+    0.103
+   ],
+   "sunum vs cleared": [
+    -0.103,
+    -0.023,
+    0.047
+   ],
+   "ispat vs cleared": [
+    0.005,
+    0.068,
+    0.134
+   ]
+  }
+ },
+ "law-full+post5+compliant": {
+  "drafts": {
+   "pairs_right": "31/31",
+   "auroc_ortulu_reklam": 1.0,
+   "auroc_indirim_fiyat": 0.9967741935483873,
+   "caught": "30/31",
+   "fixed_flagged": "0/31",
+   "clean_flagged": "0/20",
+   "n": 82
+  },
+  "board": {
+   "genel": {
+    "all": 0.6712719298245615,
+    "vs_cleared": 0.6712719298245615,
+    "n": 106,
+    "pos": 76
+   },
+   "ortulu_reklam": {
+    "all": 0.9239583333333333,
+    "vs_cleared": 0.9343750000000002,
+    "n": 106,
+    "pos": 16
+   },
+   "indirim_fiyat": {
+    "all": 0.7406746031746032,
+    "vs_cleared": 0.7092592592592593,
+    "n": 106,
+    "pos": 36
+   },
+   "ispat": {
+    "all": 0.6719642857142858,
+    "vs_cleared": 0.7063333333333334,
+    "n": 106,
+    "pos": 50
+   },
+   "sunum": {
+    "all": 0.5146627565982405,
+    "vs_cleared": 0.5314393939393939,
+    "n": 106,
+    "pos": 44
+   },
+   "own_yes": {
+    "cleared_flagged": "9/30",
+    "served_violation_flagged": "36/76",
+    "genel_yes_on_cleared": "9/30"
+   },
+   "n": 106
+  },
+  "cost_per_call": 0.00078,
+  "median_s": 3.69,
+  "cached_share": 0.93,
+  "vs_norag_bootstrap": {
+   "genel": [
+    0.035,
+    0.11,
+    0.186
+   ],
+   "ortulu_reklam vs cleared": [
+    0.006,
+    0.048,
+    0.113
+   ],
+   "indirim_fiyat vs cleared": [
+    0.008,
+    0.056,
+    0.11
+   ],
+   "sunum vs cleared": [
+    -0.147,
+    -0.056,
+    0.029
+   ],
+   "ispat vs cleared": [
+    0.005,
+    0.075,
+    0.148
+   ]
+  }
+ }
+}

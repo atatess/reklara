@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reklara</title>
+<meta name="description" content="Instagram gönderini paylaşmadan önce kontrol et. Reklara, düzeltilecek yerleri işaretler ve ilgili reklam kuralını gösterir.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2f0e8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/app.css">
+<link rel="modulepreload" href="/assets/js/vendor-preact-htm.js">
+<noscript><style>.boot { display: none; }</style></noscript>
+</head>
+<body class="app">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<div id="app">
+  <div class="boot" role="status">
+    <span class="logo">Reklara</span>
+    <span class="pulse" aria-hidden="true"></span>
+    <span class="sr-only">Yükleniyor</span>
+  </div>
+</div>
+<noscript>
+  <div class="noscript">
+    <p class="logo">Reklara</p>
+    <h1>Bu sayfa için JavaScript gerekli</h1>
+    <p>Tarayıcında JavaScript kapalı görünüyor. Açıp sayfayı yenileyebilir ya da görselini ve açıklamanı Instagram’dan @reklara.demo hesabına mesajla gönderebilirsin.</p>
+    <p><a class="btn" href="/">Ana sayfaya dön</a></p>
+  </div>
+</noscript>
+<script>
+// A script that fails to load must not leave a blank page.
+window.addEventListener('error', function (e) {
+  if (document.documentElement.classList.contains('app-ready')) return;
+  var box = document.getElementById('app');
+  if (!box || box.querySelector('.bootfail')) return;
+  box.innerHTML = '<div class="noscript bootfail"><p class="logo">Reklara</p><h1>Bizim tarafta bir aksilik oldu</h1>' +
+    '<p>Sayfa açılamadı. Biraz sonra yeniden dene.</p><p><a class="btn" href="">Yeniden dene</a></p></div>';
+  if (location.search.indexOf('debug') > -1) box.insertAdjacentText('beforeend', String(e.message || (e.target && e.target.src) || e));
+}, true);
+window.addEventListener('unhandledrejection', function (e) {
+  if (location.search.indexOf('debug') > -1) document.body.insertAdjacentText('beforeend', ' REJECTION: ' + (e.reason && (e.reason.stack || e.reason.message) || e.reason));
+});
+</script>
+<script>
+// The designed "Bağlantı yok" page replaces the browser's own error when a page cannot load.
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+}
+</script>
+<script type="module" src="/assets/js/app/main.js"></script>
+</body>
+</html>

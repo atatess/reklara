@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bizim tarafta bir aksilik oldu | Reklara</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2f0e8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<div class="oops">
+  <header class="oops__top"><a class="logo" href="/" aria-label="Reklara, ana sayfa">Reklara</a></header>
+  <main class="oops__mid" id="icerik" tabindex="-1">
+    <div class="oops__card">
+      <span class="oops__tape" aria-hidden="true"></span>
+      <p class="oops__code num" aria-hidden="true">5<s>00</s></p>
+      <p class="oops__hand" aria-hidden="true">hata bizde, sende değil</p>
+      <h1>Bizim tarafta bir aksilik oldu</h1>
+      <p class="oops__body">Kontrolü biraz sonra yeniden dene.</p>
+      <div class="oops__actions">
+        <a class="btn" href="" data-retry>Yeniden dene</a>
+        <a class="btn btn--paper" href="/">Ana sayfaya dön</a>
+      </div>
+      <p class="oops__fine">Kontrol geçmişin bu tarayıcıda durur. Önceki kontrollerine <a class="link" href="/gecmis">Geçmiş</a> sayfasından bakabilirsin.</p>
+    </div>
+  </main>
+  <footer class="oops__bottom footline">Bu bir ön kontroldür, hukuki görüş değildir.</footer>
+</div>
+<script>
+document.querySelector('[data-retry]').addEventListener('click', function (e) { e.preventDefault(); location.reload(); });
+</script>
+</body>
+</html>

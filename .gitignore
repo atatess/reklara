@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Model weights and caches
+.hf_cache/
+*.safetensors
+*.gguf
+*.bin
+adapter*/
+
+# Source PDFs (rebuild with scripts/01_fetch_and_parse.py)
+*.pdf
+
+# Build outputs (rebuild with scripts/03_make_notebook.py)
+dist/
+
+# Runs: only the archived G4 result is tracked
+runs/*
+!runs/full/
+!runs/native-context/
+!runs/visual-pilot/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Duplicate archives of tracked results
+runs/**/*.zip
+
+# Candidate train split (over 100 MB) and its old-bulletin input: rebuild with
+# scripts/08_build_train_candidate.py. Only the manifest is tracked.
+data/dataset-v3-candidate/*.jsonl
+data/raw/old_cases.jsonl
+data/dataset-v3/*.jsonl
+
+# Retrieval index embeddings (rebuilt from data/rag/facts_*.jsonl)
+data/rag/cache/

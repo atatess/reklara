@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bağlantı yok | Reklara</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2f0e8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<div class="oops">
+  <header class="oops__top"><a class="logo" href="/" aria-label="Reklara, ana sayfa">Reklara</a></header>
+  <main class="oops__mid" id="icerik" tabindex="-1">
+    <div class="oops__card">
+      <span class="oops__tape" aria-hidden="true"></span>
+      <svg class="oops__wire draw is-in" viewBox="0 0 320 120" width="320" height="120" aria-hidden="true">
+        <path d="M8 76c30-34 58 30 92 0s44-30 60-8"/>
+        <path d="M196 60c18-22 44 26 70 2s34-14 46-4"/>
+        <path class="oops__cut" d="M166 34l14 22-12 6 14 24"/>
+      </svg>
+      <p class="oops__hand oops__hand--flow" aria-hidden="true">hat burada kopmuş</p>
+      <h1 data-title>Bağlantı yok</h1>
+      <p class="oops__body" data-body>İnternete yeniden bağlanınca kontrolü tekrar dene.</p>
+      <div class="oops__actions">
+        <a class="btn" href="/kontrol" data-retry>Yeniden dene</a>
+      </div>
+      <p class="oops__fine"><span class="oops__status" data-status role="status"><i></i><span>Çevrimdışısın</span></span></p>
+    </div>
+  </main>
+  <footer class="oops__bottom footline">Bu bir ön kontroldür, hukuki görüş değildir.</footer>
+</div>
+<script>
+(function () {
+  var status = document.querySelector('[data-status]'), retry = document.querySelector('[data-retry]');
+  // Shown by the service worker in place of the page that could not load: "try again" means that page.
+  var here = location.pathname === '/cevrimdisi' ? null : location.href;
+  var title = document.querySelector('[data-title]'), body = document.querySelector('[data-body]');
+  var card = document.querySelector('.oops__card');
+  // The page says one thing at a time: the heading follows the connection.
+  function paint(event) {
+    var on = navigator.onLine;
+    // A failed navigation also reaches this page when the device has a network but the site is down.
+    var restored = on && (!here || (event && event.type === 'online'));
+    status.classList.toggle('is-on', on);
+    card.classList.toggle('is-back', Boolean(restored));
+    status.lastElementChild.textContent = on ? 'Çevrimiçisin' : 'Çevrimdışısın';
+    title.textContent = restored ? 'Bağlantı geri geldi' : on ? 'Sayfa yüklenemedi' : 'Bağlantı yok';
+    body.textContent = restored ? 'Kaldığın yerden devam edebilirsin.' : on
+      ? 'Reklara’ya şu anda ulaşılamıyor. Biraz sonra tekrar dene.' : 'İnternete yeniden bağlanınca kontrolü tekrar dene.';
+    retry.textContent = on ? 'Sayfayı yeniden aç' : 'Yeniden dene';
+  }
+  retry.addEventListener('click', function (e) { if (here) { e.preventDefault(); location.reload(); } });
+  window.addEventListener('online', paint);
+  window.addEventListener('offline', paint);
+  paint();
+})();
+</script>
+</body>
+</html>

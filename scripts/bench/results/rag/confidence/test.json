@@ -1,0 +1,72 @@
+{
+ "genel": {
+  "n": 162,
+  "violation_rate": 0.6172839506172839,
+  "auroc": 0.6150806451612904,
+  "brier": 0.23675505296296295,
+  "ece": 0.0963777777777779,
+  "accuracy@0.5": 0.6172839506172839,
+  "violations_caught": 0.09,
+  "violations_missed": 0.01,
+  "compliant_held": 0.04838709677419355,
+  "sent_to_review": 0.8950617283950617,
+  "brier_stated": 0.4020432098765432,
+  "ece_stated": 0.3876543209876543
+ },
+ "ortulu_reklam": {
+  "n": 162,
+  "violation_rate": 0.24691358024691357,
+  "auroc": 0.9320696721311476,
+  "brier": 0.1267228735185185,
+  "ece": 0.12883148148148146,
+  "accuracy@0.5": 0.7530864197530864,
+  "violations_caught": 0.575,
+  "violations_missed": 0.05,
+  "compliant_held": 0.02459016393442623,
+  "sent_to_review": 0.19753086419753085,
+  "brier_stated": 0.10313641975308643,
+  "ece_stated": 0.11043209876543209
+ },
+ "indirim_fiyat": {
+  "n": 162,
+  "violation_rate": 0.24691358024691357,
+  "auroc": 0.8127049180327869,
+  "brier": 0.15439669074074075,
+  "ece": 0.13358641975308644,
+  "accuracy@0.5": 0.8148148148148148,
+  "violations_caught": 0.0,
+  "violations_missed": 0.0,
+  "compliant_held": 0.0,
+  "sent_to_review": 1.0,
+  "brier_stated": 0.1545722222222222,
+  "ece_stated": 0.12870370370370365
+ },
+ "sunum": {
+  "n": 162,
+  "violation_rate": 0.25925925925925924,
+  "auroc": 0.623015873015873,
+  "brier": 0.21273355567901234,
+  "ece": 0.16232345679012342,
+  "accuracy@0.5": 0.7407407407407407,
+  "violations_caught": 0.0,
+  "violations_missed": 0.047619047619047616,
+  "compliant_held": 0.0,
+  "sent_to_review": 0.9444444444444444,
+  "brier_stated": 0.21542654320987656,
+  "ece_stated": 0.18425925925925926
+ },
+ "ispat": {
+  "n": 162,
+  "violation_rate": 0.3271604938271605,
+  "auroc": 0.6780335814436559,
+  "brier": 0.21761491308641975,
+  "ece": 0.11298148148148146,
+  "accuracy@0.5": 0.6666666666666666,
+  "violations_caught": 0.07547169811320754,
+  "violations_missed": 0.0,
+  "compliant_held": 0.01834862385321101,
+  "sent_to_review": 0.9629629629629629,
+  "brier_stated": 0.2438746913580247,
+  "ece_stated": 0.20623456790123457
+ }
+}

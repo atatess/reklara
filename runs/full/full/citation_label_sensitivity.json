@@ -1,0 +1,91 @@
+{
+  "scope": "Matched historical G4 test prompts with frozen original margins and calibrators. Only the citation-derived reference labels change. Case descriptions include Board findings. No retraining or threshold selection.",
+  "dataset": "board-citations-v2",
+  "rules": {
+    "genel": {
+      "paired": 621,
+      "old_only": 0,
+      "new_only": 0,
+      "old": {
+        "positive": 534,
+        "auroc": 0.8349369322829222,
+        "brier": 0.10009317211341635,
+        "ece": 0.0394810588652659
+      },
+      "corrected": {
+        "positive": 534,
+        "auroc": 0.8349369322829222,
+        "brier": 0.10009317211341635,
+        "ece": 0.0394810588652659
+      }
+    },
+    "ortulu_reklam": {
+      "paired": 618,
+      "old_only": 1,
+      "new_only": 2,
+      "old": {
+        "positive": 47,
+        "auroc": 0.9906845027387562,
+        "brier": 0.021674522360015096,
+        "ece": 0.03215999897871163
+      },
+      "corrected": {
+        "positive": 45,
+        "auroc": 0.9906146984681016,
+        "brier": 0.021087934113765812,
+        "ece": 0.032159998978711635
+      }
+    },
+    "indirim_fiyat": {
+      "paired": 618,
+      "old_only": 1,
+      "new_only": 2,
+      "old": {
+        "positive": 113,
+        "auroc": 0.9659773941995969,
+        "brier": 0.06155098026104224,
+        "ece": 0.03434295477368021
+      },
+      "corrected": {
+        "positive": 116,
+        "auroc": 0.9665733617255118,
+        "brier": 0.0628304500001962,
+        "ece": 0.03919732370571904
+      }
+    },
+    "ispat": {
+      "paired": 618,
+      "old_only": 1,
+      "new_only": 2,
+      "old": {
+        "positive": 231,
+        "auroc": 0.8270971061668736,
+        "brier": 0.17097809162414493,
+        "ece": 0.10392076801795391
+      },
+      "corrected": {
+        "positive": 263,
+        "auroc": 0.8535746800192792,
+        "brier": 0.1751935284896265,
+        "ece": 0.15570070329303484
+      }
+    },
+    "sunum": {
+      "paired": 618,
+      "old_only": 1,
+      "new_only": 2,
+      "old": {
+        "positive": 100,
+        "auroc": 0.8039285714285714,
+        "brier": 0.11964228317783776,
+        "ece": 0.04584760488619442
+      },
+      "corrected": {
+        "positive": 112,
+        "auroc": 0.8268015951439864,
+        "brier": 0.12176934132905803,
+        "ece": 0.032902621067424184
+      }
+    }
+  }
+}

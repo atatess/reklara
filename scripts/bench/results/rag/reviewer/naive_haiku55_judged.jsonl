@@ -1,0 +1,350 @@
+{"id": "d01_after", "sorun": "YOK", "konular": [], "cost": 0.000243582}
+{"id": "d04_after", "sorun": "YOK", "konular": [], "cost": 0.0002283}
+{"id": "d04_before", "sorun": "YOK", "konular": [], "cost": 0.0002952}
+{"id": "d05_before", "sorun": "YOK", "konular": [], "cost": 0.000294082}
+{"id": "d03_before", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.0003706}
+{"id": "d03_after", "sorun": "YOK", "konular": [], "cost": 0.0003325}
+{"id": "d01_before", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.0004046}
+{"id": "d06_after", "sorun": "YOK", "konular": [], "cost": 0.0002867}
+{"id": "d02_after", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.0003931}
+{"id": "d07_after", "sorun": "YOK", "konular": [], "cost": 0.0002417}
+{"id": "d06_before", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum"], "cost": 0.000263982}
+{"id": "d05_after", "sorun": "YOK", "konular": [], "cost": 0.0003422}
+{"id": "d09_before", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000255982}
+{"id": "d07_before", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.0003114}
+{"id": "d08_after", "sorun": "YOK", "konular": [], "cost": 0.000257282}
+{"id": "d02_before", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum", "ispat", "genel"], "cost": 0.000537182}
+{"id": "d11_before", "sorun": "YOK", "konular": [], "cost": 0.000174682}
+{"id": "d08_before", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.0004067}
+{"id": "d09_after", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum", "ispat", "genel"], "cost": 0.0002847}
+{"id": "d12_before", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000371282}
+{"id": "d10_after", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000284882}
+{"id": "d13_before", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum"], "cost": 0.0002783}
+{"id": "d10_before", "sorun": "YOK", "konular": [], "cost": 0.0004347}
+{"id": "d14_after", "sorun": "YOK", "konular": [], "cost": 0.000171082}
+{"id": "d12_after", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.0003119}
+{"id": "d15_before", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000177182}
+{"id": "d14_before", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.0002505}
+{"id": "d15_after", "sorun": "YOK", "konular": [], "cost": 0.000198482}
+{"id": "d11_after", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum"], "cost": 0.0004472}
+{"id": "d13_after", "sorun": "VAR", "konular": ["genel"], "cost": 0.000360282}
+{"id": "n01_before", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "sunum", "genel"], "cost": 0.000402582}
+{"id": "n02_before", "sorun": "YOK", "konular": [], "cost": 0.0002791}
+{"id": "n02_after", "sorun": "YOK", "konular": [], "cost": 0.0002971}
+{"id": "n04_after", "sorun": "YOK", "konular": [], "cost": 0.0002224}
+{"id": "n04_before", "sorun": "YOK", "konular": [], "cost": 0.000223982}
+{"id": "n01_after", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "genel"], "cost": 0.0004814}
+{"id": "n07_before", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000193982}
+{"id": "n03_after", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.0003784}
+{"id": "n03_before", "sorun": "YOK", "konular": [], "cost": 0.000436}
+{"id": "n05_after", "sorun": "YOK", "konular": [], "cost": 0.0002461}
+{"id": "n06_after", "sorun": "YOK", "konular": [], "cost": 0.0002341}
+{"id": "n06_before", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "ispat", "sunum"], "cost": 0.0004689}
+{"id": "n09_after", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000313682}
+{"id": "n08_before", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.0002799}
+{"id": "n08_after", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0002533}
+{"id": "n05_before", "sorun": "VAR", "konular": ["genel"], "cost": 0.000426882}
+{"id": "n11_before", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "genel"], "cost": 0.000208182}
+{"id": "n09_before", "sorun": "YOK", "konular": [], "cost": 0.0003055}
+{"id": "n10_after", "sorun": "YOK", "konular": [], "cost": 0.0002424}
+{"id": "n10_before", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "genel"], "cost": 0.000286082}
+{"id": "n12_before", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "genel"], "cost": 0.0002396}
+{"id": "n11_after", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0002582}
+{"id": "n13_after", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0003114}
+{"id": "n15_before", "sorun": "VAR", "konular": ["genel", "indirim_fiyat"], "cost": 0.000202682}
+{"id": "n13_before", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "sunum", "ispat", "ortulu_reklam"], "cost": 0.000223482}
+{"id": "c03", "sorun": "YOK", "konular": [], "cost": 0.0001834}
+{"id": "n07_after", "sorun": "VAR", "konular": ["genel"], "cost": 0.0006354}
+{"id": "n14_after", "sorun": "VAR", "konular": ["indirim_fiyat", "genel"], "cost": 0.0003796}
+{"id": "n15_after", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000467382}
+{"id": "s01_before", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat"], "cost": 0.0002594}
+{"id": "c01", "sorun": "YOK", "konular": [], "cost": 0.000394482}
+{"id": "n12_after", "sorun": "YOK", "konular": [], "cost": 0.000441282}
+{"id": "n14_before", "sorun": "VAR", "konular": ["genel"], "cost": 0.000418882}
+{"id": "c04", "sorun": "YOK", "konular": [], "cost": 0.0001858}
+{"id": "c02", "sorun": "YOK", "konular": [], "cost": 0.0002883}
+{"id": "c05", "sorun": "VAR", "konular": ["genel"], "cost": 0.000240882}
+{"id": "c06", "sorun": "YOK", "konular": [], "cost": 0.0002555}
+{"id": "c13", "sorun": "YOK", "konular": [], "cost": 0.0001785}
+{"id": "s01_after", "sorun": "VAR", "konular": ["sunum", "genel", "ortulu_reklam"], "cost": 0.000269182}
+{"id": "c08", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "ispat", "genel"], "cost": 0.000372982}
+{"id": "c16", "sorun": "YOK", "konular": [], "cost": 0.000185182}
+{"id": "c14", "sorun": "YOK", "konular": [], "cost": 0.000291882}
+{"id": "c12", "sorun": "YOK", "konular": [], "cost": 0.000294282}
+{"id": "c07", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum", "genel"], "cost": 0.0004315}
+{"id": "c11", "sorun": "YOK", "konular": [], "cost": 0.0003174}
+{"id": "c10", "sorun": "YOK", "konular": [], "cost": 0.0002532}
+{"id": "c18", "sorun": "YOK", "konular": [], "cost": 0.000141482}
+{"id": "c19", "sorun": "VAR", "konular": ["genel"], "cost": 0.000170182}
+{"id": "rk365-2025-1310", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "sunum"], "cost": 0.000161682}
+{"id": "c15", "sorun": "YOK", "konular": [], "cost": 0.0003346}
+{"id": "c09", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.0004333}
+{"id": "c20", "sorun": "YOK", "konular": [], "cost": 0.0002705}
+{"id": "rk365-2025-3108", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000144282}
+{"id": "rk365-2025-2477", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000190782}
+{"id": "rk365-2025-2122", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000218982}
+{"id": "rk365-2025-2562", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000268582}
+{"id": "c17", "sorun": "VAR", "konular": ["genel"], "cost": 0.0003391}
+{"id": "rk365-2025-3794", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000138082}
+{"id": "rk365-2025-3338", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002015}
+{"id": "rk365-2025-3768", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0002525}
+{"id": "rk365-2025-3053", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000291482}
+{"id": "rk365-2025-3492", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002664}
+{"id": "rk365-2025-3801", "sorun": "VAR", "konular": ["ispat"], "cost": 0.0001911}
+{"id": "rk365-2025-3337", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.0003373}
+{"id": "rk365-2025-3906", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000181682}
+{"id": "rk365-2025-3844", "sorun": "YOK", "konular": [], "cost": 0.000247382}
+{"id": "rk365-2025-4097", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.0002382}
+{"id": "rk365-2025-4116", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000204182}
+{"id": "rk365-2026-7", "sorun": "VAR", "konular": ["ispat", "genel", "sunum"], "cost": 0.000238182}
+{"id": "rk366-2025-2792", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000176782}
+{"id": "rk365-2025-4250", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0003303}
+{"id": "rk365-2025-3901", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000288382}
+{"id": "rk366-2025-2805", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000165382}
+{"id": "rk366-2025-1820", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum"], "cost": 0.0002914}
+{"id": "rk366-2025-2098", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0001903}
+{"id": "rk366-2025-2740", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0003002}
+{"id": "rk366-2025-2166", "sorun": "YOK", "konular": [], "cost": 0.000246482}
+{"id": "rk366-2026-1", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001612}
+{"id": "rk366-2025-3821", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001538}
+{"id": "rk366-2026-295", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000171682}
+{"id": "rk366-2025-3817", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000238482}
+{"id": "rk366-2026-317", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002073}
+{"id": "rk366-2026-125", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000232982}
+{"id": "rk366-2025-3905", "sorun": "VAR", "konular": ["ispat", "genel", "ortulu_reklam", "sunum"], "cost": 0.0003239}
+{"id": "rk366-2026-468", "sorun": "VAR", "konular": ["ispat", "genel", "sunum"], "cost": 0.0002672}
+{"id": "rk367-2025-1802", "sorun": "YOK", "konular": [], "cost": 0.000216382}
+{"id": "rk366-2026-463", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000274382}
+{"id": "rk366-2026-297", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000337282}
+{"id": "rk366-2026-248", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "genel"], "cost": 0.000357982}
+{"id": "rk367-2025-2918", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000226982}
+{"id": "rk367-2025-3059", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000199782}
+{"id": "rk367-2025-3795", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "genel"], "cost": 0.000173982}
+{"id": "rk367-2025-3049", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000258582}
+{"id": "rk367-2026-1524", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000137382}
+{"id": "rk366-2026-499", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000321382}
+{"id": "rk367-2025-3785", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000391482}
+{"id": "rk366-2026-469", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "ispat", "sunum"], "cost": 0.000381682}
+{"id": "rk367-2025-3105", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000294082}
+{"id": "rk367-2025-3907", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000218382}
+{"id": "rk367-2026-340", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000188182}
+{"id": "rk367-2025-3751", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0002867}
+{"id": "rk367-2026-250", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002372}
+{"id": "rk367-2026-859", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000144}
+{"id": "rk367-2026-249", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000215582}
+{"id": "rk367-2026-341", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000157982}
+{"id": "rk367-2025-3851", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000305982}
+{"id": "rk367-2026-1007", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000319582}
+{"id": "rk367-2026-251", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "sunum", "ispat"], "cost": 0.000200182}
+{"id": "rk367-2026-253", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "sunum", "ortulu_reklam"], "cost": 0.0002977}
+{"id": "rk367-2026-171", "sorun": "VAR", "konular": ["ispat", "ortulu_reklam"], "cost": 0.000376782}
+{"id": "rk367-2026-973", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000146182}
+{"id": "rk367-2026-948", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000230282}
+{"id": "rk368-2025-3779", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000162182}
+{"id": "rk367-2026-944", "sorun": "VAR", "konular": ["ispat", "indirim_fiyat", "sunum", "genel"], "cost": 0.000407382}
+{"id": "rk368-2025-3784", "sorun": "YOK", "konular": [], "cost": 0.000239882}
+{"id": "rk368-2025-4094", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002932}
+{"id": "rk368-2026-1192", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000140682}
+{"id": "rk367-2026-252", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0004351}
+{"id": "rk368-2025-4100", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000152882}
+{"id": "rk368-2026-165", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000177582}
+{"id": "rk368-2026-1206", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000181582}
+{"id": "rk368-2025-3756", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000307382}
+{"id": "rk368-2026-177", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001654}
+{"id": "rk369-2025-3081", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000132682}
+{"id": "rk369-2025-4095", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000128282}
+{"id": "rk368-2026-167", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002824}
+{"id": "rk368-2026-932", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001832}
+{"id": "rk368-2026-169", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000356382}
+{"id": "rk369-2026-1164", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000115282}
+{"id": "rk367-2026-974", "sorun": "BELIRSIZ", "konular": ["ispat", "genel", "sunum"], "cost": 0.000474082}
+{"id": "rk369-2025-3112", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000198082}
+{"id": "rk368-2026-176", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000317182}
+{"id": "rk369-2026-1265", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000130082}
+{"id": "rk369-2025-4234", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000151982}
+{"id": "rk369-2026-1770", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000126082}
+{"id": "rk369-2026-1782", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000164882}
+{"id": "rk369-2026-1316", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002481}
+{"id": "rk369-2026-1801", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000143782}
+{"id": "rk369-2026-1601", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000269782}
+{"id": "rk369-2026-1355", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000306}
+{"id": "rk369-2025-4135", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat"], "cost": 0.00039}
+{"id": "rk369-2026-1321", "sorun": "BELIRSIZ", "konular": ["ispat", "genel"], "cost": 0.000330882}
+{"id": "rk369-2026-1815", "sorun": "VAR", "konular": ["ortulu_reklam", "genel"], "cost": 0.000166082}
+{"id": "rk369-2026-1804", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000163382}
+{"id": "rk369-2026-1553", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.0003313}
+{"id": "rk369-2026-1552", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000310882}
+{"id": "rk369-2026-1836", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001737}
+{"id": "rk369-2026-1823", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000239982}
+{"id": "rk369-2026-1819", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000211382}
+{"id": "rk369-2026-1824", "sorun": "VAR", "konular": ["genel"], "cost": 0.000259582}
+{"id": "rk369-2026-199", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.0001735}
+{"id": "rk369-2026-1832", "sorun": "VAR", "konular": ["genel"], "cost": 0.000336}
+{"id": "rk369-2026-720", "sorun": "VAR", "konular": ["genel", "ispat", "indirim_fiyat"], "cost": 0.000246382}
+{"id": "rk369-2026-1833", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000301382}
+{"id": "rk369-2026-839", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001844}
+{"id": "rk369-2026-361", "sorun": "VAR", "konular": ["genel", "indirim_fiyat", "sunum"], "cost": 0.000343182}
+{"id": "rk370-2026-110", "sorun": "YOK", "konular": [], "cost": 0.000183382}
+{"id": "rk370-2026-1670", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000157882}
+{"id": "rk370-2026-1343", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.0002743}
+{"id": "rk370-2026-1434", "sorun": "VAR", "konular": ["ispat", "genel", "indirim_fiyat", "sunum"], "cost": 0.000399882}
+{"id": "rk369-2026-721", "sorun": "VAR", "konular": ["genel", "sunum", "indirim_fiyat"], "cost": 0.000385382}
+{"id": "rk370-2026-1942", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000224982}
+{"id": "rk370-2026-1934", "sorun": "VAR", "konular": ["genel", "indirim_fiyat"], "cost": 0.0001972}
+{"id": "rk369-2026-379", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000438082}
+{"id": "rk370-2026-1943", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000121982}
+{"id": "rk370-2026-1933", "sorun": "BELIRSIZ", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0003212}
+{"id": "rk370-2026-1959", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000191582}
+{"id": "rk370-2026-83", "sorun": "YOK", "konular": [], "cost": 0.000155282}
+{"id": "rk370-2026-1572", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000482282}
+{"id": "rk370-2026-1961", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000132182}
+{"id": "rk370-2026-728", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000213882}
+{"id": "rk371-2026-137", "sorun": "VAR", "konular": ["genel", "sunum", "indirim_fiyat"], "cost": 0.000157682}
+{"id": "rk370-2026-1562", "sorun": "BELIRSIZ", "konular": ["indirim_fiyat", "sunum", "genel", "ortulu_reklam"], "cost": 0.000496082}
+{"id": "rk371-2025-4188", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000239882}
+{"id": "rk371-2026-1584", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000158782}
+{"id": "rk371-2026-138", "sorun": "VAR", "konular": ["ispat", "indirim_fiyat", "genel"], "cost": 0.000210182}
+{"id": "rk371-2026-1614", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000302682}
+{"id": "rk370-2026-1935", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000388082}
+{"id": "rk371-2026-1459", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000353882}
+{"id": "rk371-2026-2311", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000138}
+{"id": "rk371-2026-2281", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000213882}
+{"id": "rk371-2026-2442", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000163782}
+{"id": "rk371-2026-222", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000272282}
+{"id": "rk371-2026-1901", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000282282}
+{"id": "rk371-2026-2312", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000240882}
+{"id": "rk371-2026-2333", "sorun": "BELIRSIZ", "konular": ["ispat", "sunum", "indirim_fiyat", "genel"], "cost": 0.0002635}
+{"id": "rk371-2026-2448", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000236482}
+{"id": "rk371-2026-2447", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000268}
+{"id": "rk371-2026-2408", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000289582}
+{"id": "rk371-2026-2507", "sorun": "VAR", "konular": ["ispat", "sunum", "genel"], "cost": 0.000225282}
+{"id": "rk371-2026-247", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0003471}
+{"id": "rk371-2026-2506", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum", "ispat", "genel"], "cost": 0.0002389}
+{"id": "rk371-2026-2563", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000281382}
+{"id": "rk371-2026-1328", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat"], "cost": 0.0005572}
+{"id": "rk372-2025-3860", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000175582}
+{"id": "rk371-2026-795", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002472}
+{"id": "rk372-2025-1804", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000217182}
+{"id": "rk372-2024-5080", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000397382}
+{"id": "rk372-2026-1450", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000185082}
+{"id": "rk371-2026-397", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000302782}
+{"id": "rk372-2026-1462", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000174482}
+{"id": "rk372-2026-1492", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000194082}
+{"id": "rk372-2025-4113", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000408482}
+{"id": "rk372-2026-2604", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.0002463}
+{"id": "rk372-2026-1590", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000334982}
+{"id": "rk372-2026-1470", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002962}
+{"id": "rk372-2026-1467", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0003031}
+{"id": "rk372-2026-2665", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000343182}
+{"id": "rk372-2026-1917", "sorun": "BELIRSIZ", "konular": ["ispat", "ortulu_reklam", "genel"], "cost": 0.000360182}
+{"id": "rk372-2026-2044", "sorun": "VAR", "konular": ["genel", "ispat", "sunum"], "cost": 0.000269982}
+{"id": "rk372-2026-1922", "sorun": "VAR", "konular": ["ispat", "genel", "sunum"], "cost": 0.000232582}
+{"id": "rk372-2026-2681", "sorun": "YOK", "konular": [], "cost": 0.000200382}
+{"id": "rk372-2026-3060", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000153982}
+{"id": "rk372-2026-2083", "sorun": "VAR", "konular": ["genel", "ispat", "sunum"], "cost": 0.0002375}
+{"id": "rk372-2026-2659", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000174682}
+{"id": "rk372-2026-1921", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000319482}
+{"id": "rk372-2026-3092", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000134482}
+{"id": "rk372-2026-2757", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000163982}
+{"id": "rk372-2026-3104", "sorun": "VAR", "konular": ["genel", "sunum", "ispat"], "cost": 0.000171582}
+{"id": "rk372-2026-3144", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000155582}
+{"id": "rk372-2026-3056", "sorun": "VAR", "konular": ["sunum", "genel", "indirim_fiyat"], "cost": 0.000308682}
+{"id": "rk372-2026-2998", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000270682}
+{"id": "rk372-2026-718", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000305682}
+{"id": "rk372-2026-511", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000234282}
+{"id": "rk372-2026-810", "sorun": "VAR", "konular": ["genel", "sunum", "indirim_fiyat"], "cost": 0.000274582}
+{"id": "rk373-2026-2483", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000175682}
+{"id": "rk373-2026-1464", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000220582}
+{"id": "rk373-2026-1311", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000178082}
+{"id": "rk372-2026-2985", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000399682}
+{"id": "rk372-2026-3160", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0003487}
+{"id": "rk373-2026-1523", "sorun": "VAR", "konular": ["genel", "indirim_fiyat"], "cost": 0.000243282}
+{"id": "rk373-2026-2482", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000221782}
+{"id": "rk373-2026-2484", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "sunum", "genel"], "cost": 0.000179682}
+{"id": "rk373-2026-2480", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000196082}
+{"id": "rk373-2026-1558", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.0002462}
+{"id": "rk373-2026-2602", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000143382}
+{"id": "rk372-2026-961", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0004254}
+{"id": "rk373-2026-2613", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000203082}
+{"id": "rk373-2026-3507", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000228582}
+{"id": "rk373-2026-3591", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001849}
+{"id": "rk373-2026-3610", "sorun": "YOK", "konular": [], "cost": 0.000259082}
+{"id": "rk373-2026-2605", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "ispat", "genel"], "cost": 0.000320382}
+{"id": "rk373-2026-3622", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000127082}
+{"id": "rk373-2026-3268", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "sunum", "indirim_fiyat", "genel"], "cost": 0.000325482}
+{"id": "rk373-2026-3634", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000197482}
+{"id": "rk373-2026-2866", "sorun": "VAR", "konular": ["ispat"], "cost": 0.000395182}
+{"id": "rk373-2026-3602", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000354082}
+{"id": "rk373-2026-3644", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000191582}
+{"id": "rk373-2026-3615", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000306082}
+{"id": "rk373-2026-676", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002528}
+{"id": "rk373-2026-3589", "sorun": "VAR", "konular": ["ispat", "genel"], "cost": 0.000410182}
+{"id": "rk374-2026-1150", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000252}
+{"id": "rk373-2026-3632", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000216382}
+{"id": "rk374-2026-2646", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001549}
+{"id": "rk373-2026-771", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.0002747}
+{"id": "rk374-2026-2697", "sorun": "VAR", "konular": ["genel"], "cost": 0.000149082}
+{"id": "rk374-2026-2244", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000197782}
+{"id": "rk374-2026-2689", "sorun": "VAR", "konular": ["genel"], "cost": 0.000156182}
+{"id": "rk374-2026-2865", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000205582}
+{"id": "rk374-2026-2640", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0002848}
+{"id": "rk374-2026-2624", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000267582}
+{"id": "rk374-2026-2382", "sorun": "VAR", "konular": ["genel", "ispat", "sunum"], "cost": 0.000306682}
+{"id": "rk374-2026-2905", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000214582}
+{"id": "rk374-2026-2245", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000309682}
+{"id": "rk374-2026-2789", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000329}
+{"id": "rk374-2026-3258", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000302882}
+{"id": "rk374-2026-3256", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000200082}
+{"id": "rk374-2026-3280", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "genel"], "cost": 0.000236282}
+{"id": "rk374-2026-3512", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000129982}
+{"id": "rk374-2026-3630", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000159682}
+{"id": "rk374-2026-3488", "sorun": "VAR", "konular": ["genel", "sunum"], "cost": 0.000217982}
+{"id": "rk374-2026-3053", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001679}
+{"id": "rk374-2026-3762", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "genel"], "cost": 0.000218182}
+{"id": "rk374-2026-3781", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000146982}
+{"id": "rk374-2026-3769", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000213182}
+{"id": "rk374-2026-3561", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000336982}
+{"id": "rk374-2026-4022", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000205282}
+{"id": "rk374-2026-4151", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000214382}
+{"id": "rk374-2026-3292", "sorun": "VAR", "konular": ["sunum", "indirim_fiyat", "ispat", "genel", "ortulu_reklam"], "cost": 0.000500682}
+{"id": "rk374-2026-3765", "sorun": "VAR", "konular": ["genel", "ispat"], "cost": 0.000286582}
+{"id": "rk374-2026-3915", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000298182}
+{"id": "rk374-2026-3755", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0004469}
+{"id": "rk374-2026-4197", "sorun": "VAR", "konular": ["genel", "ispat"], "cost": 0.000176682}
+{"id": "rk374-2026-4153", "sorun": "VAR", "konular": ["indirim_fiyat", "sunum", "ispat", "genel"], "cost": 0.000190982}
+{"id": "rk374-2026-4174", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000211282}
+{"id": "rk374-2026-4218", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000171482}
+{"id": "rk374-2026-4152", "sorun": "VAR", "konular": ["indirim_fiyat", "ispat", "sunum", "genel"], "cost": 0.000313082}
+{"id": "rk374-2026-4136", "sorun": "VAR", "konular": ["genel", "ispat", "sunum"], "cost": 0.000247982}
+{"id": "rk374-2026-4227", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000127782}
+{"id": "rk374-2026-4213", "sorun": "YOK", "konular": [], "cost": 0.000223382}
+{"id": "rk374-2026-4219", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000142282}
+{"id": "rk374-2026-4226", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000160382}
+{"id": "rk374-2026-4244", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000176982}
+{"id": "rk374-2026-4215", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.0003436}
+{"id": "rk374-2026-4217", "sorun": "YOK", "konular": [], "cost": 0.000310882}
+{"id": "rk374-2026-4228", "sorun": "VAR", "konular": ["ispat", "genel", "ortulu_reklam"], "cost": 0.000310982}
+{"id": "rk374-2026-4232", "sorun": "YOK", "konular": [], "cost": 0.000220982}
+{"id": "rk374-2026-4230", "sorun": "VAR", "konular": ["ortulu_reklam", "genel"], "cost": 0.000324082}
+{"id": "rk374-2026-4245", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001745}
+{"id": "rk374-2026-4231", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.000277182}
+{"id": "rk374-2026-4246", "sorun": "BELIRSIZ", "konular": [], "cost": 0.0001654}
+{"id": "rk374-2026-4261", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000147182}
+{"id": "rk374-2026-4247", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000166982}
+{"id": "rk374-2026-4234", "sorun": "VAR", "konular": ["ortulu_reklam", "indirim_fiyat", "sunum", "genel"], "cost": 0.000278382}
+{"id": "rk374-2026-4249", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000142782}
+{"id": "rk374-2026-4262", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000104782}
+{"id": "rk374-2026-4237", "sorun": "VAR", "konular": ["ortulu_reklam", "sunum", "ispat", "genel"], "cost": 0.000269582}
+{"id": "rk374-2026-4265", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000131882}
+{"id": "rk374-2026-4257", "sorun": "VAR", "konular": ["sunum", "genel"], "cost": 0.000230282}
+{"id": "rk374-2026-4251", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000226882}
+{"id": "rk374-2026-4274", "sorun": "VAR", "konular": ["ortulu_reklam", "genel"], "cost": 0.000203282}
+{"id": "rk374-2026-4276", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000137182}
+{"id": "rk374-2026-4248", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.000331182}
+{"id": "rk374-2026-4263", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000254482}
+{"id": "rk374-2026-4284", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000121782}
+{"id": "rk374-2026-4283", "sorun": "VAR", "konular": ["ortulu_reklam", "ispat", "genel"], "cost": 0.000176182}
+{"id": "rk374-2026-4264", "sorun": "VAR", "konular": ["ortulu_reklam"], "cost": 0.000307282}
+{"id": "rk374-2026-4285", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000135182}
+{"id": "rk374-2026-4286", "sorun": "BELIRSIZ", "konular": [], "cost": 0.000132082}
+{"id": "rk374-2026-4275", "sorun": "VAR", "konular": ["ortulu_reklam", "genel"], "cost": 0.000358582}

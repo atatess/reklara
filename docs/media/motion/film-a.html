@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Reklara DM film</title>
+<!--
+  Reklara, film A: "Paylaşmadan önce" (the DM flow, 23 s, 1920x1080, 120 BPM).
+  The post is the live demo's caption (docs/demo-chat.md), and the Dosya shows the closest Board
+  decision the bot also sends: meeting 363, 13 Kasım 2025, the same campaign text, durdurma.
+  Adapted from the structure of @twoclipping's "Photo print app launch film" on Prompt Motion
+  (https://prompt-motion.com/twoclipping-221cab): one continuous take where every scene is made
+  out of the previous one. Rewritten for Reklara's "İşaret" look: paper, ink, a red pen for
+  Düzelt, a yellow highlighter for what needs one more fact, and a blue pencil for what Reklara
+  wrote. No liquid glass, no platform logos. Fictional shop: @ornek.mumatolyesi.
+  Every style is computed from t in seek(t). Render with: node render.mjs film-a.html out.mp4
+-->
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root {
+  --desk:#f2f0e8; --desk-2:#e9e6da; --paper:#fffefb; --paper-2:#faf8f1;
+  --ink:#14161a; --ink-2:#454a53; --ink-3:#5f6570; --ink-4:#8b9099; --line:#e0dccf; --line-2:#cbc6b5;
+  --hl:#ffe14a; --hl-soft:#fff0a0; --red:#d92d20; --red-ink:#b42318; --red-wash:#fdecea;
+  --blue:#2a48d4; --blue-wash:#e7ecff;
+  --disp:"Bricolage Grotesque", Figtree, sans-serif; --ui:Figtree, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; width:1920px; height:1080px; overflow:hidden; background:var(--desk);
+  font-family:var(--ui); color:var(--ink); -webkit-font-smoothing:antialiased; font-feature-settings:"ss01","cv11"; }
+#stage { position:absolute; inset:0; overflow:hidden; background:var(--desk); }
+#cam, #layer { position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; }
+.a { position:absolute; left:0; top:0; }
+/* mask: clips only at the bottom edge, so wide glyphs and accents are never cut */
+.m { display:inline-block; clip-path: inset(0 -0.8em 0 -0.8em); padding:.22em 0 .18em; margin:-.22em 0 -.18em; vertical-align:top; }
+.m > span { display:inline-block; transform:translateY(120%); }
+.nw { white-space:nowrap; }
+
+/* logo */
+#hl { background:var(--hl); border-radius: 22px 30px 24px 34px / 34px 24px 30px 22px; }
+#word { font-family:var(--disp); font-weight:800; font-stretch:78%; font-size:176px; line-height:1; letter-spacing:-.045em; white-space:nowrap; }
+#word .L { clip-path: inset(0 -0.3em 0 -0.3em); padding:.12em 0 .08em; margin:-.12em 0 -.08em; transform-origin:50% 50%; }
+.lineTxt { font-size:32px; font-weight:500; color:var(--ink-3); white-space:nowrap; }
+#pl { color:#fff; font-size:40px; font-weight:600; white-space:nowrap; letter-spacing:-.01em; }
+
+/* tiles and post card */
+.tile, #ap { overflow:hidden; background:var(--desk-2); }
+.tile img, #ap img { width:100%; height:100%; object-fit:cover; display:block; }
+#ap { box-shadow: 0 2px 0 rgb(20 22 26 / .03), 0 30px 60px -30px rgb(20 22 26 / .35); }
+#card { background:var(--paper); box-shadow: 0 1px 0 rgb(20 22 26 / .04), 0 30px 70px -28px rgb(20 22 26 / .30); }
+.chrome { font-size:20px; white-space:nowrap; }
+.av { width:40px; height:40px; border-radius:50%; overflow:hidden; display:inline-block; }
+.av img { width:100%; height:100%; object-fit:cover; }
+.ico { width:30px; height:30px; fill:none; stroke:var(--ink); stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round; }
+#chip { background:var(--paper); border-radius:999px; box-shadow: 0 1px 0 rgb(20 22 26 / .05), 0 18px 40px -14px rgb(20 22 26 / .35);
+  display:flex; align-items:center; gap:14px; padding:0 26px 0 12px; height:64px; font-size:23px; font-weight:600; white-space:nowrap; transform-origin: 0% 100%; }
+.R { background:var(--hl); color:var(--ink); font-family:var(--disp); font-weight:800; font-stretch:80%; display:flex; align-items:center; justify-content:center; border-radius:12px; }
+
+/* phone */
+#phone { background:var(--paper); border:0 solid var(--ink); box-shadow: 0 40px 80px -36px rgb(20 22 26 / .38); }
+#island { background:var(--ink); border-radius:20px; }
+.bub { border-radius:24px; font-size:20px; font-weight:500; white-space:nowrap; overflow:hidden; }
+.bub.in { background:#ecebe4; color:var(--ink); }
+.bub.out { background:var(--ink); color:#fff; }
+.bub .tx { position:absolute; left:20px; top:16px; }
+.dots { position:absolute; left:22px; top:22px; display:flex; gap:7px; }
+.dots i { width:11px; height:11px; border-radius:50%; background:var(--ink-4); display:block; }
+#q1hl { background:var(--hl); border-radius:5px 8px 6px 9px; transform-origin:0 50%; }
+
+/* Dosya */
+#dos { background:var(--paper); border-left:0 solid var(--red); box-shadow: 0 2px 0 rgb(20 22 26 / .03), 0 36px 70px -28px rgb(20 22 26 / .34); }
+#dosIn { width:1360px; height:884px; }
+#prec { background:var(--paper-2); border:1.5px solid var(--line); border-radius:14px; }
+.lab { font-size:18px; font-weight:700; letter-spacing:.18em; color:var(--ink-3); white-space:nowrap; }
+.cap { font-size:30px; font-weight:500; line-height:1.5; white-space:nowrap; }
+.badge1 { width:30px; height:30px; border:2.5px solid var(--red); color:var(--red); border-radius:50%; font-size:17px; font-weight:700; display:flex; align-items:center; justify-content:center; background:var(--paper); }
+.rulechip { display:flex; align-items:center; gap:12px; font-size:20px; font-weight:600; white-space:nowrap; color:var(--ink-2); }
+.rulechip .d { width:12px; height:12px; border-radius:50%; display:inline-block; flex:none; }
+.m > span.rulechip, .m > span.badge1 { display:inline-flex; }
+#sugg { background:var(--paper); border:1.5px solid #d9def5; border-left:6px solid var(--blue); border-radius:18px; }
+.sg { font-size:23px; font-weight:500; line-height:1.55; white-space:nowrap; color:var(--ink); }
+#blueLine { color:var(--blue); font-weight:600; }
+#blueWash { background:var(--blue-wash); border-radius:6px; transform-origin:0 50%; }
+.btn { background:var(--ink); color:#fff; border-radius:999px; display:flex; align-items:center; justify-content:center; gap:12px; font-weight:600; white-space:nowrap; }
+
+/* status pill */
+#st { background:var(--ink); overflow:hidden; }
+#st .lbl { position:absolute; left:0; right:0; top:0; bottom:0; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:600; white-space:nowrap; }
+#stfill { background:var(--hl); }
+#cur { width:40px; height:40px; transform-origin:0 0; }
+</style>
+</head>
+<body>
+<div id="stage">
+ <div id="cam">
+
+  <!-- logo: highlighter block, wordmark, lines -->
+  <div id="hl" class="a"></div>
+  <div id="pl" class="a"><span class="m"><span>Gönderini kontrol et</span></span></div>
+  <div id="word" class="a"><span class="m L"><span>R</span></span><span class="m L"><span>e</span></span><span class="m L"><span>k</span></span><span class="m L"><span>l</span></span><span class="m L"><span>a</span></span><span class="m L"><span>r</span></span><span class="m L"><span>a</span></span></div>
+  <div id="sub" class="a lineTxt"><span class="m"><span>Instagram reklamların için ön kontrol</span></span></div>
+  <!-- grid header (the shop's drafts) -->
+  <div id="layer">
+   <div id="gh" class="a chrome" style="font-size:28px;display:flex;align-items:center;gap:16px;">
+     <span class="av" style="width:52px;height:52px"><img src="img/mum-s.jpg"></span>
+     <span class="m"><span><b>ornek.mumatolyesi</b> <span style="color:var(--ink-3)">· taslaklar</span></span></span>
+   </div>
+
+   <!-- the eight other drafts -->
+   <div class="a tile" id="t0"><img src="img/kahve.jpg"></div>
+   <div class="a tile" id="t1"><img src="img/orgu.jpg"></div>
+   <div class="a tile" id="t2"><img src="img/saat.jpg"></div>
+   <div class="a tile" id="t3"><img src="img/sabun.jpg"></div>
+   <div class="a tile" id="t4"><img src="img/seramik.jpg"></div>
+   <div class="a tile" id="t5"><img src="img/taki.jpg"></div>
+   <div class="a tile" id="t6"><img src="img/zeytinyagi.jpg"></div>
+   <div class="a tile" id="t7"><img src="img/mum-2.jpg"></div>
+
+   <!-- phone frame grows out of the post card -->
+   <div id="phone" class="a"></div>
+   <div id="island" class="a"></div>
+   <div id="phh" class="a" style="width:416px">
+     <div class="a chrome" style="left:36px;top:18px;font-size:18px;font-weight:700"><span class="m"><span>09:41</span></span></div>
+     <div class="a" style="left:330px;top:20px"><span class="m"><span>
+       <svg width="58" height="18" viewBox="0 0 58 18"><g fill="#14161a"><rect x="0" y="10" width="4" height="7" rx="1"/><rect x="6" y="7" width="4" height="10" rx="1"/><rect x="12" y="4" width="4" height="13" rx="1"/><rect x="34" y="3" width="21" height="12" rx="3.5" fill="none" stroke="#14161a" stroke-width="1.6"/><rect x="36.5" y="5.5" width="15" height="7" rx="1.5"/></g></svg>
+     </span></span></div>
+     <div class="a" style="left:22px;top:62px;font-size:34px;line-height:1;color:var(--ink)"><span class="m"><span>‹</span></span></div>
+     <div class="a R" id="phR" style="left:52px;top:56px;width:44px;height:44px;font-size:26px">R</div>
+     <div class="a chrome" style="left:110px;top:54px;font-size:21px;font-weight:700"><span class="m"><span>Reklara</span></span></div>
+     <div class="a chrome" style="left:110px;top:80px;font-size:15px;color:var(--ink-3)"><span class="m"><span>reklara · genelde birkaç saniyede yanıt verir</span></span></div>
+     <div class="a" id="phLine" style="left:0;top:116px;width:416px;height:1.5px;background:var(--line);transform-origin:0 0"></div>
+   </div>
+
+   <!-- post card: background, photo (the aperture), chrome -->
+   <div id="card" class="a"></div>
+   <div id="ap" class="a"><img src="img/mum.jpg"></div>
+   <div id="chHead" class="a chrome" style="left:706px;top:160px;width:508px;display:flex;align-items:center;gap:12px">
+     <span class="m"><span class="av"><img src="img/mum-s.jpg"></span></span>
+     <span class="m"><span style="font-weight:700">ornek.mumatolyesi</span></span>
+     <span class="m" style="margin-left:auto"><span style="letter-spacing:.1em;font-weight:700">···</span></span>
+   </div>
+   <div id="chAct" class="a" style="left:702px;top:766px;width:516px;display:flex;gap:18px">
+     <span class="m"><span><svg class="ico" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></span></span>
+     <span class="m"><span><svg class="ico" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg></span></span>
+     <span class="m"><span id="share"><svg class="ico" viewBox="0 0 24 24"><path d="M21.5 3 10 14.5M21.5 3 14.6 21l-3.9-7.3L3 9.9z"/></svg></span></span>
+     <span class="m" style="margin-left:auto"><span><svg class="ico" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg></span></span>
+   </div>
+   <div id="chCap" class="a chrome" style="left:706px;top:812px;font-size:19px;line-height:27px">
+     <span class="m"><span><b>ornek.mumatolyesi</b> Her Şeyde %50 İndirim!</span></span><br>
+     <span class="m"><span>Tüm mumlarda geçerli, kokulu mumlar ve</span></span><br>
+     <span class="m"><span>tütsüler hariç.</span></span>
+   </div>
+   <div id="chip" class="a"><span class="R" style="width:40px;height:40px;font-size:24px">R</span>Reklara'ya gönder</div>
+
+   <!-- chat -->
+   <div id="bcap" class="a chrome" style="font-size:16px;line-height:22px">
+     <span class="m"><span style="font-weight:700">ornek.mumatolyesi</span></span><br>
+     <span class="m"><span style="color:var(--ink-2)">Her Şeyde %50 İndirim! Tüm…</span></span>
+   </div>
+   <div id="av1" class="a R" style="width:34px;height:34px;font-size:20px;border-radius:10px">R</div>
+   <div id="q1" class="a bub in" style="height:58px">
+     <div class="dots" id="d1"><i></i><i></i><i></i></div>
+     <div class="tx" style="top:15px"><span class="m"><span id="q1t"><span id="q1hl" class="a"></span><span style="position:relative">İndirimden <span id="q1k">önceki fiyat</span> kaç TL?</span></span></span></div>
+   </div>
+   <div id="a1" class="a bub out" style="height:58px"><div class="tx" style="top:15px"><span id="a1t">400 TL</span></div></div>
+   <div id="av2" class="a R" style="width:34px;height:34px;font-size:20px;border-radius:10px">R</div>
+   <div id="q2" class="a bub in" style="height:58px"><div class="tx" style="top:15px"><span id="q2t">Kampanya hangi tarihler arasında?</span></div></div>
+   <div id="a2" class="a bub out" style="height:58px"><div class="tx" style="top:15px"><span id="a2t">5–12 Aralık</span></div></div>
+   <div id="av3" class="a R" style="width:34px;height:34px;font-size:20px;border-radius:10px">R</div>
+   <div id="d3" class="a dots" style="left:0;top:0"><i></i><i></i><i></i></div>
+  </div><!-- /layer -->
+
+  <!-- result bubble that becomes the Dosya card -->
+  <div id="dos" class="a"></div>
+  <div id="resIn" class="a" style="left:836px;top:852px;font-size:18px;line-height:26px;white-space:nowrap">
+    <span class="m"><span style="display:inline-flex;align-items:center;gap:10px">
+      <span style="background:var(--red-wash);color:var(--red-ink);border:1.5px solid #f6c9c3;border-radius:999px;padding:2px 12px 2px 10px;font-weight:700">〰 Düzelt</span>
+      <span style="color:var(--ink-2);font-weight:600">1 Düzelt</span></span></span><br>
+    <span class="m"><span style="margin-top:8px">Açıklamanda düzeltilecek yeri</span></span><br>
+    <span class="m"><span>işaretledim. Dosya'da gör</span></span>
+  </div>
+
+  <div id="dosIn" class="a">
+    <!-- header -->
+    <div class="a" style="left:64px;top:62px;display:flex;align-items:center;gap:16px">
+      <span class="m"><span style="width:40px;height:3px;background:var(--red);margin-top:12px"></span></span>
+      <span class="m lab"><span id="dosLab" style="color:var(--ink)">DOSYA</span></span>
+    </div>
+    <div class="a chrome" style="left:64px;top:100px;color:var(--ink-3);font-size:20px"><span class="m"><span>Bugün 09:42 · @ornek.mumatolyesi</span></span></div>
+    <!-- stamp -->
+    <svg class="a" id="stampSvg" width="1360" height="884" style="pointer-events:none"><path id="stampPath" fill="none" stroke="#d92d20" stroke-width="4.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+    <div class="a" id="stampTx" style="left:1090px;top:58px;width:200px;text-align:center;font-family:var(--disp);font-weight:800;font-stretch:80%;font-size:62px;line-height:1;color:var(--red-ink);letter-spacing:-.03em"><span class="m"><span>Düzelt</span></span></div>
+    <div class="a chrome" style="left:1090px;top:150px;width:200px;text-align:center;color:var(--ink-2);font-size:20px"><span class="m"><span>1 Düzelt</span></span></div>
+    <!-- photo and rules -->
+    <div class="a" id="dPhoto" style="left:64px;top:160px;width:340px;height:340px;border-radius:18px;overflow:hidden"><img src="img/mum.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="a lab" style="left:64px;top:536px"><span class="m"><span>BAKILAN KURALLAR</span></span></div>
+    <div class="a" style="left:64px;top:576px;display:flex;flex-direction:column;gap:16px">
+      <span class="m"><span class="rulechip"><span class="d" style="background:var(--red)"></span>Fiyat ve indirim <b style="color:var(--red-ink)">Düzelt</b></span></span>
+      <span class="m"><span class="rulechip"><span class="d" style="border:2px solid var(--ink-4)"></span>İşbirliği <span style="color:var(--ink-3)">Bulgu yok</span></span></span>
+      <span class="m"><span class="rulechip"><span class="d" style="border:2px solid var(--ink-4)"></span>Sunum <span style="color:var(--ink-3)">Bulgu yok</span></span></span>
+    </div>
+    <!-- caption -->
+    <div class="a lab" style="left:460px;top:166px"><span class="m"><span>GÖNDERİ AÇIKLAMAN</span></span></div>
+    <div class="a cap" id="dCap" style="left:460px;top:202px">
+      <span class="m"><span><span id="u50">Her Şeyde %50 İndirim</span>! Tüm mumlarda geçerli,</span></span><br>
+      <span class="m"><span>kokulu mumlar ve tütsüler hariç.</span></span>
+    </div>
+    <svg class="a" id="uSvg" width="1360" height="884" style="pointer-events:none"><path id="uPath" fill="none" stroke="#d92d20" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+    <div class="a badge1" id="b1">1</div>
+    <!-- finding -->
+    <div class="a" id="div1" style="left:460px;top:330px;width:836px;height:1.5px;background:var(--line);transform-origin:0 0"></div>
+    <div class="a" style="left:460px;top:356px;display:flex;align-items:center;gap:14px;white-space:nowrap">
+      <span class="m"><span class="badge1" style="position:static">1</span></span>
+      <span class="m"><span style="font-size:25px;font-weight:700;color:var(--red-ink)">Düzelt</span></span>
+      <span class="m"><span style="font-size:25px;font-weight:700">Fiyat ve indirim bilgisi</span></span>
+    </div>
+    <div class="a" style="left:1296px;top:362px;transform:translateX(-100%);font-size:20px;font-weight:600;color:var(--ink-2);white-space:nowrap"><span class="m"><span>Madde 14/1</span></span></div>
+    <div class="a" style="left:504px;top:404px;font-size:22px;color:var(--ink-2);white-space:nowrap;line-height:1.45">
+      <span class="m"><span>İndirimden önceki fiyat ve kampanya tarihleri açıklamada yazmıyor</span></span>
+    </div>
+    <!-- closest Board decision (the bot sends the same line; the advertiser's name is left out here) -->
+    <div class="a" id="prec" style="left:460px;top:454px;width:836px;height:58px"></div>
+    <div class="a" id="precIn" style="left:484px;top:454px;width:788px;height:58px;display:flex;align-items:center;gap:16px;white-space:nowrap">
+      <span class="m lab"><span>BENZER KURUL KARARI</span></span>
+      <span class="m"><span style="font-size:21px;font-weight:600">“Her Şeyde %50 İndirim”</span></span>
+      <span class="m"><span style="font-size:20px;color:var(--ink-2)">13 Kasım 2025</span></span>
+      <span class="m" style="margin-left:auto"><span style="font-size:21px;font-weight:700;color:var(--red-ink)">Durdurma</span></span>
+    </div>
+    <!-- suggestion -->
+    <div class="a" id="sugg" style="left:460px;top:532px;width:836px;height:330px"></div>
+    <div class="a" id="suggIn" style="left:496px;top:556px">
+      <div class="lab" style="color:var(--blue)"><span class="m"><span>ÖNERİLEN AÇIKLAMA</span></span></div>
+      <div class="sg" style="margin-top:10px">
+        <span class="m"><span>Her Şeyde %50 İndirim! Tüm mumlarda geçerli, kokulu mumlar</span></span><br>
+        <span class="m"><span>ve tütsüler hariç.</span></span><br>
+        <span style="position:relative;display:inline-block"><span id="blueWash" class="a" style="left:-8px;top:2px;height:36px"></span><span id="blueLine" class="sg" style="position:relative"></span></span>
+      </div>
+      <div style="margin-top:10px;font-size:19px;font-weight:600;color:var(--blue);white-space:nowrap"><span class="m"><span>✓ Yeniden kontrolde bu bulgu tekrarlanmadı</span></span></div>
+    </div>
+    <div class="a btn" id="copy" style="left:496px;top:784px;height:60px;padding:0 30px;font-size:22px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg>
+      Açıklamayı kopyala
+    </div>
+  </div>
+
+  <!-- status pill, flood -->
+  <div id="st" class="a">
+    <div class="lbl" id="s1"><span class="m"><span>Açıklamayı kopyala</span></span></div>
+    <div class="lbl" id="s2"><span class="m"><span>Kopyalandı ✓</span></span></div>
+    <div class="lbl" id="s3"><span class="m"><span>Paylaşılıyor <span id="pct" style="font-variant-numeric:tabular-nums">%0</span></span></span></div>
+    <div class="lbl" id="s4"><span class="m"><span>Yayında <span style="color:var(--hl)">✓</span></span></span></div>
+    <div id="stfill" class="a"></div>
+  </div>
+
+  <div id="tag" class="a lineTxt" style="color:var(--ink-2);font-weight:600;font-size:36px"><span class="m"><span>Gönderini paylaşmadan önce kontrol et</span></span></div>
+  <div id="legal" class="a lineTxt" style="font-size:20px;font-weight:500"><span class="m"><span>Reklara bir ön kontrol önerisi verir, hukuki görüş değildir</span></span></div>
+
+  <svg id="cur" class="a" viewBox="0 0 40 40"><path d="M7 4 L7 33 L14.5 26 L19.5 37 L24.5 34.8 L19.6 24.2 L30 23.6 Z" fill="#14161a" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg>
+ </div><!-- /cam -->
+</div>
+
+<script src="kit.js"></script>
+<script>
+const { clamp, lerp, E, seg, spring, kf, $, $$, css, show, wavy, loop, boxIn } = K;
+window.DURATION = 23.0;
+
+// Beat times (120 BPM, 0.5 s per beat).
+const T = {
+  hl: 0.0, letters: 0.1, sub: 0.75, squeeze: 1.5, pill: 2.0, pillLabel: 2.12,
+  click1: 3.0, unfoldPlus: 4.0, unfoldCorners: 4.25, gridHead: 4.45,
+  click2: 5.0, grow: 5.05, card: 5.55, chrome: 5.8,
+  click3: 7.0, chip: 7.05, click4: 7.5, phone: 7.5, phoneHead: 8.05,
+  typing1: 8.5, q1: 9.0, a1: 9.5, q2: 10.0, a2: 10.5, typing2: 10.62, res: 11.0,
+  // the reply holds a beat, then grows into the Dosya
+  dos: 12.0, dosIn: 12.35, underline: 13.5, stamp: 14.0, finding: 14.5, prec: 15.0,
+  sugg: 15.5, type: 15.75, copyBtn: 15.85, check: 16.2,
+  // about four beats with the whole Dosya on screen before the copy click
+  click5: 18.5, s2: 18.75, s3: 19.25, s4: 20.0, flood: 20.5, contract: 21.0, logo2: 21.4, tag: 21.95, legal: 22.25,
+};
+
+const W = 1920, H = 1080, CX = 960, CY = 540;
+const LY = 470;                  // logo centre line
+const TILE = 270, PITCH = 288, GCY = 580;
+const CARD = { x: 690, y: 148, w: 540, h: 784 };
+const PHOTO = { x: 690, y: 214, w: 540, h: 540 };
+const PHONE = { x: 740, y: 80, w: 440, h: 920 };
+const SCR = { x: 752, y: 92 };   // phone screen origin
+const BPHOTO = { x: 896, y: 228, w: 240, h: 240 };
+const BCARD = { x: 888, y: 220, w: 256, h: 318 };
+const DOS = { x: 280, y: 98, w: 1360, h: 884 };
+const RES = { x: 812, y: 836, w: 340, h: 128 };
+
+const hexRGB = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const mix = (a, b, p) => { const A = hexRGB(a), B = hexRGB(b); return `rgb(${A.map((x, i) => Math.round(lerp(x, B[i], clamp(p)))).join(',')})`; };
+const bump = (t, at, dur = 0.2) => Math.sin(Math.PI * clamp((t - at) / dur));
+const box = (el, x, y, w, h, r) => { el.style.transform = `translate(${x}px,${y}px)`; el.style.width = w + 'px'; el.style.height = h + 'px'; if (r != null) el.style.borderRadius = r + 'px'; };
+const cbox = (el, cx, cy, w, h, r, extra = '') => { el.style.transform = `translate(${cx - w / 2}px,${cy - h / 2}px)${extra}`; el.style.width = w + 'px'; el.style.height = h + 'px'; if (r != null) el.style.borderRadius = r + 'px'; };
+const at = (el, x, y, extra = '') => { el.style.transform = `translate(${x}px,${y}px)${extra}`; };
+// Text mask: rises in at tin, rises out at tout.
+function mkY(t, tin, tout = 1e9, dur = 0.42) {
+  const pin = seg(t, tin, dur, E.outQuint), pout = seg(t, tout, dur * 0.8, E.inOutCubic);
+  return (1 - pin) * 120 - pout * 120;
+}
+function mk(inner, t, tin, tout = 1e9, dur = 0.42) {
+  inner.style.transform = `translateY(${mkY(t, tin, tout, dur).toFixed(2)}%)`;
+}
+const masks = el => Array.from(el.querySelectorAll('.m > span'));
+function mkAll(el, t, tin, tout = 1e9, stagger = 0.05, dur = 0.42) { masks(el).forEach((s, i) => mk(s, t, tin + i * stagger, tout + i * stagger * 0.5, dur)); }
+
+let M = {};  // measurements
+
+function measure() {
+  $$('.m > span').forEach(s => (s.style.transform = 'none'));
+  const word = $('#word');
+  const wr = word.getBoundingClientRect();
+  M.letters = $$('#word .L').map(l => { const r = l.getBoundingClientRect(); return r.left + r.width / 2 - (wr.left + wr.width / 2); });
+  M.wordW = wr.width; M.wordH = wr.height;
+  M.HW = wr.width + 84; M.HH = 206;
+  const w = el => el.getBoundingClientRect().width;
+  M.q1 = w($('#q1t')) + 40; M.a1 = w($('#a1t')) + 40; M.q2 = w($('#q2t')) + 40; M.a2 = w($('#a2t')) + 40;
+  const q1k = boxIn($('#q1k'), $('#q1t'))[0];
+  M.q1k = q1k;
+  const u = boxIn($('#u50'), $('#dosIn'));
+  M.u50 = u[0];
+  const c = boxIn($('#copy'), $('#dosIn'))[0];
+  M.copy = c;
+  M.sub = w($('#sub')); M.tag = w($('#tag')); M.legal = w($('#legal')); M.pl = w($('#pl'));
+  M.gh = w($('#gh'));
+  // blue line width: measure with full text
+  const bl = $('#blueLine'); bl.textContent = BLUE; M.blue = bl.getBoundingClientRect().width; bl.textContent = '';
+}
+const BLUE = 'İndirimden önceki fiyat: 400 TL · Kampanya: 5–12 Aralık';
+
+function camera(t) {
+  const k = kf(t, [
+    [0, [1, CX, CY]], [6.0, [1, CX, CY]], [6.45, [1.12, 900, 610]], [7.35, [1.12, 900, 610]], [8.15, [1, CX, CY]],
+    // chat: push in so the bubbles read from the back of the room, drift down with them
+    [8.4, [1, CX, CY]], [9.15, [1.7, 960, 650]], [11.95, [1.7, 960, 690]],
+    // the reply grows into the Dosya while the camera pulls back with it
+    [12.6, [1, CX, CY], E.inOutQuint], [13.0, [1, CX, CY]],
+    // close on the caption, stamp, finding and the Board decision
+    [13.6, [1.5, 970, 400]], [15.4, [1.5, 975, 450]],
+    // ease out to the right column, caption to copy button in one frame, and hold with a slow push
+    [16.05, [1.42, 1000, 640]], [T.click5 - 0.05, [1.48, 1000, 650]],
+    [T.click5 + 0.7, [1, CX, CY]],
+  ]);
+  const [s, fx, fy] = k;
+  $('#cam').style.transform = `translate(${CX - s * fx}px,${CY - s * fy}px) scale(${s})`;
+}
+
+function cursor(t) {
+  const cur = $('#cur');
+  const C5 = T.click5;
+  const on = (t >= 2.3 && t < 8.1) || (t >= C5 - 0.6 && t < C5 + 1.1);
+  show(cur, on);
+  if (!on) return;
+  const cpy = [DOS.x + M.copy.x + M.copy.w * 0.62, DOS.y + M.copy.y + M.copy.h * 0.55];
+  const p = kf(t, [
+    [2.3, [1750, 1180]], [2.88, [1112, 552], E.outCubic], [3.0, [1112, 552]], [3.6, [1030, 650]], [4.5, [1060, 700]],
+    [4.92, [972, 592], E.inOutCubic], [5.05, [972, 592]], [5.9, [1180, 900]], [6.85, [818, 786], E.inOutCubic], [7.02, [818, 786]],
+    [7.4, [968, 786], E.inOutCubic], [7.52, [968, 786]], [8.1, [1500, 1200], E.inCubic],
+    [C5 - 0.6, [1500, 1250]], [C5 - 0.08, cpy, E.outCubic], [C5 + 0.05, cpy], [C5 + 0.5, [1010, 580], E.inOutCubic], [C5 + 1.1, [1600, 1250], E.inCubic],
+  ]);
+  const dip = 1 - 0.16 * Math.max(bump(t, T.click1 - 0.06, 0.18), bump(t, T.click2 - 0.06, 0.18), bump(t, T.click3 - 0.06, 0.18), bump(t, T.click4 - 0.06, 0.18), bump(t, T.click5 - 0.06, 0.18));
+  at(cur, p[0], p[1], ` scale(${dip})`);
+}
+
+function logo(t) {
+  const hl = $('#hl'), word = $('#word'), letters = $$('#word .L');
+  const start = t < 3.35, end = t >= T.logo2;
+  // highlighter block
+  if (t < T.squeeze) {
+    const p = seg(t, T.hl, 0.45, E.outQuint);
+    box(hl, CX - M.HW / 2, LY - M.HH / 2, Math.max(1, M.HW * p), M.HH);
+    hl.style.borderRadius = ''; hl.style.background = 'var(--hl)';
+    show(hl, p > 0);
+  } else if (t < T.pill) {
+    const p = seg(t, T.squeeze, 0.5, E.inOutCubic);
+    cbox(hl, CX, lerp(LY, CY, p), lerp(M.HW, 96, p), lerp(M.HH, 96, p), lerp(26, 48, p));
+    hl.style.background = 'var(--hl)'; show(hl, true);
+  } else if (start) {
+    const s = spring(t - T.pill, 0.7, 2.3), c = seg(t, T.pill, 0.16, E.outCubic);
+    const press = 1 - 0.04 * bump(t, T.click1 - 0.04, 0.2);
+    cbox(hl, CX, CY, lerp(96, 600, s) * press, lerp(96, 116, s) * press, lerp(48, 58, s));
+    hl.style.background = mix('#ffe14a', '#14161a', c); show(hl, true);
+  } else if (end) {
+    const s = spring(t - T.logo2, 0.74, 2.1);
+    cbox(hl, CX, lerp(CY, LY, s), lerp(100, M.HW, s), lerp(100, M.HH, s), lerp(50, 26, s));
+    hl.style.background = 'var(--hl)'; show(hl, true);
+  } else show(hl, false);
+  if (t >= 3.22 && t < T.logo2) show(hl, false);
+
+  // wordmark letters
+  const wl = CX - M.wordW / 2, wt = LY - M.wordH / 2 + 6;
+  at(word, wl, wt);
+  const sqNow = !end ? seg(t, T.squeeze, 0.5, E.inOutCubic) : 1 - spring(t - T.logo2 - 0.12, 0.74, 2.1);
+  const lettersOn = (t < T.pill + 0.02 || end) && sqNow < 0.82;
+  show(word, lettersOn);
+  letters.forEach((L, i) => {
+    let sq;
+    if (!end) sq = seg(t, T.squeeze, 0.5, E.inOutCubic);
+    else sq = 1 - spring(t - T.logo2 - 0.12, 0.74, 2.1);
+    const dx = (0 - M.letters[i]) * sq;
+    L.style.transform = `translateX(${dx.toFixed(2)}px) scaleX(${Math.max(0.02, 1 - 0.98 * sq).toFixed(3)})`;
+    const inner = L.firstElementChild;
+    if (!end) mk(inner, t, T.letters + i * 0.045, 1e9, 0.5); else inner.style.transform = 'translateY(0)';
+  });
+  // lines
+  at($('#sub'), CX - M.sub / 2, LY + 130); mkAll($('#sub'), t, T.sub, T.squeeze - 0.05);
+  at($('#pl'), CX - M.pl / 2, CY - 26); mkAll($('#pl'), t, T.pillLabel, T.click1 + 0.02, 0, 0.36);
+  at($('#tag'), CX - M.tag / 2, LY + 132); mkAll($('#tag'), t, T.tag);
+  at($('#legal'), CX - M.legal / 2, 1000); mkAll($('#legal'), t, T.legal);
+}
+
+const SLOTS = [[-1, -1], [0, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [0, 1], [1, 1]];
+function grid(t) {
+  // aperture photo (#ap): pill -> circle -> tile -> post photo -> bubble photo
+  const ap = $('#ap');
+  show(ap, t >= T.click1);
+  let z = 1, gc = [CX, GCY];
+  if (t >= T.click1) {
+    if (t < 3.2) cbox(ap, CX, CY, 600, 116, 58);
+    else if (t < 3.7) { const s = spring(t - 3.2, 0.82, 2.0); cbox(ap, CX, lerp(CY, 560, s), lerp(600, 460, s), lerp(116, 460, s), lerp(58, 230, s)); }
+    else if (t < T.grow) { const p = seg(t, 3.7, 0.32, E.inOutCubic); const press = 1 - 0.035 * bump(t, T.click2 - 0.04, 0.2); cbox(ap, CX, lerp(560, GCY, p), lerp(460, TILE, p) * press, lerp(460, TILE, p) * press, lerp(230, 18, p)); }
+    else if (t < T.phone) { const p = seg(t, T.grow, 0.9, E.inOutQuint); const w = lerp(TILE, PHOTO.w, p); z = w / TILE; gc = [CX, lerp(GCY, PHOTO.y + PHOTO.h / 2, p)]; cbox(ap, gc[0], gc[1], w, w, lerp(18, 0, p)); }
+    else { const p = seg(t, T.phone, 0.8, E.inOutQuint); box(ap, lerp(PHOTO.x, BPHOTO.x, p), lerp(PHOTO.y, BPHOTO.y, p), lerp(PHOTO.w, BPHOTO.w, p), lerp(PHOTO.h, BPHOTO.h, p), lerp(0, 14, p)); }
+    const r = seg(t, T.click1, 0.36, E.outCubic) * 720;
+    ap.style.clipPath = t < 3.4 ? `circle(${r.toFixed(1)}px at 452px 70px)` : 'none';
+  }
+  // the other drafts unfold from behind the centre tile
+  const push = seg(t, T.grow, 0.9, E.inOutQuint);
+  SLOTS.forEach(([dx, dy], i) => {
+    const el = $('#t' + i);
+    const startAt = dx === 0 || dy === 0 ? T.unfoldPlus : T.unfoldCorners;
+    const s = spring(t - startAt, 0.8, 2.0);
+    show(el, t >= startAt && push < 1);
+    const k = s * z * (1 + 1.25 * push);
+    const size = TILE * lerp(0.55, 1, clamp(s)) * z;
+    cbox(el, gc[0] + dx * PITCH * k, gc[1] + dy * PITCH * k, size, size, 18 * z);
+  });
+  const gh = $('#gh');
+  at(gh, CX - M.gh / 2, 98 - 260 * push);
+  mkAll(gh, t, T.gridHead); show(gh, t >= T.gridHead - 0.1 && push < 1);
+}
+
+function postCard(t) {
+  const card = $('#card');
+  show(card, t >= T.card);
+  if (t >= T.card) {
+    if (t < T.phone) { const p = seg(t, T.card, 0.45, E.outQuint); box(card, CARD.x, lerp(PHOTO.y, CARD.y, p), CARD.w, lerp(PHOTO.h, CARD.h, p), lerp(0, 22, p)); }
+    else { const p = seg(t, T.phone, 0.8, E.inOutQuint); box(card, lerp(CARD.x, BCARD.x, p), lerp(CARD.y, BCARD.y, p), lerp(CARD.w, BCARD.w, p), lerp(CARD.h, BCARD.h, p), lerp(22, 20, p)); }
+  }
+  mkAll($('#chHead'), t, T.chrome, T.phone - 0.05, 0.04);
+  mkAll($('#chAct'), t, T.chrome + 0.1, T.phone - 0.05, 0.04);
+  mkAll($('#chCap'), t, T.chrome + 0.2, T.phone - 0.05, 0.06);
+  const sh = $('#share');
+  sh.style.transformOrigin = '50% 50%';
+  // share icon pops on click (keeps the mask transform)
+  const pop = 1 + 0.25 * bump(t, T.click3, 0.25);
+  sh.style.transform = `translateY(${mkY(t, T.chrome + 0.18, T.phone - 0.05 + 0.04).toFixed(2)}%) scale(${pop.toFixed(3)})`;
+  // chip
+  const chip = $('#chip');
+  const s = spring(t - T.chip, 0.66, 2.6) * (1 - seg(t, T.click4 + 0.04, 0.2, E.inCubic));
+  show(chip, t >= T.chip && t < T.click4 + 0.25);
+  at(chip, 846, 750, ` scale(${Math.max(0, s).toFixed(3)})`);
+  if (t >= T.click4) chip.style.transform += ` scale(${1 - 0.05 * bump(t, T.click4 - 0.04, 0.16)})`;
+}
+
+function phone(t) {
+  const ph = $('#phone');
+  show(ph, t >= T.phone);
+  if (t >= T.phone) {
+    const p = seg(t, T.phone, 0.78, E.inOutQuint);
+    box(ph, lerp(CARD.x, PHONE.x, p), lerp(CARD.y, PHONE.y, p), lerp(CARD.w, PHONE.w, p), lerp(CARD.h, PHONE.h, p), lerp(22, 66, p));
+    ph.style.borderWidth = lerp(0, 12, p) + 'px';
+  }
+  const isl = $('#island');
+  const s = spring(t - (T.phone + 0.55), 0.7, 2.6);
+  show(isl, t >= T.phone + 0.55);
+  cbox(isl, CX, 112, 128 * s, 36 * clamp(s), 18);
+  const phh = $('#phh');
+  at(phh, SCR.x, SCR.y);
+  mkAll(phh, t, T.phoneHead, 1e9, 0.04);
+  const r = $('#phR'); show(r, t >= T.phoneHead);
+  r.style.transform = `scale(${spring(t - T.phoneHead, 0.62, 2.6).toFixed(3)})`;
+  $('#phLine').style.transform = `scaleX(${seg(t, T.phoneHead, 0.5, E.outQuint)})`;
+  // caption under the shared post
+  at($('#bcap'), 904, 476); mkAll($('#bcap'), t, T.phone + 0.6, 1e9, 0.06);
+  // clip the post bubble to the screen below the header once it is inside the phone
+}
+
+function dotsAt(el, t, t0) {
+  Array.from(el.children).forEach((d, i) => { const y = Math.sin((t - t0) * 2 * Math.PI * 1.6 - i * 0.9) * 4; d.style.transform = `translateY(${y.toFixed(2)}px)`; });
+}
+
+function chat(t) {
+  const av = (el, y, tin) => { show(el, t >= tin); at(el, 768, y, ` scale(${spring(t - tin, 0.62, 2.6).toFixed(3)})`); };
+  // Q1: typing bubble that grows into the question
+  const q1 = $('#q1');
+  show(q1, t >= T.typing1);
+  av($('#av1'), 576, T.typing1);
+  const s0 = spring(t - T.typing1, 0.66, 2.6);
+  const g = spring(t - T.q1, 0.78, 2.3);
+  const w1 = t < T.q1 ? 92 : lerp(92, M.q1, g);
+  box(q1, 812, 552, w1, 58, 24);
+  q1.style.transform += ` scale(${clamp(s0, 0, 1.2).toFixed(3)})`; q1.style.transformOrigin = '0 100%';
+  const d1 = $('#d1'); dotsAt(d1, t, T.typing1); show(d1, t < T.q1 + 0.12);
+  d1.style.transform = `scale(${1 - seg(t, T.q1, 0.12, E.inCubic)})`;
+  mk($('#q1t'), t, T.q1 + 0.06, 1e9, 0.38);
+  const hl = $('#q1hl');
+  box(hl, M.q1k.x - 4, M.q1k.y + 3, M.q1k.w + 8, M.q1k.h - 4);
+  hl.style.transform += ` scaleX(${seg(t, T.q1 + 0.3, 0.26, E.outCubic)})`;
+  // answers and second question
+  const pop = (el, x, y, w, tin, origin) => { show(el, t >= tin); const s = spring(t - tin, 0.7, 2.6); box(el, x, y, w, 58, 24); el.style.transformOrigin = origin; el.style.transform += ` scale(${clamp(s, 0, 1.2).toFixed(3)})`; };
+  pop($('#a1'), 1152 - M.a1, 622, M.a1, T.a1, '100% 100%');
+  pop($('#q2'), 812, 692, M.q2, T.q2, '0 100%'); av($('#av2'), 716, T.q2);
+  pop($('#a2'), 1152 - M.a2, 762, M.a2, T.a2, '100% 100%');
+  av($('#av3'), 930, T.typing2);
+  const d3 = $('#d3'); show(d3, t >= T.typing2 && t < T.res + 0.1); at(d3, 834, 928); dotsAt(d3, t, T.typing2);
+}
+
+function dosya(t) {
+  const d = $('#dos');
+  show(d, t >= T.typing2 && t < T.flood + 0.4);
+  const down = seg(t, T.click5 + 0.02, 0.42, E.inCubic) * 1200;
+  if (t >= T.typing2) {
+    const s0 = spring(t - T.typing2, 0.66, 2.6);
+    if (t < T.res) { box(d, RES.x, RES.y + RES.h - 58, 92, 58, 24); d.style.transformOrigin = '0 100%'; d.style.transform += ` scale(${clamp(s0, 0, 1.2)})`; d.style.borderLeftWidth = '0px'; }
+    else if (t < T.dos) { const g = spring(t - T.res, 0.78, 2.3); box(d, RES.x, lerp(RES.y + RES.h - 58, RES.y, g), lerp(92, RES.w, g), lerp(58, RES.h, g), 22); d.style.borderLeftWidth = '5px'; }
+    else { const p = seg(t, T.dos, 0.6, E.inOutQuint); box(d, lerp(RES.x, DOS.x, p), lerp(RES.y, DOS.y, p) + down, lerp(RES.w, DOS.w, p), lerp(RES.h, DOS.h, p), lerp(22, 28, p)); d.style.borderLeftWidth = lerp(5, 0, p) + 'px'; }
+    d.style.background = t < T.res ? '#ecebe4' : 'var(--paper)';
+  }
+  mkAll($('#resIn'), t, T.res + 0.08, T.dos - 0.08, 0.05, 0.36);
+  show($('#resIn'), t < T.dos + 0.4);
+
+  const di = $('#dosIn');
+  at(di, DOS.x, DOS.y + down);
+  show(di, t >= T.dosIn - 0.05);
+  const ms = masks(di);
+  // reveal order: header, meta, stamp texts, photo, labels, caption... grouped by data order
+  const order = [];
+  di.querySelectorAll('.m > span').forEach(s => order.push(s));
+  // default reveal: staggered from T.dosIn, then specific beats override below
+  const late = new Set();
+  const stampTx = $('#stampTx .m > span'), stamp1 = di.querySelector('#stampTx + .chrome .m > span');
+  late.add(stampTx); late.add(stamp1);
+  const findEls = Array.from(di.querySelectorAll('[style*="top:356px"] .m > span, [style*="top:362px"] .m > span, [style*="top:404px"] .m > span'));
+  findEls.forEach(e => late.add(e));
+  const suggEls = Array.from($('#suggIn').querySelectorAll('.m > span'));
+  suggEls.forEach(e => late.add(e));
+  const precEls = Array.from($('#precIn').querySelectorAll('.m > span'));
+  precEls.forEach(e => late.add(e));
+  let k = 0;
+  order.forEach(s => { if (!late.has(s)) { mk(s, t, T.dosIn + k * 0.035, 1e9, 0.45); k++; } });
+  mk(stampTx, t, T.stamp + 0.12, 1e9, 0.4); mk(stamp1, t, T.stamp + 0.25, 1e9, 0.4);
+  findEls.forEach((e, i) => mk(e, t, T.finding + i * 0.05, 1e9, 0.42));
+  // closest Board decision: the card wipes open left to right, then its text rises
+  const pc = $('#prec');
+  const pp = seg(t, T.prec, 0.42, E.outQuint);
+  pc.style.clipPath = `inset(0 ${((1 - pp) * 100).toFixed(2)}% 0 0 round 14px)`;
+  show(pc, t >= T.prec);
+  precEls.forEach((e, i) => mk(e, t, T.prec + 0.1 + i * 0.07, 1e9, 0.42));
+  // suggestion box: grows down from its top edge, then lines rise
+  const sg = $('#sugg');
+  const sp = seg(t, T.sugg, 0.45, E.outQuint);
+  sg.style.clipPath = `inset(0 0 ${((1 - sp) * 100).toFixed(2)}% 0 round 18px)`;
+  show(sg, t >= T.sugg);
+  suggEls.forEach((e, i) => { const tin = i < 3 ? T.sugg + 0.12 + i * 0.07 : T.check; mk(e, t, tin, 1e9, 0.42); });
+  // blue pencil types the added line
+  const n = Math.round(seg(t, T.type, 0.55, E.lin) * BLUE.length);
+  $('#blueLine').textContent = BLUE.slice(0, n);
+  const bw = $('#blueWash');
+  bw.style.width = (M.blue + 16) + 'px';
+  bw.style.transform = `scaleX(${seg(t, T.type, 0.55, E.lin) * (n > 0 ? 1 : 0)})`;
+  // photo pops
+  const ph = $('#dPhoto');
+  const s = spring(t - (T.dosIn + 0.1), 0.75, 2.2);
+  ph.style.transform = `scale(${lerp(0.86, 1, clamp(s, 0, 1.1)).toFixed(3)})`; ph.style.clipPath = `inset(${((1 - clamp(s)) * 50).toFixed(1)}% round 18px)`;
+  // divider
+  $('#div1').style.transform = `translate(460px,330px) scaleX(${seg(t, T.finding - 0.1, 0.5, E.outQuint)})`;
+  $('#div1').style.left = '0'; $('#div1').style.top = '0';
+  // red pen: wavy underline under "%50 indirim" and the badge
+  const u = M.u50;
+  $('#uPath').setAttribute('d', wavy(u.x - 2, u.x + u.w + 2, u.y + u.h - 4, 3.4, 15));
+  $('#uPath').style.strokeDashoffset = 1 - seg(t, T.underline, 0.34, E.inOutCubic);
+  const b1 = $('#b1');
+  at(b1, u.x + u.w + 4, u.y - 14, ` scale(${spring(t - (T.underline + 0.28), 0.6, 2.8).toFixed(3)})`);
+  // red pen: loop around the Düzelt stamp
+  $('#stampPath').setAttribute('d', loop(1190, 96, 116, 50, -5));
+  $('#stampPath').style.strokeDashoffset = 1 - seg(t, T.stamp, 0.45, E.inOutCubic);
+  // copy button rises, then hands over to the status pill on click
+  const cp = $('#copy');
+  const cs = seg(t, T.copyBtn, 0.45, E.outQuint);
+  cp.style.clipPath = `inset(${((1 - cs) * 100).toFixed(1)}% 0 0 0 round 30px)`;
+  cp.style.transform = `translateY(${((1 - cs) * 30).toFixed(1)}px)`;
+  show(cp, t < T.click5);
+}
+
+function status(t) {
+  const st = $('#st');
+  const on = t >= T.click5 && t < T.logo2;
+  show(st, on);
+  if (!on) return;
+  const c = M.copy;
+  const bx = DOS.x + c.x + c.w / 2, by = DOS.y + c.y + c.h / 2;
+  const p = seg(t, T.click5 + 0.08, 0.5, E.inOutQuint);
+  let cx = lerp(bx, CX, p), cy = lerp(by, CY, p);
+  // width: sum of springs, one per state change
+  let w = lerp(c.w, 600, p);
+  w += (450 - 600) * spring(t - T.s2, 0.8, 2.4) + (560 - 450) * spring(t - T.s3, 0.8, 2.4) + (430 - 560) * spring(t - T.s4, 0.8, 2.4);
+  let h = lerp(c.h, 112, p);
+  let r = h / 2;
+  const press = 1 - 0.05 * bump(t, T.click5 - 0.04, 0.2);
+  w *= press; h *= press;
+  // flood, hold, contract into the dot
+  const f = seg(t, T.flood, 0.3, E.inCubic);
+  const back = seg(t, T.contract, 0.38, E.inOutCubic);
+  if (t >= T.flood) {
+    const big = 4600;
+    const fw = lerp(w, big, f), fh = lerp(h, big, f);
+    w = lerp(fw, 100, back); h = lerp(fh, 100, back); r = Math.min(w, h) / 2;
+  }
+  cbox(st, cx, cy, w, h, r);
+  st.style.background = mix('#14161a', '#ffe14a', seg(t, T.contract + 0.22, 0.16, E.inOutCubic));
+  const fs = lerp(22, 38, p);
+  ['#s1', '#s2', '#s3', '#s4'].forEach(id => ($(id).style.fontSize = fs + 'px'));
+  // swap labels: the old one leaves fast, the new one enters a beat-fraction later
+  const sw = (id, tin, tout) => { const pin = seg(t, tin, 0.34, E.outQuint), pout = seg(t, tout, 0.18, E.inCubic); $(id + ' .m > span').style.transform = `translateY(${((1 - pin) * 120 - pout * 150).toFixed(2)}%)`; };
+  sw('#s1', -1, T.s2 - 0.12); sw('#s2', T.s2 + 0.07, T.s3 - 0.12); sw('#s3', T.s3 + 0.07, T.s4 - 0.12); sw('#s4', T.s4 + 0.07, T.flood - 0.12);
+  const pct = Math.round(seg(t, T.s3 + 0.1, 0.62, E.inOutCubic) * 100);
+  $('#pct').textContent = '%' + pct;
+  const fill = $('#stfill');
+  const fp = seg(t, T.s3 + 0.1, 0.62, E.inOutCubic) * (1 - seg(t, T.s4, 0.2, E.inCubic));
+  box(fill, 0, h - 7, w * fp, 7);
+}
+
+window.seek = async function (t) {
+  camera(t);
+  logo(t);
+  grid(t);
+  postCard(t);
+  phone(t);
+  chat(t);
+  // the phone layer pushes out to the left as the Dosya card opens
+  $('#layer').style.transform = `translateX(${(-1500 * seg(t, T.dos, 0.6, E.inOutQuint)).toFixed(1)}px)`;
+  dosya(t);
+  status(t);
+  cursor(t);
+};
+
+(async () => {
+  await K.ready();
+  measure();
+  await window.seek(0);
+  window.__ready = true;
+  // ?t=16.8 shows one still frame (used for the deck's print poster).
+  const st = new URLSearchParams(location.search).get('t');
+  if (st) await window.seek(parseFloat(st));
+  // Opened with ?play (the deck does this), the film plays once in real time.
+  if (/play/.test(location.search + location.hash)) {
+    const t0 = performance.now();
+    const tick = async () => {
+      const t = Math.min((performance.now() - t0) / 1000, window.DURATION);
+      await window.seek(t);
+      if (t < window.DURATION) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+})();
+</script>
+</body>
+</html>

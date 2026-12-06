@@ -1,0 +1,1910 @@
+{
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "posts": [
+  "n13_before",
+  "d13_before",
+  "n10_before",
+  "n14_before",
+  "d14_after",
+  "d02_after",
+  "d09_after",
+  "c17",
+  "c16",
+  "c13"
+ ],
+ "verdict_base": {
+  "one_at_a_time_p50": 2.44,
+  "one_at_a_time_p95": 3.284,
+  "together_p50": 2.392,
+  "together_p95": 3.318,
+  "margin_gap_max": 0.25,
+  "one_at_a_time_raw": {
+   "checks": [
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.1837524520014995,
+     "prompt_tokens": 3001,
+     "margin": -2.75
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.1840984289956396,
+     "prompt_tokens": 3033,
+     "margin": -3.375
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.5529467519954778,
+     "prompt_tokens": 3747,
+     "margin": -1.0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.5622187300032238,
+     "prompt_tokens": 3798,
+     "margin": -2.625
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.1903364440004225,
+     "prompt_tokens": 3035,
+     "margin": -2.875
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.1929230989990174,
+     "prompt_tokens": 3067,
+     "margin": -3.0625
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.1809468789942912,
+     "prompt_tokens": 3002,
+     "margin": -2.25
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.190797367002233,
+     "prompt_tokens": 3034,
+     "margin": -2.5
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.5514794440023252,
+     "prompt_tokens": 3746,
+     "margin": -0.75
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.5596667479985626,
+     "prompt_tokens": 3797,
+     "margin": -2.875
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.694934479004587,
+     "prompt_tokens": 4093,
+     "margin": -0.875
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.719859140997869,
+     "prompt_tokens": 4144,
+     "margin": -2.625
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.1961990510026226,
+     "prompt_tokens": 3041,
+     "margin": -2.0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.245872188002977,
+     "prompt_tokens": 3092,
+     "margin": -3.5625
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.1839232560014352,
+     "prompt_tokens": 2984,
+     "margin": -2.0625
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.1894176060013706,
+     "prompt_tokens": 3016,
+     "margin": -2.75
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.5606188630044926,
+     "prompt_tokens": 3749,
+     "margin": -0.75
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.5632820900063962,
+     "prompt_tokens": 3800,
+     "margin": -3.0
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.1953454399990733,
+     "prompt_tokens": 3023,
+     "margin": -1.875
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.2434457529961946,
+     "prompt_tokens": 3074,
+     "margin": -3.3125
+    }
+   ],
+   "per_ad_seconds": [
+    2.367850880997139,
+    3.1151654819987016,
+    2.38325954299944,
+    2.371744245996524,
+    3.111146192000888,
+    3.414793620002456,
+    2.4420712390055996,
+    2.373340862002806,
+    3.1239009530108888,
+    2.438791192995268
+   ],
+   "peak_gb": 57.2
+  },
+  "together_raw": [
+   {
+    "seconds": 2.3534788560064044,
+    "margins": [
+     -2.75,
+     -3.375
+    ],
+    "prompt_tokens": 3033
+   },
+   {
+    "seconds": 3.1155781100023887,
+    "margins": [
+     -1.0,
+     -2.625
+    ],
+    "prompt_tokens": 3798
+   },
+   {
+    "seconds": 2.3639521629957017,
+    "margins": [
+     -2.875,
+     -3.0
+    ],
+    "prompt_tokens": 3067
+   },
+   {
+    "seconds": 2.385738785000285,
+    "margins": [
+     -2.3125,
+     -2.625
+    ],
+    "prompt_tokens": 3034
+   },
+   {
+    "seconds": 3.1524863519953215,
+    "margins": [
+     -0.625,
+     -2.75
+    ],
+    "prompt_tokens": 3797
+   },
+   {
+    "seconds": 3.4536729409956024,
+    "margins": [
+     -0.875,
+     -2.875
+    ],
+    "prompt_tokens": 4144
+   },
+   {
+    "seconds": 2.3913958229968557,
+    "margins": [
+     -2.0625,
+     -3.625
+    ],
+    "prompt_tokens": 3092
+   },
+   {
+    "seconds": 2.3394579119994887,
+    "margins": [
+     -1.875,
+     -2.75
+    ],
+    "prompt_tokens": 3016
+   },
+   {
+    "seconds": 3.1033560630021384,
+    "margins": [
+     -0.75,
+     -3.0
+    ],
+    "prompt_tokens": 3800
+   },
+   {
+    "seconds": 2.391703729997971,
+    "margins": [
+     -1.875,
+     -3.25
+    ],
+    "prompt_tokens": 3074
+   }
+  ]
+ },
+ "verdict_v1": {
+  "one_at_a_time_p50": 2.993,
+  "one_at_a_time_p95": 3.995,
+  "together_p50": 2.953,
+  "together_p95": 3.995,
+  "margin_gap_max": 0.375,
+  "one_at_a_time_raw": {
+   "checks": [
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.4563183450009092,
+     "prompt_tokens": 3001,
+     "margin": 2.9375
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.4665435070055537,
+     "prompt_tokens": 3033,
+     "margin": 1.25
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.8931950409969431,
+     "prompt_tokens": 3747,
+     "margin": 6.8125
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.9076188940016436,
+     "prompt_tokens": 3798,
+     "margin": -4.375
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.4705752000008943,
+     "prompt_tokens": 3035,
+     "margin": 1.25
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.475187839998398,
+     "prompt_tokens": 3067,
+     "margin": 0.0
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.458812665005098,
+     "prompt_tokens": 3002,
+     "margin": 3.625
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.4704084859986324,
+     "prompt_tokens": 3034,
+     "margin": 1.625
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.8989107449961011,
+     "prompt_tokens": 3746,
+     "margin": 1.0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.9083501779969083,
+     "prompt_tokens": 3797,
+     "margin": -4.8125
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 2.0604388599967933,
+     "prompt_tokens": 4093,
+     "margin": -2.375
+    },
+    {
+     "rule": "sunum",
+     "seconds": 2.0874469359987415,
+     "prompt_tokens": 4144,
+     "margin": -9.5625
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.4667339849984273,
+     "prompt_tokens": 3041,
+     "margin": -1.625
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.5297275689954404,
+     "prompt_tokens": 3092,
+     "margin": -9.8125
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 1.46652682399872,
+     "prompt_tokens": 2984,
+     "margin": 1.5
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.4640872450036113,
+     "prompt_tokens": 3016,
+     "margin": 1.25
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.893588560000353,
+     "prompt_tokens": 3749,
+     "margin": 0.25
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.901818373000424,
+     "prompt_tokens": 3800,
+     "margin": -5.6875
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 1.4689783380017616,
+     "prompt_tokens": 3023,
+     "margin": -0.5
+    },
+    {
+     "rule": "sunum",
+     "seconds": 1.520587217004504,
+     "prompt_tokens": 3074,
+     "margin": -10.5
+    }
+   ],
+   "per_ad_seconds": [
+    2.922861852006463,
+    3.8008139349985868,
+    2.9457630399992922,
+    2.9292211510037305,
+    3.8072609229930094,
+    4.147885795995535,
+    2.9964615539938677,
+    2.9306140690023312,
+    3.795406933000777,
+    2.9895655550062656
+   ],
+   "peak_gb": 57.7
+  },
+  "together_raw": [
+   {
+    "seconds": 2.871609626003192,
+    "margins": [
+     2.875,
+     1.0
+    ],
+    "prompt_tokens": 3033
+   },
+   {
+    "seconds": 3.7727618089993484,
+    "margins": [
+     6.875,
+     -4.25
+    ],
+    "prompt_tokens": 3798
+   },
+   {
+    "seconds": 2.887866083998233,
+    "margins": [
+     1.375,
+     0.125
+    ],
+    "prompt_tokens": 3067
+   },
+   {
+    "seconds": 2.890717192000011,
+    "margins": [
+     3.75,
+     1.5
+    ],
+    "prompt_tokens": 3034
+   },
+   {
+    "seconds": 3.7738613140027155,
+    "margins": [
+     1.0,
+     -4.75
+    ],
+    "prompt_tokens": 3797
+   },
+   {
+    "seconds": 4.153305382998951,
+    "margins": [
+     -2.5,
+     -9.5
+    ],
+    "prompt_tokens": 4144
+   },
+   {
+    "seconds": 2.9432084639993263,
+    "margins": [
+     -1.5,
+     -9.875
+    ],
+    "prompt_tokens": 3092
+   },
+   {
+    "seconds": 2.8828555029976997,
+    "margins": [
+     1.125,
+     1.5
+    ],
+    "prompt_tokens": 3016
+   },
+   {
+    "seconds": 3.8004534320061794,
+    "margins": [
+     0.375,
+     -5.5625
+    ],
+    "prompt_tokens": 3800
+   },
+   {
+    "seconds": 2.9629453140005353,
+    "margins": [
+     -0.625,
+     -10.53125
+    ],
+    "prompt_tokens": 3074
+   }
+  ]
+ },
+ "think_base": {
+  "posts": 4,
+  "one_at_a_time_p50": 103.653,
+  "one_at_a_time_max": 111.039,
+  "check_p50": 55.494,
+  "together_p50": 58.459,
+  "together_max": 58.69,
+  "think_tokens_mean": 469.8,
+  "tokens_per_second_one_request": 9.2,
+  "tokens_per_second_together": 17.2,
+  "one_at_a_time_raw": {
+   "checks": [
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 56.009250240000256,
+     "think_tokens": 518,
+     "cap_hit": true,
+     "margin": 17.625,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 33.95068475599692,
+     "think_tokens": 311,
+     "cap_hit": false,
+     "margin": -23.625,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "ortulu_reklam",
+     "seconds": 40.072692057001404,
+     "think_tokens": 365,
+     "cap_hit": false,
+     "margin": 16.765625,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 56.24540872399666,
+     "think_tokens": 518,
+     "cap_hit": true,
+     "margin": -15.125,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 55.3932125930005,
+     "think_tokens": 511,
+     "cap_hit": false,
+     "margin": 21.21875,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 55.59459845600213,
+     "think_tokens": 518,
+     "cap_hit": true,
+     "margin": -19.625,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "indirim_fiyat",
+     "seconds": 54.58846233299846,
+     "think_tokens": 499,
+     "cap_hit": false,
+     "margin": 20.34375,
+     "prompt_tokens": 0
+    },
+    {
+     "rule": "sunum",
+     "seconds": 56.45023664600012,
+     "think_tokens": 518,
+     "cap_hit": true,
+     "margin": -23.125,
+     "prompt_tokens": 0
+    }
+   ],
+   "per_ad_seconds": [
+    89.95993499599717,
+    96.31810078099807,
+    110.98781104900263,
+    111.03869897899858
+   ],
+   "peak_gb": 59.2
+  },
+  "together_raw": [
+   {
+    "seconds": 52.03058866200445,
+    "think_tokens": [
+     460,
+     455
+    ],
+    "margins": [
+     19.5,
+     -23.875
+    ]
+   },
+   {
+    "seconds": 58.690273086998786,
+    "think_tokens": [
+     420,
+     518
+    ],
+    "margins": [
+     18.1875,
+     -17.5625
+    ]
+   },
+   {
+    "seconds": 58.33111721799651,
+    "think_tokens": [
+     518,
+     518
+    ],
+    "margins": [
+     21.1875,
+     -14.7421875
+    ]
+   },
+   {
+    "seconds": 58.5862353420016,
+    "think_tokens": [
+     518,
+     518
+    ],
+    "margins": [
+     20.65625,
+     -22.75
+    ]
+   }
+  ]
+ },
+ "reply_single_together": {
+  "p50": 23.176,
+  "p95": 32.907,
+  "first_answer_p50": 2.575,
+  "answer_tokens_mean": 205.5,
+  "raw": [
+   {
+    "id": "n13_before",
+    "seconds": 27.90480911299528,
+    "first_answer_seconds": 2.5040714099959587,
+    "answer_tokens": [
+     234,
+     46
+    ],
+    "prompt_tokens": [
+     3404,
+     3434
+    ]
+   },
+   {
+    "id": "d13_before",
+    "seconds": 21.996965129001183,
+    "first_answer_seconds": 3.265844982000999,
+    "answer_tokens": [
+     174,
+     109
+    ],
+    "prompt_tokens": [
+     4157,
+     4205
+    ]
+   },
+   {
+    "id": "n10_before",
+    "seconds": 24.355071053003485,
+    "first_answer_seconds": 2.5693971319997218,
+    "answer_tokens": [
+     203,
+     47
+    ],
+    "prompt_tokens": [
+     3438,
+     3468
+    ]
+   },
+   {
+    "id": "n14_before",
+    "seconds": 26.973822259998997,
+    "first_answer_seconds": 2.494024724997871,
+    "answer_tokens": [
+     227,
+     46
+    ],
+    "prompt_tokens": [
+     3405,
+     3435
+    ]
+   },
+   {
+    "id": "d14_after",
+    "seconds": 37.00028122700314,
+    "first_answer_seconds": 3.2549016610064427,
+    "answer_tokens": [
+     314,
+     23
+    ],
+    "prompt_tokens": [
+     4156,
+     4204
+    ]
+   },
+   {
+    "id": "d02_after",
+    "seconds": 6.179276841998217,
+    "first_answer_seconds": 3.623525001996313,
+    "answer_tokens": [
+     23,
+     23
+    ],
+    "prompt_tokens": [
+     4497,
+     4545
+    ]
+   },
+   {
+    "id": "d09_after",
+    "seconds": 5.145857258998149,
+    "first_answer_seconds": 2.5763815699974657,
+    "answer_tokens": [
+     23,
+     23
+    ],
+    "prompt_tokens": [
+     3445,
+     3493
+    ]
+   },
+   {
+    "id": "c17",
+    "seconds": 24.556130197997845,
+    "first_answer_seconds": 2.496478606000892,
+    "answer_tokens": [
+     203,
+     110
+    ],
+    "prompt_tokens": [
+     3387,
+     3417
+    ]
+   },
+   {
+    "id": "c16",
+    "seconds": 17.44917880799767,
+    "first_answer_seconds": 3.277767263993155,
+    "answer_tokens": [
+     131,
+     23
+    ],
+    "prompt_tokens": [
+     4159,
+     4207
+    ]
+   },
+   {
+    "id": "c13",
+    "seconds": 8.020109172997763,
+    "first_answer_seconds": 2.572668558997975,
+    "answer_tokens": [
+     23,
+     50
+    ],
+    "prompt_tokens": [
+     3427,
+     3475
+    ]
+   }
+  ]
+ },
+ "merged_v1": {
+  "base_weights_gb": 46.9,
+  "verdict": {
+   "ads": 10,
+   "checks": 20,
+   "check_p50": 1.227,
+   "check_p95": 1.697,
+   "ad_p50": 2.451,
+   "ad_p95": 3.284,
+   "prompt_tokens_mean": 3364.0,
+   "peak_gb": 57.2
+  },
+  "margin_gap_max": 1.125,
+  "margin_gap_mean": 0.1338,
+  "sign_flips": 2,
+  "base_restore_gap_max": 0.0,
+  "ids": [
+   [
+    "d01_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d01_before",
+    "sunum"
+   ],
+   [
+    "d01_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d01_after",
+    "sunum"
+   ],
+   [
+    "d02_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d02_before",
+    "sunum"
+   ],
+   [
+    "d02_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d02_after",
+    "sunum"
+   ],
+   [
+    "d03_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d03_before",
+    "sunum"
+   ],
+   [
+    "d03_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d03_after",
+    "sunum"
+   ],
+   [
+    "d04_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d04_before",
+    "sunum"
+   ],
+   [
+    "d04_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d04_after",
+    "sunum"
+   ],
+   [
+    "d05_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d05_before",
+    "sunum"
+   ],
+   [
+    "d05_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d05_after",
+    "sunum"
+   ],
+   [
+    "d06_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d06_before",
+    "sunum"
+   ],
+   [
+    "d06_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d06_after",
+    "sunum"
+   ],
+   [
+    "d07_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d07_before",
+    "sunum"
+   ],
+   [
+    "d07_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d07_after",
+    "sunum"
+   ],
+   [
+    "d08_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d08_before",
+    "sunum"
+   ],
+   [
+    "d08_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d08_after",
+    "sunum"
+   ],
+   [
+    "d09_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d09_before",
+    "sunum"
+   ],
+   [
+    "d09_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d09_after",
+    "sunum"
+   ],
+   [
+    "d10_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d10_before",
+    "sunum"
+   ],
+   [
+    "d10_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d10_after",
+    "sunum"
+   ],
+   [
+    "d11_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d11_before",
+    "sunum"
+   ],
+   [
+    "d11_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d11_after",
+    "sunum"
+   ],
+   [
+    "d12_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d12_before",
+    "sunum"
+   ],
+   [
+    "d12_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d12_after",
+    "sunum"
+   ],
+   [
+    "d13_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d13_before",
+    "sunum"
+   ],
+   [
+    "d13_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d13_after",
+    "sunum"
+   ],
+   [
+    "d14_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d14_before",
+    "sunum"
+   ],
+   [
+    "d14_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d14_after",
+    "sunum"
+   ],
+   [
+    "d15_before",
+    "ortulu_reklam"
+   ],
+   [
+    "d15_before",
+    "sunum"
+   ],
+   [
+    "d15_after",
+    "ortulu_reklam"
+   ],
+   [
+    "d15_after",
+    "sunum"
+   ],
+   [
+    "n01_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n01_before",
+    "sunum"
+   ],
+   [
+    "n01_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n01_after",
+    "sunum"
+   ],
+   [
+    "n02_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n02_before",
+    "sunum"
+   ],
+   [
+    "n02_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n02_after",
+    "sunum"
+   ],
+   [
+    "n03_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n03_before",
+    "sunum"
+   ],
+   [
+    "n03_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n03_after",
+    "sunum"
+   ],
+   [
+    "n04_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n04_before",
+    "sunum"
+   ],
+   [
+    "n04_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n04_after",
+    "sunum"
+   ],
+   [
+    "n05_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n05_before",
+    "sunum"
+   ],
+   [
+    "n05_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n05_after",
+    "sunum"
+   ],
+   [
+    "n06_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n06_before",
+    "sunum"
+   ],
+   [
+    "n06_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n06_after",
+    "sunum"
+   ],
+   [
+    "n07_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n07_before",
+    "sunum"
+   ],
+   [
+    "n07_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n07_after",
+    "sunum"
+   ],
+   [
+    "n08_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n08_before",
+    "sunum"
+   ],
+   [
+    "n08_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n08_after",
+    "sunum"
+   ],
+   [
+    "n09_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n09_before",
+    "sunum"
+   ],
+   [
+    "n09_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n09_after",
+    "sunum"
+   ],
+   [
+    "n10_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n10_before",
+    "sunum"
+   ],
+   [
+    "n10_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n10_after",
+    "sunum"
+   ],
+   [
+    "n11_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n11_before",
+    "sunum"
+   ],
+   [
+    "n11_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n11_after",
+    "sunum"
+   ],
+   [
+    "n12_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n12_before",
+    "sunum"
+   ],
+   [
+    "n12_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n12_after",
+    "sunum"
+   ],
+   [
+    "n13_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n13_before",
+    "sunum"
+   ],
+   [
+    "n13_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n13_after",
+    "sunum"
+   ],
+   [
+    "n14_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n14_before",
+    "sunum"
+   ],
+   [
+    "n14_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n14_after",
+    "sunum"
+   ],
+   [
+    "n15_before",
+    "indirim_fiyat"
+   ],
+   [
+    "n15_before",
+    "sunum"
+   ],
+   [
+    "n15_after",
+    "indirim_fiyat"
+   ],
+   [
+    "n15_after",
+    "sunum"
+   ],
+   [
+    "s01_before",
+    "indirim_fiyat"
+   ],
+   [
+    "s01_before",
+    "sunum"
+   ],
+   [
+    "s01_after",
+    "indirim_fiyat"
+   ],
+   [
+    "s01_after",
+    "sunum"
+   ],
+   [
+    "c01",
+    "indirim_fiyat"
+   ],
+   [
+    "c01",
+    "sunum"
+   ],
+   [
+    "c02",
+    "indirim_fiyat"
+   ],
+   [
+    "c02",
+    "sunum"
+   ],
+   [
+    "c03",
+    "indirim_fiyat"
+   ],
+   [
+    "c03",
+    "sunum"
+   ],
+   [
+    "c04",
+    "indirim_fiyat"
+   ],
+   [
+    "c04",
+    "sunum"
+   ],
+   [
+    "c05",
+    "indirim_fiyat"
+   ],
+   [
+    "c05",
+    "sunum"
+   ],
+   [
+    "c06",
+    "indirim_fiyat"
+   ],
+   [
+    "c06",
+    "sunum"
+   ],
+   [
+    "c07",
+    "indirim_fiyat"
+   ],
+   [
+    "c07",
+    "sunum"
+   ],
+   [
+    "c08",
+    "indirim_fiyat"
+   ],
+   [
+    "c08",
+    "sunum"
+   ],
+   [
+    "c09",
+    "indirim_fiyat"
+   ],
+   [
+    "c09",
+    "sunum"
+   ],
+   [
+    "c10",
+    "indirim_fiyat"
+   ],
+   [
+    "c10",
+    "sunum"
+   ],
+   [
+    "c11",
+    "ortulu_reklam"
+   ],
+   [
+    "c11",
+    "sunum"
+   ],
+   [
+    "c12",
+    "ortulu_reklam"
+   ],
+   [
+    "c12",
+    "sunum"
+   ],
+   [
+    "c13",
+    "ortulu_reklam"
+   ],
+   [
+    "c13",
+    "sunum"
+   ],
+   [
+    "c14",
+    "ortulu_reklam"
+   ],
+   [
+    "c14",
+    "sunum"
+   ],
+   [
+    "c15",
+    "indirim_fiyat"
+   ],
+   [
+    "c15",
+    "sunum"
+   ],
+   [
+    "c16",
+    "ortulu_reklam"
+   ],
+   [
+    "c16",
+    "sunum"
+   ],
+   [
+    "c17",
+    "indirim_fiyat"
+   ],
+   [
+    "c17",
+    "sunum"
+   ],
+   [
+    "c18",
+    "indirim_fiyat"
+   ],
+   [
+    "c18",
+    "sunum"
+   ],
+   [
+    "c19",
+    "indirim_fiyat"
+   ],
+   [
+    "c19",
+    "sunum"
+   ],
+   [
+    "c20",
+    "ortulu_reklam"
+   ],
+   [
+    "c20",
+    "sunum"
+   ]
+  ],
+  "base": [
+   -0.375,
+   -2.4375,
+   -1.5,
+   -3.1875,
+   -0.125,
+   -2.5625,
+   -0.875,
+   -2.75,
+   -1.875,
+   -3.625,
+   -2.125,
+   -3.5,
+   -1.625,
+   -3.625,
+   -2.0,
+   -4.125,
+   -1.75,
+   -3.25,
+   -1.75,
+   -3.3125,
+   -1.8125,
+   -3.6875,
+   -2.0,
+   -3.5,
+   -2.1875,
+   -3.875,
+   -2.0625,
+   -3.9375,
+   -1.875,
+   -3.6875,
+   -2.0625,
+   -3.875,
+   -1.875,
+   -3.6875,
+   -1.9375,
+   -3.625,
+   -1.25,
+   -3.25,
+   -1.375,
+   -3.0625,
+   -1.625,
+   -3.75,
+   -1.75,
+   -4.0,
+   -2.3125,
+   -3.875,
+   -2.4375,
+   -3.6875,
+   -1.125,
+   -2.5625,
+   -0.875,
+   -2.875,
+   -1.125,
+   -3.3125,
+   -0.625,
+   -2.75,
+   -2.1875,
+   -3.9375,
+   -2.1875,
+   -3.6875,
+   -1.625,
+   -1.875,
+   -1.625,
+   -1.375,
+   -3.0,
+   -3.5,
+   -3.0625,
+   -3.3125,
+   -3.25,
+   -3.875,
+   -3.25,
+   -3.6875,
+   -2.875,
+   -3.375,
+   -2.8125,
+   -3.125,
+   -2.4375,
+   -2.9375,
+   -2.625,
+   -3.0625,
+   -2.5,
+   -3.0,
+   -2.5,
+   -3.125,
+   -2.625,
+   -2.875,
+   -2.875,
+   -3.0625,
+   -1.6875,
+   -1.5,
+   -2.1875,
+   -2.0625,
+   -2.6875,
+   -3.625,
+   -2.875,
+   -3.3125,
+   -2.875,
+   -3.125,
+   -2.9375,
+   -3.0625,
+   -2.125,
+   -3.0,
+   -2.375,
+   -2.9375,
+   -1.625,
+   -3.125,
+   -1.625,
+   -2.4375,
+   -2.875,
+   -3.4375,
+   -2.75,
+   -3.375,
+   -2.1875,
+   -2.5,
+   -2.1875,
+   -2.3125,
+   -2.125,
+   -3.4375,
+   -2.8125,
+   -2.875,
+   -2.6875,
+   -2.0,
+   -3.25,
+   -2.4375,
+   -3.5625,
+   -3.6875,
+   -3.5,
+   -3.5625,
+   -4.5,
+   -3.9375,
+   -4.125,
+   -3.4375,
+   -4.625,
+   -3.6875,
+   -4.5625,
+   -3.75,
+   -2.9375,
+   -3.25,
+   -2.875,
+   -3.375,
+   -3.0,
+   -3.25,
+   -3.25,
+   -3.5,
+   -2.125,
+   -3.9375,
+   -1.75,
+   -3.75,
+   -1.875,
+   -3.125,
+   -1.75,
+   -3.75,
+   -3.9375,
+   -3.25,
+   -0.875,
+   -3.0,
+   -2.0625,
+   -2.75,
+   -5.125,
+   -4.25,
+   -4.375,
+   -3.0,
+   -2.125,
+   -3.75
+  ],
+  "v1_unmerged": [
+   8.4375,
+   -6.5,
+   -0.625,
+   -7.5625,
+   2.125,
+   -9.625,
+   -2.375,
+   -9.4375,
+   7.125,
+   -11.15625,
+   -0.125,
+   -10.96875,
+   3.8125,
+   -10.9375,
+   0.125,
+   -10.84375,
+   2.6875,
+   -10.90625,
+   2.625,
+   -10.84375,
+   6.25,
+   -11.1875,
+   0.0,
+   -9.625,
+   5.1875,
+   -10.46875,
+   -0.25,
+   -10.25,
+   6.5,
+   -10.9375,
+   0.875,
+   -11.03125,
+   6.125,
+   -10.34375,
+   -1.5,
+   -9.625,
+   6.375,
+   -7.6875,
+   -0.125,
+   -4.1875,
+   7.25,
+   -11.5,
+   0.75,
+   -11.0625,
+   1.375,
+   -10.0625,
+   -1.875,
+   -10.375,
+   6.75,
+   -4.375,
+   0.5,
+   -3.625,
+   7.375,
+   -3.625,
+   1.0,
+   -4.75,
+   6.5,
+   -10.5,
+   -0.5,
+   -9.25,
+   6.0625,
+   3.5,
+   0.75,
+   2.8125,
+   0.875,
+   -1.375,
+   -0.75,
+   -1.625,
+   1.625,
+   0.0,
+   0.125,
+   0.0,
+   1.625,
+   0.375,
+   -0.75,
+   0.625,
+   0.5,
+   0.625,
+   -0.875,
+   0.5,
+   2.875,
+   1.75,
+   1.375,
+   1.125,
+   3.125,
+   1.375,
+   1.25,
+   0.75,
+   4.6875,
+   7.375,
+   4.125,
+   4.875,
+   0.75,
+   1.125,
+   -1.0,
+   0.5,
+   1.25,
+   0.0,
+   -0.625,
+   -1.0,
+   6.375,
+   2.5625,
+   1.25,
+   1.0,
+   5.1875,
+   1.75,
+   5.4375,
+   3.6875,
+   2.875,
+   0.875,
+   2.0,
+   0.875,
+   3.75,
+   1.5,
+   -1.5,
+   2.25,
+   3.8125,
+   -3.3125,
+   0.5,
+   0.75,
+   -1.25,
+   5.75,
+   -4.125,
+   3.875,
+   -6.4375,
+   -5.875,
+   1.75,
+   -2.75,
+   -7.375,
+   -7.1875,
+   -6.5,
+   -1.375,
+   -4.875,
+   -6.75,
+   -8.4375,
+   -8.625,
+   -0.5,
+   0.25,
+   -1.125,
+   0.875,
+   -0.125,
+   0.0,
+   -1.75,
+   -2.625,
+   -1.125,
+   -9.625,
+   0.625,
+   -9.0625,
+   -0.5,
+   -10.53125,
+   1.875,
+   -9.1875,
+   -2.125,
+   -2.375,
+   0.375,
+   -5.8125,
+   1.375,
+   1.625,
+   -10.8125,
+   -8.8125,
+   -5.5625,
+   0.875,
+   -1.0,
+   -9.9375
+  ],
+  "v1_merged": [
+   8.375,
+   -6.25,
+   -0.625,
+   -7.5,
+   3.25,
+   -9.5625,
+   -2.25,
+   -9.375,
+   6.9375,
+   -11.15625,
+   0.0,
+   -10.875,
+   3.375,
+   -10.8125,
+   0.375,
+   -10.75,
+   2.75,
+   -10.84375,
+   2.75,
+   -10.75,
+   5.875,
+   -11.3125,
+   -0.25,
+   -9.4375,
+   5.0625,
+   -10.46875,
+   0.0,
+   -10.0625,
+   6.5,
+   -10.875,
+   1.0,
+   -10.96875,
+   5.75,
+   -10.375,
+   -1.5,
+   -9.8125,
+   6.25,
+   -7.3125,
+   -0.125,
+   -4.3125,
+   6.9375,
+   -11.1875,
+   0.875,
+   -11.0625,
+   1.25,
+   -9.9375,
+   -1.875,
+   -10.4375,
+   6.625,
+   -4.4375,
+   0.625,
+   -3.5,
+   7.4375,
+   -3.8125,
+   1.125,
+   -4.75,
+   6.375,
+   -10.3125,
+   -0.375,
+   -8.875,
+   5.9375,
+   3.5,
+   1.125,
+   2.875,
+   0.75,
+   -1.375,
+   -0.625,
+   -1.625,
+   1.625,
+   -0.125,
+   0.0,
+   -0.25,
+   1.625,
+   0.375,
+   -0.625,
+   0.625,
+   0.5,
+   0.5,
+   -1.0,
+   0.375,
+   3.0,
+   1.375,
+   1.375,
+   1.0,
+   3.125,
+   1.375,
+   1.25,
+   1.0,
+   4.5,
+   7.125,
+   3.9375,
+   4.875,
+   0.75,
+   1.125,
+   -0.875,
+   0.25,
+   1.25,
+   0.0,
+   -0.5,
+   -1.0,
+   6.5,
+   2.0,
+   1.125,
+   1.0,
+   5.1875,
+   2.0,
+   5.25,
+   3.6875,
+   3.0,
+   1.0,
+   1.875,
+   0.75,
+   3.5625,
+   1.375,
+   -1.5,
+   2.125,
+   3.9375,
+   -2.5,
+   0.375,
+   0.875,
+   -1.375,
+   5.4375,
+   -4.125,
+   3.9375,
+   -6.625,
+   -5.625,
+   1.5,
+   -2.625,
+   -6.875,
+   -7.125,
+   -6.375,
+   -1.625,
+   -5.125,
+   -6.875,
+   -8.5625,
+   -8.375,
+   -0.5,
+   0.125,
+   -1.125,
+   0.875,
+   0.0,
+   0.25,
+   -1.75,
+   -2.875,
+   -1.125,
+   -9.6875,
+   0.875,
+   -9.0,
+   -0.5,
+   -10.34375,
+   1.5,
+   -9.125,
+   -2.0,
+   -2.125,
+   0.5,
+   -5.8125,
+   1.375,
+   1.625,
+   -10.8125,
+   -8.75,
+   -5.625,
+   1.0,
+   -0.875,
+   -10.0
+  ]
+ }
+}

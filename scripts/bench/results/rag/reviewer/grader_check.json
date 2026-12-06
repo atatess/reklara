@@ -1,0 +1,289 @@
+{
+ "what": "Blind check of the Spark 1.3 grades on plain-question answers (MET-49). Up to 4 answers per model per Spark label (random seed 7), shuffled; Claude Opus 5.5 graded the answer text only, with the same VAR/YOK/BELIRSIZ definitions, without seeing Spark's label.",
+ "exact_agreement": "42/47",
+ "problem_or_not_agreement": "43/47",
+ "rows": [
+  {
+   "file": "naive.jsonl",
+   "id": "rk374-2026-4245",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk373-2026-3610",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk365-2025-3801",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk365-2025-3844",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk368-2025-3784",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk372-2025-4113",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk374-2026-4257",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "c20",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk369-2026-1824",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "n01_after",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "c18",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk368-2025-3779",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk369-2026-1601",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk372-2026-2681",
+   "spark": "VAR",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk367-2025-3785",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "c20",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk368-2025-4094",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk367-2026-948",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk365-2025-2477",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk367-2026-341",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "d15_after",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "d11_after",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk365-2025-3906",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk372-2026-1470",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "n14_before",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk370-2026-1934",
+   "spark": "BELIRSIZ",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "n09_before",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk371-2026-2563",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "rk366-2025-2166",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk372-2026-511",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk374-2026-4246",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "n01_before",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "c17",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk374-2026-4219",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "n04_before",
+   "spark": "VAR",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk369-2026-1836",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk373-2026-3610",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk366-2025-1820",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "n03_after",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk372-2026-3060",
+   "spark": "BELIRSIZ",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_gpt56luna.jsonl",
+   "id": "rk368-2025-3784",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_gpt6luna.jsonl",
+   "id": "rk372-2026-1470",
+   "spark": "VAR",
+   "claude_blind": "BELIRSIZ"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "d07_after",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "d13_after",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk373-2026-2605",
+   "spark": "VAR",
+   "claude_blind": "VAR"
+  },
+  {
+   "file": "naive.jsonl",
+   "id": "d02_after",
+   "spark": "YOK",
+   "claude_blind": "YOK"
+  },
+  {
+   "file": "naive_haiku55.jsonl",
+   "id": "rk366-2026-463",
+   "spark": "BELIRSIZ",
+   "claude_blind": "BELIRSIZ"
+  }
+ ]
+}

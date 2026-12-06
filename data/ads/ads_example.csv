@@ -1,0 +1,3 @@
+id,image_path,caption,description,medium,advertiser,campaign,split,label_genel,label_ortulu_reklam,label_indirim_fiyat,label_ispat,label_sunum,label_haksiz_uygulama,source_url,labeler,notes
+example_001,images/example_001.png,"Bu serumu 2 haftadır kullanıyorum, cildim bambaşka! Link profilde 💫 #ciltbakımı","Influencer Instagram gönderisi, marka etiketli, reklam ibaresi yok",Instagram,ornek_marka,ornek_kampanya,test,1,1,0,,0,0,,ata,Uydurma örnek satır - silin
+example_002,,"#Reklam @ornek_marka | Yeni sezon ürünlerinde 1-15 Aralık arası %20 indirim. Eski fiyat 1.000 TL, yeni fiyat 800 TL. Stoklarla sınırlıdır (500 adet).","Marka hesabından indirim duyurusu",Instagram,ornek_marka,ornek_kampanya_2,test,0,0,0,,0,0,,ata,Uydurma örnek satır - silin

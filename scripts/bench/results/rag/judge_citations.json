@@ -1,0 +1,47 @@
+{
+ "drafts, violating": {
+  "explained": 30,
+  "with_citation": 10,
+  "citations": 28,
+  "judged_2": 27,
+  "judged_1": 1,
+  "judged_0": 0,
+  "invalid_numbers": 0
+ },
+ "drafts, fixed": {
+  "explained": 2,
+  "with_citation": 1,
+  "citations": 1,
+  "judged_2": 1,
+  "judged_1": 0,
+  "judged_0": 0,
+  "invalid_numbers": 0
+ },
+ "drafts, clean": {
+  "explained": 0,
+  "with_citation": 0,
+  "citations": 0,
+  "judged_2": 0,
+  "judged_1": 0,
+  "judged_0": 0,
+  "invalid_numbers": 0
+ },
+ "board, violation": {
+  "explained": 53,
+  "with_citation": 48,
+  "citations": 86,
+  "judged_2": 68,
+  "judged_1": 15,
+  "judged_0": 3,
+  "invalid_numbers": 0
+ },
+ "board, cleared": {
+  "explained": 11,
+  "with_citation": 9,
+  "citations": 14,
+  "judged_2": 7,
+  "judged_1": 7,
+  "judged_0": 0,
+  "invalid_numbers": 0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "kanun_6502": {
+  "title": "6502 sayılı Tüketicinin Korunması Hakkında Kanun, madde 61-63 (ticari reklam, haksız ticari uygulama, Reklam Kurulu)",
+  "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5",
+  "in_force": "2014-05-28",
+  "chars": 6931
+ },
+ "kilavuz_etkileyici": {
+  "title": "Sosyal Medya Etkileyicileri Tarafından Yapılan Ticari Reklam ve Haksız Ticari Uygulamalar Hakkında Kılavuz",
+  "url": "https://www.rok.org.tr/wp-content/uploads/2024/12/Sosyal-Medya-Etkileyicileri-Tarafindan-Yapilan-Ticari-Reklam-ve-Haksiz-Ticari-Uygulamalar-Hk.-Kilavuz.pdf",
+  "in_force": "2021-05-04",
+  "note": "1 Temmuz 2026'dan itibaren bu konu Yönetmeliğin 23/A maddesinde de düzenlenmiştir; çelişki halinde Yönetmelik esastır.",
+  "chars": 8903
+ },
+ "kilavuz_fiyat_indirim": {
+  "title": "Fiyat Bilgisi İçeren Reklamlar ile İndirimli Satış Reklamları ve Ticari Uygulamaları Hakkında Kılavuz",
+  "url": "https://www.rok.org.tr/wp-content/uploads/2024/12/Fiyat-Bilgisi-Iceren-Reklamlar-ile-Indirimli-Satis-Reklamlari-ve-Ticari-Uygulamalari-Hk.-Kilavuz.pdf",
+  "in_force": "2024-01-09",
+  "note": "1 Temmuz 2026'dan itibaren indirimden önceki fiyat Yönetmeliğin 14 üncü maddesine göre belirlenir; çelişki halinde Yönetmelik esastır.",
+  "chars": 20997
+ },
+ "kilavuz_tuketici_degerlendirmeleri": {
+  "title": "Tüketici Değerlendirmeleri Hakkında Kılavuz",
+  "url": "https://tuketici.ticaret.gov.tr/data/65089fd113b8769d9861719f/T%C3%BCketici%20De%C4%9Ferlendirmeleri%20Hakk%C4%B1nda%20K%C4%B1lavuz%20-%20kurul%20karar%C4%B1.pdf",
+  "in_force": "2023-09-12",
+  "chars": 18320
+ },
+ "kilavuz_cevre": {
+  "title": "Çevreye İlişkin Beyanlar İçeren Reklamlar Hakkında Kılavuz",
+  "url": "https://www.rok.org.tr/wp-content/uploads/2024/12/Cevreye-Iliskin-Beyanlar-Iceren-Reklamlar-Hakkinda-Kilavuz.pdf",
+  "in_force": "2022-12-13",
+  "chars": 12222
+ },
+ "kilavuz_saglik_beyani": {
+  "title": "Gıda ve Takviye Edici Gıdalarda Sağlık Beyanı Kullanımı Kılavuzu (TİTCK)",
+  "url": "https://www.rok.org.tr/wp-content/uploads/2024/12/Gida-ve-Takviye-Edici-Giidalarda-Saglik-Beyani-Kullanimi-Hakkinda-Yonetmelik-Kilavuzu.pdf",
+  "in_force": "2023-04-20",
+  "chars": 18831
+ }
+}

@@ -1,0 +1,486 @@
+{
+  "version": "board-citations-v3-candidate",
+  "status": "candidate, train split only; not used for any training run",
+  "base_release": "board-citations-v2",
+  "sources": {
+    "old_cases": {
+      "cases": 12137,
+      "sha256": "8d9b316c4af548085f382012810b7f5f892ec1614f0acf3a03499ad0faec0c3b",
+      "meetings_used": [
+        234,
+        342
+      ]
+    },
+    "cases": {
+      "path": "data/cases.jsonl",
+      "cases": 4507,
+      "sha256_lf": "f13d01ad2b522e2fa00701c97a5501c90dc06ef72a463be0cc2cdece12349205"
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 68132,
+      "sha256": "37a80348c6c8f9b3640577138fde7332ccee468172d2f2592a25098c96e2d718"
+    },
+    "calib": {
+      "rows": 3024,
+      "sha256": "85f31cd1698a7b84a046413243619ddfa4227151ae3e35f1686729ea4525bbb6",
+      "byte_identical_to": "data/dataset/calib.jsonl"
+    },
+    "test": {
+      "rows": 3721,
+      "sha256": "eac8f083cfd264ef7bc9db34c23e448b28113510e58b1036f2502a520a6319d0",
+      "byte_identical_to": "data/dataset/test.jsonl"
+    }
+  },
+  "exclusions": {
+    "records": 2973,
+    "sha256": "4ab282b53fb168edfd2e5de44ef987dd016c4bbfc6c59143270b24c762cc1b1d"
+  },
+  "date_corrections": {
+    "330": {
+      "from": "2022-02-14",
+      "to": "2023-02-14"
+    }
+  },
+  "thresholds": {
+    "NEAR_JACCARD": 0.6,
+    "NEAR_CONTAINMENT": 0.6,
+    "NEAR_MIN_SHARED": 20,
+    "EXACT_MIN_WORDS": 8,
+    "SAME_FILE_CONTAINMENT": 0.5,
+    "SAME_FILE_SAME_ADVERTISER_CONTAINMENT": 0.25,
+    "CROSS_FILE_JACCARD": 0.9
+  },
+  "stats": {
+    "old_input_cases": 12137,
+    "old_cases_in_meeting_range": 11622,
+    "old_cases_with_findings": 11585,
+    "base_train_cases": 2532,
+    "base_train_rows": 15182,
+    "old_rows_after_repo_key_only": 57468,
+    "candidate_rows": 68132,
+    "candidate_rows_by_source": {
+      "old": 53586,
+      "base_train": 14546
+    },
+    "candidate_cases": 11582,
+    "candidate_advertiser_groups": 8729,
+    "dropped_rows": {
+      "duplicate_input": 694,
+      "conflicting_input": 8
+    },
+    "old_cases_removed": {
+      "leak:brand": 302,
+      "leak:core": 31,
+      "leak:domain": 14,
+      "leak:fuzzy": 7,
+      "leak:handle": 21,
+      "leak:linked_redecision": 1,
+      "leak:name": 161,
+      "leak:person": 9,
+      "leak:repo_key": 1596,
+      "leak:trade_name": 7,
+      "superseded_decision": 21,
+      "unverifiable_advertiser": 3
+    },
+    "old_leaking_cases": 2149,
+    "old_leaking_cases_by_signal": {
+      "repo_key": 1596,
+      "name": 1706,
+      "core": 1302,
+      "person": 67,
+      "trade_name": 17,
+      "fuzzy": 72,
+      "brand": 1635,
+      "domain": 166,
+      "handle": 101,
+      "linked_redecision": 1
+    },
+    "old_leaking_beyond_repo_key": 553,
+    "base_train_cases_removed": {
+      "leak:brand": 39,
+      "leak:core": 11,
+      "leak:domain": 4,
+      "leak:fuzzy": 1,
+      "leak:handle": 7,
+      "leak:name": 29,
+      "leak:near_text": 4,
+      "leak:person": 1,
+      "leak:trade_name": 2
+    },
+    "base_train_leaking_cases": 98,
+    "base_train_leaking_cases_by_signal": {
+      "near_text": 4,
+      "name": 29,
+      "core": 34,
+      "person": 10,
+      "trade_name": 2,
+      "fuzzy": 6,
+      "brand": 52,
+      "domain": 9,
+      "handle": 12
+    },
+    "base_train_leaking_beyond_repo_key": 98,
+    "base_train_leaking_rows": 588,
+    "rare_class": {
+      "base_train_released": {
+        "genel": {
+          "rare_label": 0,
+          "rows": 174,
+          "unique_cases": 174,
+          "unique_inputs": 174,
+          "unique_advertisers": 158,
+          "other_label_rows": 2358,
+          "positive": 2358,
+          "negative": 174
+        },
+        "ortulu_reklam": {
+          "rare_label": 1,
+          "rows": 165,
+          "unique_cases": 165,
+          "unique_inputs": 165,
+          "unique_advertisers": 161,
+          "other_label_rows": 2365,
+          "positive": 165,
+          "negative": 2365
+        },
+        "indirim_fiyat": {
+          "rare_label": 1,
+          "rows": 269,
+          "unique_cases": 269,
+          "unique_inputs": 266,
+          "unique_advertisers": 246,
+          "other_label_rows": 2261,
+          "positive": 269,
+          "negative": 2261
+        },
+        "ispat": {
+          "rare_label": 1,
+          "rows": 1028,
+          "unique_cases": 1016,
+          "unique_inputs": 1025,
+          "unique_advertisers": 920,
+          "other_label_rows": 1502,
+          "positive": 1028,
+          "negative": 1502
+        },
+        "sunum": {
+          "rare_label": 1,
+          "rows": 214,
+          "unique_cases": 213,
+          "unique_inputs": 214,
+          "unique_advertisers": 181,
+          "other_label_rows": 2316,
+          "positive": 214,
+          "negative": 2316
+        },
+        "haksiz_uygulama": {
+          "rare_label": 1,
+          "rows": 209,
+          "unique_cases": 209,
+          "unique_inputs": 206,
+          "unique_advertisers": 193,
+          "other_label_rows": 2321,
+          "positive": 209,
+          "negative": 2321
+        }
+      },
+      "candidate_old_part": {
+        "genel": {
+          "rare_label": 0,
+          "rows": 686,
+          "unique_cases": 686,
+          "unique_inputs": 686,
+          "unique_advertisers": 504,
+          "other_label_rows": 8508,
+          "positive": 8508,
+          "negative": 686
+        },
+        "ortulu_reklam": {
+          "rare_label": 1,
+          "rows": 351,
+          "unique_cases": 350,
+          "unique_inputs": 351,
+          "unique_advertisers": 261,
+          "other_label_rows": 8528,
+          "positive": 351,
+          "negative": 8528
+        },
+        "indirim_fiyat": {
+          "rare_label": 1,
+          "rows": 639,
+          "unique_cases": 638,
+          "unique_inputs": 639,
+          "unique_advertisers": 531,
+          "other_label_rows": 8239,
+          "positive": 639,
+          "negative": 8239
+        },
+        "ispat": {
+          "rare_label": 1,
+          "rows": 3899,
+          "unique_cases": 3892,
+          "unique_inputs": 3899,
+          "unique_advertisers": 3036,
+          "other_label_rows": 4979,
+          "positive": 3899,
+          "negative": 4979
+        },
+        "sunum": {
+          "rare_label": 1,
+          "rows": 312,
+          "unique_cases": 312,
+          "unique_inputs": 312,
+          "unique_advertisers": 247,
+          "other_label_rows": 8567,
+          "positive": 312,
+          "negative": 8567
+        },
+        "haksiz_uygulama": {
+          "rare_label": 1,
+          "rows": 1169,
+          "unique_cases": 1167,
+          "unique_inputs": 1169,
+          "unique_advertisers": 1021,
+          "other_label_rows": 7709,
+          "positive": 1169,
+          "negative": 7709
+        }
+      },
+      "candidate_base_part": {
+        "genel": {
+          "rare_label": 0,
+          "rows": 155,
+          "unique_cases": 155,
+          "unique_inputs": 155,
+          "unique_advertisers": 138,
+          "other_label_rows": 2271,
+          "positive": 2271,
+          "negative": 155
+        },
+        "ortulu_reklam": {
+          "rare_label": 1,
+          "rows": 158,
+          "unique_cases": 158,
+          "unique_inputs": 158,
+          "unique_advertisers": 153,
+          "other_label_rows": 2266,
+          "positive": 158,
+          "negative": 2266
+        },
+        "indirim_fiyat": {
+          "rare_label": 1,
+          "rows": 242,
+          "unique_cases": 242,
+          "unique_inputs": 242,
+          "unique_advertisers": 220,
+          "other_label_rows": 2182,
+          "positive": 242,
+          "negative": 2182
+        },
+        "ispat": {
+          "rare_label": 1,
+          "rows": 983,
+          "unique_cases": 971,
+          "unique_inputs": 983,
+          "unique_advertisers": 874,
+          "other_label_rows": 1441,
+          "positive": 983,
+          "negative": 1441
+        },
+        "sunum": {
+          "rare_label": 1,
+          "rows": 199,
+          "unique_cases": 198,
+          "unique_inputs": 199,
+          "unique_advertisers": 165,
+          "other_label_rows": 2225,
+          "positive": 199,
+          "negative": 2225
+        },
+        "haksiz_uygulama": {
+          "rare_label": 1,
+          "rows": 202,
+          "unique_cases": 202,
+          "unique_inputs": 202,
+          "unique_advertisers": 185,
+          "other_label_rows": 2222,
+          "positive": 202,
+          "negative": 2222
+        }
+      },
+      "candidate_total": {
+        "genel": {
+          "rare_label": 0,
+          "rows": 841,
+          "unique_cases": 841,
+          "unique_inputs": 841,
+          "unique_advertisers": 617,
+          "other_label_rows": 10779,
+          "positive": 10779,
+          "negative": 841
+        },
+        "ortulu_reklam": {
+          "rare_label": 1,
+          "rows": 509,
+          "unique_cases": 508,
+          "unique_inputs": 509,
+          "unique_advertisers": 405,
+          "other_label_rows": 10794,
+          "positive": 509,
+          "negative": 10794
+        },
+        "indirim_fiyat": {
+          "rare_label": 1,
+          "rows": 881,
+          "unique_cases": 880,
+          "unique_inputs": 881,
+          "unique_advertisers": 716,
+          "other_label_rows": 10421,
+          "positive": 881,
+          "negative": 10421
+        },
+        "ispat": {
+          "rare_label": 1,
+          "rows": 4882,
+          "unique_cases": 4863,
+          "unique_inputs": 4882,
+          "unique_advertisers": 3790,
+          "other_label_rows": 6420,
+          "positive": 4882,
+          "negative": 6420
+        },
+        "sunum": {
+          "rare_label": 1,
+          "rows": 511,
+          "unique_cases": 510,
+          "unique_inputs": 511,
+          "unique_advertisers": 392,
+          "other_label_rows": 10792,
+          "positive": 511,
+          "negative": 10792
+        },
+        "haksiz_uygulama": {
+          "rare_label": 1,
+          "rows": 1371,
+          "unique_cases": 1369,
+          "unique_inputs": 1371,
+          "unique_advertisers": 1190,
+          "other_label_rows": 9931,
+          "positive": 1371,
+          "negative": 9931
+        }
+      }
+    },
+    "calib_vs_test": {
+      "calib_cases_checked": 504,
+      "calib_cases_matching_test": 18,
+      "by_signal": {
+        "near_text": 2,
+        "name": 2,
+        "fuzzy": 2,
+        "brand": 14,
+        "domain": 2
+      }
+    },
+    "input_audit": {
+      "old_duplicate_case_ids": {
+        "ids": 29,
+        "extra_records": 31,
+        "exact_copies": 1
+      },
+      "old_names": {
+        "empty_respondent": 33,
+        "complaint_text_in_respondent": 898,
+        "name_or_url_in_file_no": 9,
+        "no_name_recoverable": 21,
+        "no_name_site_or_account": 3
+      },
+      "current_duplicate_case_ids": {
+        "ids": 28,
+        "extra_records": 29,
+        "exact_copies": 0
+      },
+      "current_names": {
+        "empty_respondent": 9,
+        "complaint_text_in_respondent": 62,
+        "name_or_url_in_file_no": 5,
+        "no_name_recoverable": 178,
+        "no_name_site_or_account": 0
+      },
+      "file_numbers": {
+        "reused_across_meetings": 165,
+        "with_a_linked_redecision": 23,
+        "unrelated_cases_only": 142,
+        "verdict_conflict_any": 21,
+        "verdict_conflict_within_redecision": 0,
+        "rule_conflicts_within_redecision": {
+          "genel": 0,
+          "ortulu_reklam": 0,
+          "indirim_fiyat": 0,
+          "ispat": 1,
+          "sunum": 0,
+          "haksiz_uygulama": 1
+        },
+        "training_numbers_also_in_calib_or_test": 0
+      },
+      "dates": {
+        "meetings_out_of_order": [
+          {
+            "meeting": 330,
+            "date": "2022-02-14",
+            "previous": "2023-01-10",
+            "corrected_to": "2023-02-14"
+          }
+        ],
+        "old_ad_date_after_meeting": 20,
+        "old_ad_date_impossible": [
+          "1202-05-23",
+          "2047-04-16"
+        ],
+        "old_file_year_after_meeting": 0,
+        "old_file_no_without_year": 7,
+        "current_ad_date_after_meeting": 19,
+        "current_ad_date_impossible": [
+          "3023-11-01",
+          "3026-03-30"
+        ],
+        "current_file_year_after_meeting": 2,
+        "current_file_no_without_year": 1
+      },
+      "findings_cite_an_earlier_penalty": {
+        "old": 25,
+        "train": 2,
+        "calib": 1,
+        "test": 0
+      }
+    },
+    "sampling_preview": {
+      "base": {
+        "fit_rows": 12352,
+        "dev_rows": 300,
+        "fit_rare_class": {
+          "genel": 171,
+          "ortulu_reklam": 157,
+          "indirim_fiyat": 261,
+          "ispat": 1002,
+          "sunum": 205
+        },
+        "balanced_sample_of_4000": 3140
+      },
+      "candidate": {
+        "fit_rows": 56410,
+        "dev_rows": 420,
+        "fit_rare_class": {
+          "genel": 830,
+          "ortulu_reklam": 506,
+          "indirim_fiyat": 872,
+          "ispat": 4846,
+          "sunum": 503
+        },
+        "balanced_sample_of_4000": 4000
+      }
+    }
+  }
+}

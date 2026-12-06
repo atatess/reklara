@@ -1,0 +1,16 @@
+{
+  "name": "Reklara",
+  "short_name": "Reklara",
+  "description": "Instagram gönderini paylaşmadan önce kontrol et.",
+  "lang": "tr",
+  "start_url": "/kontrol",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2f0e8",
+  "theme_color": "#f2f0e8",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

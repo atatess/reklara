@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Reklara promo film</title>
+<!--
+  Reklara, film B: the promo (20 s, 1920x1080, 10 bars at 120 BPM).
+  Adapted from the structure of @twoclipping's "UGC ad generator promo" on Prompt Motion
+  (https://prompt-motion.com/twoclipping-6dd14e): hook on the beats, a word that becomes the
+  product UI, a circle that opens into a dark scene, a wall with a scan line and three picks,
+  the key output as big type, a 3D carousel with a whip, a phone next to a flipping results
+  panel, stats on push cuts, a three-word ticker and the logo.
+  Changed for Reklara: the wall is small sellers' posts (fictional shops), the "winners" are
+  the posts Reklara marks (red = Düzelt, yellow = Kontrol et, no mark = Bulgu yok, no green),
+  the output is the three bands, and the stats are ones with a source in the repo.
+  No full stops in on-screen text. Silent; the cuts sit on a 120 BPM grid.
+-->
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root {
+  --desk:#f2f0e8; --desk-2:#e9e6da; --paper:#fffefb; --ink:#14161a; --ink-2:#454a53; --ink-3:#5f6570; --ink-4:#8b9099;
+  --line:#e0dccf; --hl:#ffe14a; --red:#d92d20; --red-ink:#b42318; --red-wash:#fdecea; --blue:#2a48d4; --blue-wash:#e7ecff;
+  --disp:"Bricolage Grotesque", Figtree, sans-serif; --ui:Figtree, system-ui, sans-serif;
+}
+* { box-sizing:border-box; }
+html, body { margin:0; width:1920px; height:1080px; overflow:hidden; background:var(--desk); font-family:var(--ui); color:var(--ink); -webkit-font-smoothing:antialiased; font-feature-settings:"ss01","cv11"; }
+#stage { position:absolute; inset:0; overflow:hidden; background:var(--desk); }
+.a { position:absolute; left:0; top:0; }
+.full { position:absolute; left:0; top:0; width:1920px; height:1080px; }
+.m { display:inline-block; clip-path: inset(0 -0.8em 0 -0.8em); padding:.22em 0 .18em; margin:-.22em 0 -.18em; vertical-align:top; }
+.m > span { display:inline-block; transform:translateY(120%); }
+.disp { font-family:var(--disp); font-weight:700; font-stretch:82%; letter-spacing:-.04em; line-height:1; white-space:nowrap; }
+.nw { white-space:nowrap; }
+
+/* hook and composer */
+#hook .w { position:absolute; font-size:168px; }
+#hookHl { background:var(--hl); border-radius:18px 26px 20px 28px / 26px 20px 26px 18px; }
+#comp { background:var(--paper); box-shadow: 0 2px 0 rgb(20 22 26 / .03), 0 40px 80px -36px rgb(20 22 26 / .35); }
+#compIn { width:1100px; height:300px; }
+.btn { background:var(--ink); color:#fff; border-radius:999px; display:flex; align-items:center; justify-content:center; font-weight:600; white-space:nowrap; }
+#caret { width:3px; height:46px; background:var(--ink); }
+
+/* dark scene */
+#dark { background:var(--ink); }
+.wc { position:absolute; width:260px; height:324px; background:var(--paper); border-radius:16px; overflow:hidden; }
+.wc img { width:260px; height:260px; object-fit:cover; display:block; }
+.wcap { position:absolute; left:16px; top:279px; font-size:17px; font-weight:600; white-space:nowrap; color:var(--ink); }
+.wcap .k { position:relative; }
+.wcap .hlk { position:absolute; left:-4px; right:-4px; top:1px; bottom:0; background:var(--hl); border-radius:4px 7px 5px 8px; transform-origin:0 50%; z-index:-1; }
+.wdim { position:absolute; inset:0; background:var(--ink); }
+.wchip { position:absolute; height:38px; padding:0 14px; border-radius:999px; display:flex; align-items:center; gap:7px; font-size:17px; font-weight:700; white-space:nowrap; transform-origin:0% 100%; }
+.wchip.red { background:var(--red-wash); color:var(--red-ink); border:1.5px solid #f6c9c3; }
+.wchip.yel { background:var(--hl); color:var(--ink); }
+#scan { width:3px; height:1080px; background:var(--hl); }
+#scanWash { width:220px; height:1080px; background:linear-gradient(90deg, rgb(255 225 74 / 0), rgb(255 225 74 / .07)); }
+
+.band { position:absolute; left:250px; display:flex; align-items:baseline; gap:0; white-space:nowrap; }
+.band .big { font-size:150px; color:var(--paper); position:relative; }
+.band .desc { position:absolute; left:820px; font-size:36px; font-weight:500; color:#b9bcc3; white-space:nowrap; }
+#b2hl { background:var(--hl); border-radius:16px 24px 18px 26px / 24px 18px 24px 16px; transform-origin:0 50%; }
+
+/* carousel */
+#ringWrap { perspective:1600px; perspective-origin:50% 44%; }
+#ring { position:absolute; left:960px; top:470px; transform-style:preserve-3d; }
+.rc, .rf { position:absolute; left:-170px; top:-170px; width:340px; height:340px; backface-visibility:hidden; border-radius:18px; overflow:hidden; }
+.rc img, .rf img { width:100%; height:100%; object-fit:cover; display:block; }
+.rf img { transform:scaleY(-1); }
+.rf { -webkit-mask-image: linear-gradient(180deg, rgb(0 0 0 / .32), rgb(0 0 0 / 0) 55%); mask-image: linear-gradient(180deg, rgb(0 0 0 / .32), rgb(0 0 0 / 0) 55%); }
+.rdim { position:absolute; inset:0; background:var(--ink); }
+
+/* phone and panel */
+#light { background:var(--desk); }
+#hero { overflow:hidden; visibility:hidden; }
+#cur { visibility:hidden; }
+#hero img { width:100%; height:100%; object-fit:cover; display:block; }
+#phone { background:var(--paper); border:12px solid var(--ink); border-radius:62px; box-shadow:0 40px 80px -36px rgb(20 22 26 / .38); }
+.R { background:var(--hl); color:var(--ink); font-family:var(--disp); font-weight:800; font-stretch:80%; display:flex; align-items:center; justify-content:center; border-radius:12px; }
+.bub { position:absolute; border-radius:22px; font-size:19px; font-weight:500; white-space:nowrap; overflow:hidden; }
+.dots { position:absolute; display:flex; gap:7px; }
+.dots i { width:10px; height:10px; border-radius:50%; background:var(--ink-4); display:block; }
+#panelWrap { perspective:2200px; }
+#flip { position:absolute; transform-style:preserve-3d; }
+.face { position:absolute; inset:0; backface-visibility:hidden; background:var(--paper); border-radius:28px; box-shadow:0 2px 0 rgb(20 22 26 / .03), 0 36px 70px -28px rgb(20 22 26 / .34); overflow:hidden; }
+.lab { font-size:17px; font-weight:700; letter-spacing:.18em; color:var(--ink-3); white-space:nowrap; }
+.badge1 { width:28px; height:28px; border:2.5px solid var(--red); color:var(--red); border-radius:50%; font-size:16px; font-weight:700; display:inline-flex; align-items:center; justify-content:center; background:var(--paper); }
+.m > span.badge1 { display:inline-flex; }
+
+/* stats, ticker, logo */
+.stat .num { font-size:300px; font-stretch:78%; }
+.stat .lbl { font-size:44px; font-weight:600; color:var(--ink); white-space:nowrap; }
+.stat .src { font-size:22px; font-weight:500; color:var(--ink-3); white-space:nowrap; }
+#tick { font-size:210px; }
+#tick .sep { display:inline-block; width:34px; height:34px; border-radius:50%; background:var(--ink); margin:0 70px; vertical-align:middle; position:relative; top:-0.12em; }
+#tick .yel { background:var(--hl); border-radius:18px 26px 20px 28px / 26px 20px 26px 18px; padding:0 .06em; }
+#lhl { background:var(--hl); border-radius:22px 30px 24px 34px / 34px 24px 30px 22px; }
+#lword { font-family:var(--disp); font-weight:800; font-stretch:78%; font-size:190px; line-height:1; letter-spacing:-.045em; white-space:nowrap; }
+.lineTxt { font-size:38px; font-weight:600; color:var(--ink-2); white-space:nowrap; }
+#cur { width:42px; height:42px; transform-origin:0 0; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- bar 1-2: hook, composer -->
+  <div id="hookHl" class="a"></div>
+  <div id="hook" class="full disp">
+    <span class="w m" id="w0"><span>Gönderin</span></span>
+    <span class="w m" id="w1"><span>yayına</span></span>
+    <span class="w m" id="w2"><span>çıkmadan</span></span>
+    <span class="w m" id="w3"><span>önce</span></span>
+  </div>
+  <div id="comp" class="a"></div>
+  <div id="compIn" class="a">
+    <div class="a lab" style="left:250px;top:46px"><span class="m"><span>YENİ KONTROL</span></span></div>
+    <div class="a" id="cThumb" style="left:40px;top:40px;width:180px;height:220px;border-radius:16px;overflow:hidden"><img src="img/mum.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="a nw" style="left:250px;top:96px;font-size:44px;font-weight:600;letter-spacing:-.01em"><span id="typed"></span><span id="caret" style="display:inline-block;vertical-align:-8px;margin-left:4px"></span></div>
+    <div class="a nw" style="left:250px;top:164px;font-size:24px;color:var(--ink-3)"><span class="m"><span>@ornek.mumatolyesi · görsel ve açıklama</span></span></div>
+    <div class="a btn" id="cBtn" style="left:820px;top:200px;width:240px;height:70px;font-size:28px">Kontrol et</div>
+  </div>
+
+  <!-- bar 3-5: dark scene -->
+  <div id="dark" class="full">
+    <div id="wall" class="a"></div>
+    <div id="scanWash" class="a"></div>
+    <div id="scan" class="a"></div>
+
+    <div id="bands" class="full">
+      <div class="band disp" id="bd1" style="top:210px">
+        <span class="m big"><span>Düzelt</span></span>
+        <svg class="a" id="b1svg" width="900" height="260" style="overflow:visible"><path id="b1path" fill="none" stroke="#e8463a" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+        <span class="desc m" style="top:62px;font-family:var(--ui);letter-spacing:0;font-stretch:100%"><span>Yeniden kontrol edilmiş açıklama önerisi</span></span>
+      </div>
+      <div class="band disp" id="bd2" style="top:450px">
+        <div id="b2hl" class="a"></div>
+        <span class="m big" id="b2w" style="color:var(--ink)"><span>Kontrol et</span></span>
+        <span class="desc m" style="top:62px;font-family:var(--ui);letter-spacing:0;font-stretch:100%"><span>Kararı netleştirecek tek bilgiyi sorar</span></span>
+      </div>
+      <div class="band disp" id="bd3" style="top:690px">
+        <span class="m big"><span>Bulgu yok</span></span>
+        <span class="desc m" style="top:62px;font-family:var(--ui);letter-spacing:0;font-stretch:100%"><span>Metnine dokunmaz</span></span>
+      </div>
+    </div>
+
+    <div id="ringWrap" class="full"><div id="ring"></div></div>
+  </div>
+
+  <!-- bar 6: light scene with phone and flipping panel -->
+  <div id="light" class="full">
+    <div id="phone" class="a" style="width:420px;height:880px"></div>
+    <div id="phIn" class="a" style="width:396px;height:856px">
+      <div class="a nw" style="left:34px;top:18px;font-size:18px;font-weight:700">09:41</div>
+      <div class="a" style="left:148px;top:12px;width:100px;height:32px;border-radius:16px;background:var(--ink)"></div>
+      <div class="a R" style="left:22px;top:60px;width:44px;height:44px;font-size:26px">R</div>
+      <div class="a nw" style="left:80px;top:60px;font-size:21px;font-weight:700">Reklara</div>
+      <div class="a nw" style="left:80px;top:86px;font-size:15px;color:var(--ink-3)">reklara</div>
+      <div class="a" style="left:0;top:122px;width:396px;height:1.5px;background:var(--line)"></div>
+      <div class="a" id="pbub" style="left:140px;top:140px;width:240px;height:308px;border-radius:20px;background:var(--paper);box-shadow:0 10px 30px -14px rgb(20 22 26 / .3)"></div>
+      <div class="a nw" id="pcap" style="left:152px;top:398px;font-size:15px;line-height:20px"><span class="m"><span><b>ornek.mumatolyesi</b></span></span><br><span class="m"><span style="color:var(--ink-2)">Tüm mumlarda %50…</span></span></div>
+      <div class="a R" id="pav" style="left:16px;top:590px;width:32px;height:32px;font-size:19px;border-radius:9px">R</div>
+      <div class="bub" id="ptype" style="left:58px;top:564px;width:84px;height:56px;background:#ecebe4"><div class="dots" style="left:20px;top:23px"><i></i><i></i><i></i></div></div>
+      <div class="bub" id="preply" style="left:58px;top:500px;width:300px;height:120px;background:var(--paper);border:1.5px solid var(--line);border-left:5px solid var(--red)">
+        <div class="a nw" style="left:16px;top:16px;font-size:17px;line-height:26px">
+          <span class="m"><span style="display:inline-flex;gap:8px;align-items:center"><span style="background:var(--red-wash);color:var(--red-ink);border:1.5px solid #f6c9c3;border-radius:999px;padding:1px 10px;font-weight:700">〰 Düzelt</span><span style="font-weight:600;color:var(--ink-2)">1 yer</span></span></span><br>
+          <span class="m"><span style="margin-top:6px">İşaretledim, gerekçesi Dosya'da</span></span><br>
+          <span class="m"><span style="color:var(--blue);font-weight:600">Dosya'yı aç →</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="panelWrap" class="full">
+      <div id="flip">
+        <div class="face" id="front">
+          <div class="a lab" style="left:56px;top:60px"><span class="m"><span>KONTROL EDİLİYOR</span></span></div>
+          <div class="a disp" style="left:52px;top:104px;font-size:78px"><span class="m"><span>Üç kurala bakıyorum</span></span></div>
+          <div class="a" style="left:56px;top:250px;display:flex;flex-direction:column;gap:22px;font-size:28px;font-weight:600;white-space:nowrap">
+            <span class="m"><span>Fiyat ve indirim</span></span>
+            <span class="m"><span>İşbirliği ve reklam etiketi</span></span>
+            <span class="m"><span>Sunum ve iddialar</span></span>
+          </div>
+          <div class="a" style="left:56px;top:520px;width:608px;height:10px;border-radius:5px;background:var(--desk-2)"></div>
+          <div class="a" id="bar" style="left:56px;top:520px;width:608px;height:10px;border-radius:5px;background:var(--ink);transform-origin:0 50%"></div>
+        </div>
+        <div class="face" id="back" style="transform:rotateY(180deg)">
+          <div class="a" style="left:52px;top:54px;display:flex;align-items:center;gap:14px">
+            <span style="width:36px;height:3px;background:var(--red);display:inline-block"></span><span class="lab" style="color:var(--ink)">DOSYA</span>
+          </div>
+          <svg class="a" width="720" height="620" style="overflow:visible"><path id="stampPath" fill="none" stroke="#d92d20" stroke-width="4.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+          <div class="a disp" style="left:470px;top:36px;width:200px;text-align:center;font-weight:800;font-size:56px;color:var(--red-ink)"><span class="m"><span>Düzelt</span></span></div>
+          <div class="a" style="left:52px;top:120px;width:150px;height:150px;border-radius:14px;overflow:hidden"><img src="img/mum.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="a lab" style="left:228px;top:126px"><span>GÖNDERİ AÇIKLAMAN</span></div>
+          <div class="a nw" id="bcap" style="left:228px;top:160px;font-size:24px;font-weight:500;line-height:1.5">Kış indirimi başladı 🕯️ Tüm mumlarda<br><span id="bu">%50 indirim</span>! Kokulu mumlar hariç</div>
+          <svg class="a" width="720" height="620" style="overflow:visible"><path id="buPath" fill="none" stroke="#d92d20" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+          <div class="a" style="left:52px;top:300px;width:616px;height:1.5px;background:var(--line)"></div>
+          <div class="a nw" style="left:52px;top:322px;display:flex;align-items:center;gap:12px;font-size:23px;font-weight:700">
+            <span class="m"><span class="badge1">1</span></span><span class="m"><span style="color:var(--red-ink)">Düzelt</span></span><span class="m"><span>Fiyat ve indirim bilgisi</span></span>
+          </div>
+          <div class="a nw" style="left:668px;top:326px;transform:translateX(-100%);font-size:19px;font-weight:600;color:var(--ink-2)"><span class="m"><span>Madde 14/1</span></span></div>
+          <div class="a" id="bsug" style="left:52px;top:384px;width:616px;height:190px;border:1.5px solid #d9def5;border-left:6px solid var(--blue);border-radius:16px"></div>
+          <div class="a nw" style="left:82px;top:404px">
+            <div class="lab" style="color:var(--blue)"><span class="m"><span>ÖNERİLEN AÇIKLAMA</span></span></div>
+            <div style="margin-top:12px;font-size:22px;font-weight:500;line-height:1.5"><span class="m"><span>… Tüm mumlarda %50 indirim!</span></span></div>
+            <div style="position:relative;display:inline-block;font-size:22px;font-weight:600;color:var(--blue);line-height:1.5"><span id="bwash" class="a" style="left:-6px;top:2px;height:30px;background:var(--blue-wash);border-radius:6px;transform-origin:0 50%"></span><span id="bline" style="position:relative"></span></div>
+            <div style="margin-top:8px;font-size:18px;font-weight:600;color:var(--blue)"><span class="m"><span>✓ Yeniden kontrol edildi</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- bar 7-8: stats -->
+    <div class="stat full" id="st1">
+      <div class="a disp num" style="left:230px;top:200px"><span class="m"><span id="n1">0 TL</span></span></div>
+      <svg class="a" width="1920" height="1080" style="overflow:visible"><path id="n1path" fill="none" stroke="#d92d20" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+      <div class="a lbl" style="left:240px;top:600px"><span class="m"><span>2026'da bir reklam cezasının alt sınırı</span></span></div>
+      <div class="a src" style="left:240px;top:676px"><span class="m"><span>Kaynak: Ticaret Bakanlığı, 2026 idari para cezaları duyurusu</span></span></div>
+    </div>
+    <div class="stat full" id="st2">
+      <div class="a disp num" style="left:230px;top:200px"><span class="m"><span id="n2">0</span></span></div>
+      <div class="a lbl" style="left:240px;top:600px"><span class="m"><span><span style="position:relative;display:inline-block"><span id="s2hl" class="a" style="left:-6px;top:4px;height:52px;background:var(--hl);border-radius:6px 10px 7px 11px;transform-origin:0 50%"></span><span style="position:relative" id="s2k">Reklam Kurulu</span></span> kararını inceledik</span></span></div>
+      <div class="a src" style="left:240px;top:676px"><span class="m"><span>Kaynak: Reklam Kurulu karar bültenleri</span></span></div>
+    </div>
+    <div class="stat full" id="st3">
+      <div class="a disp num" style="left:230px;top:200px"><span class="m"><span>1 DM</span></span></div>
+      <div class="a lbl" style="left:240px;top:600px"><span class="m"><span>Gönderini paylaş, <span style="color:var(--blue)">sonucu aynı sohbette al</span></span></span></div>
+      <div class="a src" style="left:240px;top:676px"><span class="m"><span>Instagram DM ve web paneli</span></span></div>
+    </div>
+
+    <!-- bar 9: ticker -->
+    <div id="tickWrap" class="full">
+      <div id="tick" class="a disp nw" style="top:420px"></div>
+      <svg id="tickSvg" class="a" width="1920" height="1080" style="overflow:visible"></svg>
+    </div>
+
+    <!-- bar 10: logo -->
+    <div id="lhl" class="a"></div>
+    <div id="lword" class="a"><span class="m L"><span>Reklara</span></span></div>
+    <div id="ltag" class="a lineTxt"><span class="m"><span>Instagram gönderini paylaşmadan önce kontrol et</span></span></div>
+    <div id="llegal" class="a lineTxt" style="font-size:20px;font-weight:500;color:var(--ink-3)"><span class="m"><span>Reklara bir ön kontrol önerisi verir, hukuki görüş değildir</span></span></div>
+  </div>
+
+  <!-- the circle that opens out of the button -->
+  <div id="hero" class="a"><img src="img/mum.jpg"></div>
+  <svg id="cur" class="a" viewBox="0 0 40 40"><path d="M7 4 L7 33 L14.5 26 L19.5 37 L24.5 34.8 L19.6 24.2 L30 23.6 Z" fill="#14161a" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg>
+</div>
+
+<script src="kit.js"></script>
+<script>
+const { clamp, lerp, E, seg, spring, kf, $, $$, show, wavy, loop, boxIn, trNum } = K;
+window.DURATION = 20.0;
+const B = 0.5;  // one beat
+const CX = 960, CY = 540;
+
+const box = (el, x, y, w, h, r) => { el.style.transform = `translate(${x}px,${y}px)`; el.style.width = w + 'px'; el.style.height = h + 'px'; if (r != null) el.style.borderRadius = r + 'px'; };
+const at = (el, x, y, extra = '') => { el.style.transform = `translate(${x}px,${y}px)${extra}`; };
+const bump = (t, a, d = 0.2) => Math.sin(Math.PI * clamp((t - a) / d));
+function mkY(t, tin, tout = 1e9, dur = 0.42) { const pin = seg(t, tin, dur, E.outQuint), pout = seg(t, tout, dur * 0.7, E.inCubic); return (1 - pin) * 120 - pout * 150; }
+const mk = (s, t, tin, tout, dur) => { s.style.transform = `translateY(${mkY(t, tin, tout, dur).toFixed(2)}%)`; };
+const masks = el => Array.from(el.querySelectorAll('.m > span'));
+const mkAll = (el, t, tin, tout = 1e9, st = 0.05, dur = 0.42) => masks(el).forEach((s, i) => mk(s, t, tin + i * st, tout + i * st * 0.4, dur));
+
+// ---------- data ----------
+const WALL = [
+  ['img/kahve.jpg', 'Bu haftanın kahvesi geldi'], ['img/orgu.jpg', 'Yeni örgüler hazır'], ['img/mum.jpg', 'Tüm mumlarda %50 indirim', 'red', '%50 indirim'],
+  ['img/seramik.jpg', 'El yapımı kupalar'], ['img/gen/taki-a.jpg', 'Gümüş küpe koleksiyonu'], ['img/gen/zeytinyagi-a.jpg', 'Bu yılın hasadı'], ['img/gen/kahve-a.jpg', 'Filtre kahve seti'],
+  ['img/gen/mum-a.jpg', 'Kokulu mumlar stokta'], ['img/gen/sabun-a.jpg', 'Lavantalı sabunlar'], ['img/saat.jpg', '1.920 TL · 5–12 Aralık'], ['img/gen/orgu-b.jpg', 'Atkı ve bere'],
+  ['img/sabun.jpg', 'Bayıldım 🌿 @ornek.sabunevi', 'red', '@ornek.sabunevi'], ['img/gen/kahve-b.jpg', 'Sabah kahvesi'], ['img/gen/seramik-a.jpg', 'Tabak seti'],
+  ['img/zeytinyagi.jpg', 'Kahvaltılık sızma'], ['img/taki.jpg', 'Stoklarla sınırlıdır', 'yel', 'Stoklarla sınırlıdır'], ['img/gen/mum-b.jpg', 'Hediye kutusu'], ['img/gen/orgu-a.jpg', 'Bebek hırkası'],
+  ['img/gen/saat-a.jpg', 'Deri kordon saat'], ['img/gen/seramik-b.jpg', 'Fincan takımı'], ['img/gen/taki-b.jpg', 'Halka küpe'],
+];
+const COLS = 7, PX = 286, PY = 350;
+const RING = ['img/mum.jpg', 'img/kahve.jpg', 'img/orgu.jpg', 'img/seramik.jpg', 'img/taki.jpg', 'img/zeytinyagi.jpg', 'img/saat.jpg', 'img/sabun.jpg', 'img/gen/mum-b.jpg', 'img/gen/seramik-a.jpg'];
+const RR = 720, NR = RING.length;
+const PHONE = { x: 470, y: 100, w: 420, h: 880 };
+const PIN = { x: 482, y: 112 };
+const HERO_TO = { x: PIN.x + 148, y: PIN.y + 148, w: 224, h: 224 };
+const PANEL = { x: 1000, y: 230, w: 720, h: 620 };
+const TYPE = 'Tüm mumlarda %50 indirim! 🕯️';
+const BLUE = 'Önceki fiyat: 400 TL · 5–12 Aralık';
+const TICK = [['Gönder', ''], ['Düzelt', 'red'], ['Yayınla', 'yel']];
+
+let M = {};
+
+function build() {
+  const wall = $('#wall');
+  WALL.forEach(([src, cap, mark, key], i) => {
+    const c = document.createElement('div');
+    c.className = 'wc';
+    const capHtml = key ? cap.replace(key, `<span class="k">${mark === 'yel' ? '<span class="hlk"></span>' : ''}<span style="position:relative">${key}</span></span>`) : cap;
+    c.innerHTML = `<img src="${src}"><div class="wcap">${capHtml}</div>` +
+      (mark === 'red' ? `<svg class="a" width="260" height="324"><path fill="none" stroke="#d92d20" stroke-width="2.6" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>` : '') +
+      `<div class="wdim"></div>`;
+    c.dataset.mark = mark || '';
+    wall.appendChild(c);
+    if (mark) {
+      const ch = document.createElement('div');
+      ch.className = 'wchip ' + mark;
+      ch.innerHTML = mark === 'red' ? '〰 Düzelt' : '<span style="width:16px;height:7px;border-radius:2px;background:var(--ink);display:inline-block"></span> Kontrol et';
+      ch.dataset.for = i;
+      wall.appendChild(ch);
+    }
+  });
+  const ring = $('#ring');
+  RING.forEach((src, i) => {
+    const f = document.createElement('div'); f.className = 'rf'; f.innerHTML = `<img src="${src}"><div class="rdim"></div>`; ring.appendChild(f);
+    const c = document.createElement('div'); c.className = 'rc'; c.innerHTML = `<img src="${src}"><div class="rdim"></div>`; ring.appendChild(c);
+  });
+  const tick = $('#tick');
+  let html = '';
+  for (let r = 0; r < 4; r++) TICK.forEach(([w, k]) => { html += `<span class="tw ${k === 'yel' ? 'yel' : ''}" data-k="${k}">${w}</span><span class="sep"></span>`; });
+  tick.innerHTML = html;
+}
+
+function measure() {
+  $$('.m > span').forEach(s => (s.style.transform = 'none'));
+  const hook = $('#hook');
+  // hook layout: two centred lines
+  const ws = [0, 1, 2, 3].map(i => $('#w' + i));
+  const wd = ws.map(w => w.getBoundingClientRect().width);
+  const gap = 44;
+  const l1 = wd[0] + gap + wd[1], l2 = wd[2] + gap + wd[3];
+  M.hook = [
+    [CX - l1 / 2, 330], [CX - l1 / 2 + wd[0] + gap, 330],
+    [CX - l2 / 2, 520], [CX - l2 / 2 + wd[2] + gap, 520],
+  ];
+  M.hookW = wd; M.hookH = ws[3].getBoundingClientRect().height;
+  ws.forEach((w, i) => { w.style.left = M.hook[i][0] + 'px'; w.style.top = M.hook[i][1] + 'px'; });
+  const r3 = $('#w3 > span').getBoundingClientRect();
+  M.hl = { x: r3.left - 20, y: r3.top + r3.height * 0.1, w: r3.width + 40, h: r3.height * 0.86 };
+  // wall marks
+  M.wall = $$('#wall .wc').map(c => { const k = c.querySelector('.k'); return k ? boxIn(k, c)[0] : null; });
+  // band 1 word width for the underline, band 2 for the highlighter
+  M.b1 = boxIn($('#bd1 .big > span'), $('#bd1'))[0];
+  M.b2 = boxIn($('#b2w > span'), $('#bd2'))[0];
+  // panel back: underline under %50 indirim
+  $('#back').style.transform = 'none';
+  M.bu = boxIn($('#bu'), $('#back'))[0];
+  $('#back').style.transform = 'rotateY(180deg)';
+  const bl = $('#bline'); bl.textContent = BLUE; M.bline = bl.getBoundingClientRect().width; bl.textContent = '';
+  M.n1 = (() => { const n = $('#n1'); n.textContent = trNum(99339) + ' TL'; const r = n.getBoundingClientRect(); return { w: r.width, h: r.height }; })();
+  M.s2k = $('#s2k').getBoundingClientRect().width;
+  // ticker word boxes
+  M.tick = $$('#tick .tw').map(w => boxIn(w, $('#tick'))[0]);
+  M.tickW = M.tick[3].x - M.tick[0].x;  // one cycle of three words
+  M.lw = $('#lword').getBoundingClientRect(); M.ltag = $('#ltag').getBoundingClientRect().width; M.llegal = $('#llegal').getBoundingClientRect().width;
+}
+
+// ---------- scenes ----------
+const T = {
+  w: [0.0, 0.5, 1.0, 1.5], hookHl: 1.62, hookOut: 2.0, comp: 2.12, compIn: 2.45, type: 2.62, cursor: 2.95, click: 3.5,
+  drop: 3.55, scan: 4.1, wallOut: 5.85, bands: 6.05, bandsOut: 7.85, ring: 8.0, whip: 9.25, land: 9.78,
+  light: 9.8, typing: 10.35, flip: 11.0, reply: 11.5, statsIn: 12.0, s2: 13.5, s3: 15.0, tick: 16.5, logo: 18.0,
+};
+
+function hook(t) {
+  const on = t < 2.6;
+  show($('#hook'), on);
+  [0, 1, 2, 3].forEach(i => {
+    const s = $('#w' + i + ' > span');
+    const out = i === 3 ? T.comp + 0.02 : T.hookOut + i * 0.05;
+    mk(s, t, T.w[i], out, 0.4);
+  });
+  // highlighter behind "önce", which then becomes the composer card
+  const hl = $('#hookHl');
+  const hw = M.hl.w, hh = M.hl.h;
+  const draw = seg(t, T.hookHl, 0.22, E.outCubic);
+  const mo = seg(t, T.comp, 0.5, E.inOutQuint);
+  show(hl, t >= T.hookHl && t < T.comp + 0.5);
+  const x0 = M.hl.x, y0 = M.hl.y;
+  box(hl, lerp(x0, 410, mo), lerp(y0, 390, mo), lerp(hw * draw, 1100, mo), lerp(hh, 300, mo));
+  hl.style.background = `color-mix(in srgb, #ffe14a ${((1 - mo) * 100).toFixed(1)}%, #fffefb)`;
+  hl.style.borderRadius = mo > 0 ? lerp(20, 30, mo) + 'px' : '';
+}
+
+function composer(t) {
+  const c = $('#comp'), ci = $('#compIn');
+  const on = t >= T.comp + 0.5 && t < T.drop + 0.6;
+  show(c, on); show(ci, t >= T.comp + 0.3 && t < T.drop + 0.6);
+  box(c, 410, 390, 1100, 300, 30);
+  at(ci, 410, 390);
+  mkAll(ci, t, T.compIn, 1e9, 0.08);
+  const th = $('#cThumb');
+  const s = spring(t - (T.compIn - 0.05), 0.72, 2.4);
+  th.style.transform = `scale(${clamp(s, 0, 1.15).toFixed(3)})`;
+  // typing, character by character
+  // type whole graphemes, so the emoji never shows half-built
+  const G = Array.from(new Intl.Segmenter('tr', { granularity: 'grapheme' }).segment(TYPE), x => x.segment);
+  const n = Math.round(seg(t, T.type, 0.75, E.lin) * G.length);
+  $('#typed').textContent = G.slice(0, n).join('');
+  const caret = $('#caret');
+  caret.style.opacity = t < T.type ? 0 : (n < G.length ? 1 : (Math.floor((t - T.type) * 3) % 2 ? 0 : 1));
+  const btn = $('#cBtn');
+  const bs = spring(t - (T.compIn + 0.15), 0.7, 2.4);
+  btn.style.transform = `scale(${(clamp(bs, 0, 1.15) * (1 - 0.06 * bump(t, T.click - 0.04, 0.2))).toFixed(3)})`;
+}
+
+function cursor(t) {
+  const cur = $('#cur');
+  const on = t >= T.cursor && t < T.drop + 0.4;
+  show(cur, on);
+  if (!on) return;
+  const p = kf(t, [[T.cursor, [1500, 1200]], [3.42, [1355, 628], E.outCubic], [3.55, [1355, 628]], [3.95, [1700, 1250], E.inCubic]]);
+  at(cur, p[0], p[1], ` scale(${1 - 0.16 * bump(t, T.click - 0.06, 0.18)})`);
+}
+
+function dark(t) {
+  const d = $('#dark');
+  const on = t >= T.drop && t < T.light + 0.5;
+  show(d, on);
+  if (!on) return;
+  const r = seg(t, T.drop, 0.45, E.inCubic) * 2300;
+  d.style.clipPath = t < T.drop + 0.46 ? `circle(${r.toFixed(1)}px at 1350px 625px)` : 'none';
+
+  // wall: drifts left, pushes up and out on the downbeat
+  const wall = $('#wall');
+  const out = seg(t, T.wallOut, 0.4, E.inOutQuint);
+  const sc = lerp(1.1, 1, seg(t, T.drop, 0.9, E.outCubic));
+  const drift = -60 * (t - T.drop);
+  show(wall, out < 1);
+  wall.style.transform = `translate(${CX + drift}px,${CY - out * 1150}px) scale(${sc})`;
+  const scanX = lerp(-80, 2000, seg(t, T.scan, 1.45, E.lin));
+  show($('#scan'), t >= T.scan && t < T.scan + 1.5);
+  show($('#scanWash'), t >= T.scan && t < T.scan + 1.5);
+  at($('#scan'), scanX, -out * 1150);
+  at($('#scanWash'), scanX - 220, -out * 1150);
+  const cards = $$('#wall .wc');
+  cards.forEach((c, i) => {
+    const col = i % COLS, row = Math.floor(i / COLS);
+    const x = (col - 3) * PX - 130, y = (row - 1) * PY - 162;
+    c.style.transform = `translate(${x}px,${y}px)`;
+    // screen x of this card's centre
+    const sx = CX + drift + ((col - 3) * PX) * sc;
+    const passed = clamp((scanX - sx) / 120);
+    const mark = c.dataset.mark;
+    const dim = c.querySelector('.wdim');
+    dim.style.opacity = mark ? 0 : (0.58 * E.outCubic(passed)).toFixed(3);
+    if (mark) {
+      const k = M.wall[i];
+      const tHit = T.scan + ((sx - lerp(-80, 2000, 0)) / (2080)) * 1.45; // when the scan reaches the card
+      if (mark === 'red') {
+        const path = c.querySelector('path');
+        path.setAttribute('d', wavy(k.x - 1, k.x + k.w + 1, k.y + k.h - 1, 2.4, 10));
+        path.style.strokeDashoffset = 1 - seg(t, tHit + 0.05, 0.28, E.inOutCubic);
+      } else {
+        c.querySelector('.hlk').style.transform = `scaleX(${seg(t, tHit + 0.05, 0.24, E.outCubic)})`;
+      }
+      const ch = $(`#wall .wchip[data-for="${i}"]`);
+      const s = spring(t - (tHit + 0.18), 0.62, 2.8);
+      show(ch, t >= tHit + 0.18);
+      ch.style.transform = `translate(${x + 14}px,${y - 22}px) scale(${clamp(s, 0, 1.2).toFixed(3)})`;
+    }
+  });
+
+  // bands as big type
+  const bandsOn = t >= T.bands - 0.05 && t < T.ring + 0.4;
+  show($('#bands'), bandsOn);
+  if (bandsOn) {
+    const push = seg(t, T.bandsOut, 0.4, E.inOutQuint) * -1150;
+    $('#bands').style.transform = `translateY(${push}px)`;
+    [['#bd1', T.bands], ['#bd2', T.bands + B], ['#bd3', T.bands + 2 * B]].forEach(([id, tin]) => {
+      const ms = masks($(id));
+      mk(ms[0], t, tin, 1e9, 0.45);
+      mk(ms[1], t, tin + 0.22, 1e9, 0.45);
+    });
+    const p1 = $('#b1path');
+    p1.setAttribute('d', wavy(M.b1.x + 4, M.b1.x + M.b1.w - 6, M.b1.y + M.b1.h + 2, 7, 30));
+    p1.style.strokeDashoffset = 1 - seg(t, T.bands + 0.2, 0.36, E.inOutCubic);
+    const hl = $('#b2hl');
+    box(hl, M.b2.x - 20, M.b2.y + 10, M.b2.w + 40, M.b2.h - 6);
+    hl.style.transform += ` scaleX(${seg(t, T.bands + B + 0.16, 0.26, E.outCubic)})`;
+  }
+
+  // carousel with a whip onto the hero
+  const ringOn = t >= T.ring && t < T.light + 0.1;
+  show($('#ringWrap'), ringOn);
+  if (ringOn) {
+    const rise = seg(t, T.ring, 0.45, E.outQuint);
+    const th = kf(t, [[T.ring, 200], [T.whip, 150, E.lin], [T.land, -360, E.inOutCubic]]);
+    $('#ring').style.transform = `translateY(${(1 - rise) * 900}px) translateZ(${-RR}px) rotateX(-4deg) rotateY(${th}deg)`;
+    const cs = $$('#ring .rc'), fs = $$('#ring .rf');
+    cs.forEach((c, i) => {
+      const a = i * (360 / NR);
+      c.style.transform = `rotateY(${a}deg) translateZ(${RR}px)`;
+      fs[i].style.transform = `rotateY(${a}deg) translateZ(${RR}px) translateY(356px)`;
+      const rel = ((a + th) % 360 + 540) % 360 - 180;     // angle from the front
+      const d = (1 - Math.cos((rel * Math.PI) / 180)) / 2;
+      c.querySelector('.rdim').style.opacity = (0.62 * d).toFixed(3);
+      fs[i].querySelector('.rdim').style.opacity = (0.62 * d).toFixed(3);
+    });
+  }
+}
+
+function light(t) {
+  const L = $('#light');
+  const on = t >= T.light;
+  show(L, on);
+  if (!on) return;
+  const wipe = seg(t, T.light, 0.42, E.inOutQuint);
+  L.style.clipPath = `inset(${((1 - wipe) * 100).toFixed(2)}% 0 0 0)`;
+  const sceneOut = seg(t, T.statsIn - 0.02, 0.4, E.inOutQuint) * -1150;
+
+  // hero: from the carousel front to the bubble in the phone
+  const hero = $('#hero');
+  const hp = seg(t, T.light + 0.05, 0.55, E.inOutQuint);
+  box(hero, lerp(CX - 170, HERO_TO.x, hp), lerp(470 - 170 - 14, HERO_TO.y, hp) + sceneOut, lerp(340, HERO_TO.w, hp), lerp(340, HERO_TO.h, hp), lerp(18, 12, hp));
+
+  // phone rises with the wipe
+  const ph = spring(t - T.light, 0.86, 1.8);
+  const py = lerp(1100, PHONE.y, clamp(ph, 0, 1.05)) + sceneOut;
+  box($('#phone'), PHONE.x, py, PHONE.w, PHONE.h, 62);
+  at($('#phIn'), PIN.x, py + 12);
+  mkAll($('#pcap'), t, T.light + 0.55, 1e9, 0.06);
+  // typing, then the reply
+  const pt = $('#ptype');
+  const ts = spring(t - T.typing, 0.66, 2.6) * (1 - seg(t, T.reply, 0.12, E.inCubic));
+  show(pt, t >= T.typing && t < T.reply + 0.12);
+  pt.style.transform = `scale(${clamp(ts, 0, 1.2)})`; pt.style.transformOrigin = '0 100%';
+  Array.from(pt.querySelectorAll('i')).forEach((d, i) => (d.style.transform = `translateY(${(Math.sin((t - T.typing) * 2 * Math.PI * 1.6 - i * 0.9) * 4).toFixed(2)}px)`));
+  const pav = $('#pav'); show(pav, t >= T.typing); pav.style.transform = `scale(${spring(t - T.typing, 0.62, 2.6).toFixed(3)})`;
+  const pr = $('#preply');
+  const rs = spring(t - T.reply, 0.7, 2.4);
+  show(pr, t >= T.reply); pr.style.transformOrigin = '0 100%'; pr.style.transform = `scale(${clamp(rs, 0, 1.2).toFixed(3)})`;
+  mkAll(pr, t, T.reply + 0.12, 1e9, 0.07);
+
+  // panel: slides in, fills, flips into the result
+  const pw = $('#flip');
+  const pin = spring(t - (T.light + 0.15), 0.85, 1.9);
+  const fl = seg(t, T.flip, 0.42, E.inOutCubic);
+  box(pw, PANEL.x + (1 - clamp(pin, 0, 1.05)) * 900, PANEL.y + sceneOut, PANEL.w, PANEL.h);
+  pw.style.transform += ` rotateY(${(-180 * fl).toFixed(2)}deg)`;
+  mkAll($('#front'), t, T.light + 0.3, 1e9, 0.06);
+  $('#bar').style.transform = `scaleX(${seg(t, T.light + 0.5, 0.65, E.inOutCubic)})`;
+  const bk = T.flip + 0.36;
+  mkAll($('#back'), t, bk, 1e9, 0.04);
+  $('#stampPath').setAttribute('d', loop(570, 64, 108, 44, -5));
+  $('#stampPath').style.strokeDashoffset = 1 - seg(t, bk + 0.1, 0.4, E.inOutCubic);
+  const bu = M.bu;
+  $('#buPath').setAttribute('d', wavy(bu.x - 2, bu.x + bu.w + 2, bu.y + bu.h - 3, 3, 13));
+  $('#buPath').style.strokeDashoffset = 1 - seg(t, bk + 0.05, 0.3, E.inOutCubic);
+  const n = Math.round(seg(t, bk + 0.3, 0.45, E.lin) * BLUE.length);
+  $('#bline').textContent = BLUE.slice(0, n);
+  $('#bwash').style.width = (M.bline + 12) + 'px';
+  $('#bwash').style.transform = `scaleX(${n > 0 ? seg(t, bk + 0.3, 0.45, E.lin) : 0})`;
+  show($('#phone'), t < T.statsIn + 0.5); show($('#phIn'), t < T.statsIn + 0.5); show($('#panelWrap'), t < T.statsIn + 0.5);
+
+  stats(t);
+  ticker(t);
+  logo(t);
+}
+
+function stats(t) {
+  // three stats on push cuts
+  const S = [['#st1', T.statsIn, T.s2], ['#st2', T.s2, T.s3], ['#st3', T.s3, T.tick]];
+  S.forEach(([id, tin, tout], k) => {
+    const el = $(id);
+    const pin = seg(t, tin, 0.38, E.inOutQuint), pout = seg(t, tout, 0.38, E.inOutQuint);
+    show(el, t >= tin - 0.01 && pout < 1);
+    el.style.transform = `translateY(${((1 - pin) * 1150 - pout * 1150).toFixed(1)}px)`;
+    const ms = masks(el);
+    ms.forEach((s, i) => mk(s, t, tin + 0.06 + i * 0.1, 1e9, 0.45));
+  });
+  const v1 = 99339 * seg(t, T.statsIn + 0.08, 0.7, E.outExpo);
+  $('#n1').textContent = trNum(v1) + ' TL';
+  const p = $('#n1path');
+  p.setAttribute('d', wavy(244, 230 + M.n1.w - 10, 200 + M.n1.h * 0.86 + 12, 9, 40));
+  p.style.strokeDashoffset = 1 - seg(t, T.statsIn + 0.75, 0.4, E.inOutCubic);
+  const v2 = 4507 * seg(t, T.s2 + 0.08, 0.7, E.outExpo);
+  $('#n2').textContent = trNum(v2);
+  const hl = $('#s2hl');
+  hl.style.width = (M.s2k + 12) + 'px';
+  hl.style.transform = `scaleX(${seg(t, T.s2 + 0.55, 0.28, E.outCubic)})`;
+}
+
+function ticker(t) {
+  const w = $('#tickWrap');
+  const pin = seg(t, T.tick, 0.38, E.inOutQuint), pout = seg(t, T.logo, 0.38, E.inOutQuint);
+  show(w, t >= T.tick - 0.01 && pout < 1);
+  w.style.transform = `translateY(${((1 - pin) * 1150 - pout * 1150).toFixed(1)}px)`;
+  const x = 160 - (t - T.tick) * 620;
+  $('#tick').style.transform = `translateX(${x.toFixed(1)}px)`;
+  // pen marks under the moving words
+  const svg = $('#tickSvg');
+  if (!svg.childElementCount) M.tick.forEach(() => svg.insertAdjacentHTML('beforeend', '<path fill="none" stroke="#d92d20" stroke-width="8" stroke-linecap="round"/>'));
+  const paths = Array.from(svg.children);
+  $$('#tick .tw').forEach((wEl, i) => {
+    const k = wEl.dataset.k, b = M.tick[i];
+    const path = paths[i];
+    if (k === 'red') path.setAttribute('d', wavy(x + b.x, x + b.x + b.w, 420 + b.y + b.h - 18, 9, 38)); else path.setAttribute('d', '');
+  });
+}
+
+function logo(t) {
+  const hl = $('#lhl'), wd = $('#lword');
+  const on = t >= T.logo + 0.05;
+  show(hl, on); show(wd, on); show($('#ltag'), on); show($('#llegal'), on);
+  if (!on) return;
+  const LY = 470;
+  const HW = M.lw.width + 90, HH = 222;
+  const d = seg(t, T.logo + 0.12, 0.42, E.outQuint);
+  box(hl, CX - HW / 2, LY - HH / 2, HW * d, HH);
+  at(wd, CX - M.lw.width / 2, LY - M.lw.height / 2 + 6);
+  mk($('#lword .m > span'), t, T.logo + 0.24, 1e9, 0.55);
+  at($('#ltag'), CX - M.ltag / 2, LY + 150); mkAll($('#ltag'), t, T.logo + 0.62);
+  at($('#llegal'), CX - M.llegal / 2, 1000); mkAll($('#llegal'), t, T.logo + 0.9);
+}
+
+window.seek = async function (t) {
+  show($('#hero'), t >= T.light && t < T.statsIn + 0.5);
+  hook(t);
+  composer(t);
+  dark(t);
+  light(t);
+  cursor(t);
+};
+
+(async () => {
+  build();
+  await K.ready();
+  measure();
+  await window.seek(0);
+  window.__ready = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+{
+ "model": "meta-models/Muse-Glimmer-30B",
+ "dataset": "board-citations-v2",
+ "dtype": "bfloat16",
+ "context_window": 131072,
+ "truncation": "none",
+ "adapter": null,
+ "prompt_tokens": {
+  "test": {
+   "min": 831,
+   "median": 1244,
+   "p99": 2195,
+   "max": 4714
+  },
+  "calib": {
+   "min": 810,
+   "median": 1304,
+   "p99": 2275,
+   "max": 6133
+  }
+ },
+ "peak_vram_gb": 62.2,
+ "methods": {
+  "zero-shot": {
+   "overall_6_rules": {
+    "n": 3721,
+    "macro_auroc": 0.7387165558173584,
+    "macro_f1": 0.288015688015688,
+    "accuracy@0.5": 0.8374092985756517,
+    "accuracy_raw": 0.7301800591238914,
+    "ece": 0.04329221200118303,
+    "brier": 0.11771732458638255
+   },
+   "overall_5_rules": {
+    "n": 3101,
+    "macro_auroc": 0.7539223375903434,
+    "macro_f1": 0.3456188256188256,
+    "accuracy@0.5": 0.8171557562076749,
+    "accuracy_raw": 0.7055788455336988,
+    "ece": 0.05306823340044869,
+    "brier": 0.12976454416592711
+   },
+   "per_rule": {
+    "genel": {
+     "n": 621,
+     "violation_rate": 0.8599033816425121,
+     "auroc": 0.7082741400835163,
+     "brier": 0.114867338842783,
+     "ece": 0.053685402514768894,
+     "accuracy@0.5": 0.8599033816425121,
+     "violations_caught": 0.1348314606741573,
+     "violations_missed": 0.11797752808988764,
+     "compliant_held": 0.034482758620689655,
+     "sent_to_review": 0.7423510466988728,
+     "precision": 0.8599033816425121,
+     "recall": 1.0,
+     "f1": 0.9246753246753247,
+     "accuracy_raw": 0.3075684380032206,
+     "majority_baseline": 0.8599033816425121
+    },
+    "haksiz_uygulama": {
+     "n": 620,
+     "violation_rate": 0.06129032258064516,
+     "auroc": 0.6626876469524327,
+     "brier": 0.05746179568933789,
+     "ece": 0.015878008236605453,
+     "accuracy@0.5": 0.9387096774193548,
+     "violations_caught": 0.13157894736842105,
+     "violations_missed": 0.05263157894736842,
+     "compliant_held": 0.06701030927835051,
+     "sent_to_review": 0.7774193548387097,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "accuracy_raw": 0.853225806451613,
+     "majority_baseline": 0.9387096774193548
+    },
+    "indirim_fiyat": {
+     "n": 620,
+     "violation_rate": 0.1870967741935484,
+     "auroc": 0.9273142446633826,
+     "brier": 0.0839301244047106,
+     "ece": 0.06238230477034627,
+     "accuracy@0.5": 0.8870967741935484,
+     "violations_caught": 0.7931034482758621,
+     "violations_missed": 0.05172413793103448,
+     "compliant_held": 0.07936507936507936,
+     "sent_to_review": 0.17258064516129032,
+     "precision": 0.859375,
+     "recall": 0.47413793103448276,
+     "f1": 0.6111111111111112,
+     "accuracy_raw": 0.8774193548387097,
+     "majority_baseline": 0.8129032258064516
+    },
+    "ispat": {
+     "n": 620,
+     "violation_rate": 0.4258064516129032,
+     "auroc": 0.5830779707184202,
+     "brier": 0.2409260105114568,
+     "ece": 0.048295257184300944,
+     "accuracy@0.5": 0.5935483870967742,
+     "violations_caught": 0.07954545454545454,
+     "violations_missed": 0.07954545454545454,
+     "compliant_held": 0.03089887640449438,
+     "sent_to_review": 0.867741935483871,
+     "precision": 0.625,
+     "recall": 0.11363636363636363,
+     "f1": 0.1923076923076923,
+     "accuracy_raw": 0.5951612903225807,
+     "majority_baseline": 0.5741935483870968
+    },
+    "ortulu_reklam": {
+     "n": 620,
+     "violation_rate": 0.07258064516129033,
+     "auroc": 0.9328115942028985,
+     "brier": 0.06022337496435708,
+     "ece": 0.05048501166979107,
+     "accuracy@0.5": 0.9274193548387096,
+     "violations_caught": 0.4444444444444444,
+     "violations_missed": 0.0,
+     "compliant_held": 0.020869565217391306,
+     "sent_to_review": 0.9483870967741935,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "accuracy_raw": 0.9387096774193548,
+     "majority_baseline": 0.9274193548387096
+    },
+    "sunum": {
+     "n": 620,
+     "violation_rate": 0.18225806451612903,
+     "auroc": 0.6181337382835,
+     "brier": 0.1488998998568494,
+     "ece": 0.05965126831075973,
+     "accuracy@0.5": 0.817741935483871,
+     "violations_caught": 0.21238938053097345,
+     "violations_missed": 0.11504424778761062,
+     "compliant_held": 0.09467455621301775,
+     "sent_to_review": 0.7048387096774194,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "accuracy_raw": 0.8096774193548387,
+     "majority_baseline": 0.817741935483871
+    }
+   }
+  }
+ }
+}

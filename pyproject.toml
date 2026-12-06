@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uyum"
+version = "0.1.0"
+description = "Pre-publication check of Turkish ads against Advertising Board rules, with Muse Glimmer as a calibrated decision model"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "pillow",
+]
+
+[project.optional-dependencies]
+# Model scoring, LoRA training and calibration (Colab G4 or a local GPU)
+model = [
+    "torch",
+    "torchvision",
+    "transformers==5.15.0",
+    "peft",
+    "accelerate",
+    "matplotlib",
+]
+# Demo endpoint
+serve = [
+    "fastapi",
+    "opentelemetry-api<1.46",  # FastAPI up to 0.165.1 fails on every request with 1.46
+    "uvicorn",
+    "httpx",
+]
+# Notebook generation and tests
+dev = [
+    "uyum[model,serve]",
+    "pytest",
+    "pypdfium2",  # scripts/11_build_v3_train.py reads the older PDF bulletins
+    "nbformat",
+    "nbclient",
+    "ipykernel",
+]
+
+[tool.setuptools]
+packages = ["uyum"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

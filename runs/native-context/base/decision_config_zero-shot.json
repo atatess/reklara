@@ -1,0 +1,105 @@
+{
+ "rules": {
+  "_pooled": {
+   "platt": [
+    0.441725721264343,
+    0.06671365666816298
+   ],
+   "thresholds": {
+    "t_publish": 0.10771400485256696,
+    "t_fix": 0.4752867819198191,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 847,
+    "n_compliant": 2177
+   }
+  },
+  "genel": {
+   "platt": [
+    0.5808617972120896,
+    3.7343540812560714
+   ],
+   "thresholds": {
+    "t_publish": 0.78000430194292,
+    "t_fix": 0.9836556353659892,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 468,
+    "n_compliant": 36
+   }
+  },
+  "haksiz_uygulama": {
+   "platt": [
+    0.5398928735355683,
+    -1.6783776150844654
+   ],
+   "thresholds": {
+    "t_publish": 0.016176363025842067,
+    "t_fix": 0.19648161865531472,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 45,
+    "n_compliant": 459
+   }
+  },
+  "indirim_fiyat": {
+   "platt": [
+    1.023926099827455,
+    0.37071520783655165
+   ],
+   "thresholds": {
+    "t_publish": 0.02667481355015754,
+    "t_fix": 0.1574749506509913,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 50,
+    "n_compliant": 454
+   }
+  },
+  "ispat": {
+   "platt": [
+    0.145499995981942,
+    0.02968156848793757
+   ],
+   "thresholds": {
+    "t_publish": 0.3143927030645231,
+    "t_fix": 0.511964982322767,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 203,
+    "n_compliant": 301
+   }
+  },
+  "ortulu_reklam": {
+   "platt": [
+    0.9597960664840743,
+    -2.0057480982649336
+   ],
+   "thresholds": {
+    "t_publish": 0.0,
+    "t_fix": 0.09572126972402183,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 18,
+    "n_compliant": 486
+   }
+  },
+  "sunum": {
+   "platt": [
+    0.31541940640364446,
+    -0.9158552872691716
+   ],
+   "thresholds": {
+    "t_publish": 0.08667262246686894,
+    "t_fix": 0.17272908952426755,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 63,
+    "n_compliant": 441
+   }
+  }
+ },
+ "method": "zero-shot",
+ "model": "meta-models/Muse-Glimmer-30B",
+ "four_bit": false
+}

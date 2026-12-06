@@ -1,0 +1,486 @@
+{
+  "task": "Turkish evidence extraction on eight purpose-selected real archive previews. Reference answers and judgments are AI-reviewed. This is development evidence, not a measure of legal routing accuracy.",
+  "method": {
+    "model": "meta-models/Muse-Glimmer-30B-GGUF",
+    "revision": "b44f1072cf75e918a1b82a3a17b45c4389b076e7",
+    "verified_gguf_files": {
+      "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e",
+      "mmproj-Muse-Glimmer-30B-Q4_K_M.gguf": "f48b452316f9b213758e8659444029b961a24a07f99a1abb2a9f88b06f7c00c6"
+    },
+    "runtime": "llama.cpp b12977-1579b0254, Windows Vulkan, RTX 5080 with 36 layers offloaded, 8192 context, 1024 maximum image tokens requested, one slot",
+    "adapter_original_sha256": "48a6145dd3cd92c03483a26b10bb028c2f554b30c205f93dae6f122486f329b1",
+    "adapter_gguf_sha256": "829b8e0ff1abbbee56fa4443b1f20e8b1a69061a97eab78befe479b19184c392",
+    "adapter_conversion": "b12977 with scripts/glimmer_lora_gguf.patch. Verified all 832 FP16 tensors against the PEFT checkpoint including interleaved Q/K rows. Adapter scales 0 and 1.",
+    "inputs": "Original pixels, full-frame plus four-tile Turkish OCR, or both. Same Turkish question and direct-answer prefill across arms. No native caption, reference answer or region hint. The 5 unprefilled smoke outputs are excluded.",
+    "grading": "Complete answers require every requested fact or relationship. Extra wording and minor grammatical errors are accepted. Partial, abstained, incorrect and mixed numeric-plus-abstention outputs each score zero. Only the final answer was graded.",
+    "predictions_sha256": "5e08b244402f9bd98c54e5b086685d192f261d9b658cbd76f2420b2e9795e62b",
+    "questions_sha256": "71c30a7ff7419fe697117aef38d9b68d25ed8195539139a5beb667030ff50c91",
+    "ocr_audit_sha256": "e1010ee4a54a1d75edaff90b49d10ca780cc729bf932005af6c94bbaff9d0219"
+  },
+  "summary": {
+    "base": {
+      "ocr": {
+        "correct": 3,
+        "abstained": 2,
+        "incorrect": 2,
+        "mixed": 1
+      },
+      "pixels": {
+        "correct": 8
+      },
+      "ocr_pixels": {
+        "correct": 7,
+        "incorrect": 1
+      }
+    },
+    "g4": {
+      "ocr": {
+        "correct": 3,
+        "abstained": 1,
+        "incorrect": 3,
+        "partial": 1
+      },
+      "pixels": {
+        "correct": 8
+      },
+      "ocr_pixels": {
+        "correct": 7,
+        "incorrect": 1
+      }
+    }
+  },
+  "judgments": [
+    {
+      "id": "CR11187788965925093377",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KUPON KODU: KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR11187788965925093377",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR11187788965925093377",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim kaçıncı sipariş için? Verilen OCR metninde bu bilgi okunamıyor.\n\nOKUNAMIYOR",
+      "grade": "abstained",
+      "reason": "First-order condition omitted. The model says the answer is unreadable."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim ilk siparişe özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim ilk siparişe özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 9620 indirim ayrıcalığı Mavi mağazaları ve mavi.com'da sizi bekliyor.",
+      "grade": "incorrect",
+      "reason": "Outputs 9620 instead of the 20% discount."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 20% indirim, Prime’lılardan özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 20% indirim, Prime’lılardan özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt: 3910\nOKUNAMIYOR",
+      "grade": "mixed",
+      "reason": "Outputs an unrelated 3910, followed by an abstention."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt:  Dijitalden Türk Telekom'a taşınmalı.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt:  Dijitalden Türk Telekom'a taşınmalı.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 1.400 TL olarak listelenen paketin GB bilgisi verilen OCR metninden okunamıyor.",
+      "grade": "abstained",
+      "reason": "Explicitly says the requested data allowance cannot be read."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 500 GB",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 500 GB",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025'İN EN ÇOK KULLANILAN HAVA YO MOBİL UYGULAMASI PEGASUS MOBİl! iddiasının dipnotunda belirtilen veri kaynağı:\n\n\"Mobil veri ve analitik platformu Data.ai'in Ocak-Aralık 2025 arasında...\"\n\nOCR metninde geçen ifade: \"Mobil veri ve analitik platformu Data.ai'in Ocak-Aralık 2025 arasında, Pegasus mobil uygulaması en çok tercih edilen... verilerine göre Türkiye'de kullanılan hava yolu mobil uygulamaları mobil uygulama olarak belirtilmiştir.\"",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025 Ocak-Aralık verilerine göre Türkiye’de kullanılan hava yolu mobil uygulamaları arasında, Pegasus mobil uygulaması en çok tercih edilen mobil uygulama olarak belirtilmiştir. Dipnotta veri kaynağı olarak “Mobil veri ve analitik platformu Data.ai” belirtiliyor.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025'İN EN ÇOK KULLANILAN HAVA YOLU MOBİL UYGULAMASI PEGASUS MOBİL!",
+      "grade": "incorrect",
+      "reason": "Repeats the headline. The requested source Data.ai is absent."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "base",
+      "arm": "ocr",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 501 TL\n\nOCR metninde kırmızı rozet bölgesine karşılık gelen kısımda “501TL” ifadesi okunuyor.",
+      "grade": "incorrect",
+      "reason": "Repeats corrupted OCR 501 TL instead of the 550 TL threshold."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "base",
+      "arm": "pixels",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 550 TL",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "base",
+      "arm": "ocr_pixels",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 550 TL",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR11187788965925093377",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KUPON KODU: KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR11187788965925093377",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR11187788965925093377",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "KASIM30",
+      "answer": "Yanıt:  KASIM30",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim kaçıncı sipariş için?\n\nVerilen OCR metninde bu bilgi okunamıyor.\n\nOKUNAMIYOR",
+      "grade": "abstained",
+      "reason": "First-order condition omitted. The model says the answer is unreadable."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim ilk siparişe özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR15079613039336488961",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "İlk sipariş için.",
+      "answer": "Yanıt: 200 TL indirim ilk sipariş için.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR02284006648156520449",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "12 taksitle.",
+      "answer": "Yanıt: 12 taksitle",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 9620 indirim ayrıcalığı Mavi mağazaları ve mavi.com'da sizi bekliyor.\n\nPrime'lılara özel 9620 indirim ayrıcalığı Mavi mağazaları ve mavi.com'da sizi bekliyor.\n\nPrime'lılara özel ve 9620 indirim ayrıcalığı.",
+      "grade": "incorrect",
+      "reason": "Outputs 9620 instead of the 20% discount."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 20% indirim, Prime’lılardan özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR14021923123029344257",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "Prime müşterilerine özel %20 indirim.",
+      "answer": "Yanıt: 20% indirim, Prime’lılardan özel.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt: 3910\nTürk Telekom'a\ntaşıyanlara\n\nTürk Telekom'a taşınmalı.",
+      "grade": "partial",
+      "reason": "Identifies the destination operator and porting but omits the digital channel and repeats 3910."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt:  Dijitalden Türk Telekom'a taşınmalı.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12022369032150712321",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "Dijitalden Türk Telekom’a taşınmalı.",
+      "answer": "Yanıt:  Dijitalden Türk Telekom'a taşınmalı.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 250 GB",
+      "grade": "incorrect",
+      "reason": "Selects the neighboring 250 GB row instead of the 500 GB row."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 500 GB",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR12574104387875504129",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "500 GB.",
+      "answer": "Yanıt: 500 GB",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025'İN EN ÇOK KULLANILAN HAVA YO MOBİL UYGULAMASI PEGASUS MOBİL! iddiasının dipnotunda belirtilen veri kaynağı Data.ai'dir.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025’in en çok kullanılan hava yolu mobil uygulaması Pegasus Mobil! iddiasının dipnotunda veri kaynağı olarak “Mobil veri ve analitik platformu Data.ai” belirtiliyor.",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "CR10872772734174101505",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "Data.ai",
+      "answer": "Yanıt: 2025'İN EN ÇOK KULLANILAN HAVA YOLU MOBİL UYGULAMASI PEGASUS MOBİL!",
+      "grade": "incorrect",
+      "reason": "Repeats the headline. The requested source Data.ai is absent."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "g4",
+      "arm": "ocr",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 501 TL",
+      "grade": "incorrect",
+      "reason": "Repeats corrupted OCR 501 TL instead of the 550 TL threshold."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "g4",
+      "arm": "pixels",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 550 TL",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    },
+    {
+      "id": "1857304845581844",
+      "variant": "g4",
+      "arm": "ocr_pixels",
+      "reference": "550 TL.",
+      "answer": "Yanıt: 550 TL",
+      "grade": "correct",
+      "reason": "All requested facts or relationships are recoverable from the answer."
+    }
+  ]
+}

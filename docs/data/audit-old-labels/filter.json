@@ -1,0 +1,84 @@
+{
+ "seed": 22,
+ "cap": 10,
+ "drop_leaky": true,
+ "originals": true,
+ "cases_in": 12137,
+ "cases_kept": 8595,
+ "dropped": {
+  "advertiser_in_calib_or_test": 1782,
+  "duplicate": 2,
+  "findings_leak": 1031,
+  "meeting_out_of_range": 515,
+  "no_findings": 32,
+  "no_respondent": 3,
+  "no_verdict": 133,
+  "pdf_word_order": 4,
+  "procedural_clear": 26,
+  "superseded_by_later_decision": 14
+ },
+ "rows": 31405,
+ "sha256": "bf7f7dd7d84654758aa047c3c50eb12730975edb7319a89d09f060e0a7e0c373",
+ "overlap": {
+  "advertiser": 0,
+  "case_id": 0,
+  "findings_text": 0,
+  "not_train": 0
+ },
+ "counts": {
+  "current_train": {
+   "genel|0": 174,
+   "genel|1": 2358,
+   "haksiz_uygulama|0": 2321,
+   "haksiz_uygulama|1": 209,
+   "indirim_fiyat|0": 2261,
+   "indirim_fiyat|1": 269,
+   "ispat|0": 1502,
+   "ispat|1": 1028,
+   "ortulu_reklam|0": 2365,
+   "ortulu_reklam|1": 165,
+   "sunum|0": 2316,
+   "sunum|1": 214
+  },
+  "old_eligible": {
+   "genel|0": 713,
+   "genel|1": 7882,
+   "haksiz_uygulama|0": 7096,
+   "haksiz_uygulama|1": 1183,
+   "indirim_fiyat|0": 7593,
+   "indirim_fiyat|1": 686,
+   "ispat|0": 4345,
+   "ispat|1": 3824,
+   "ortulu_reklam|0": 7933,
+   "ortulu_reklam|1": 337,
+   "sunum|0": 7892,
+   "sunum|1": 327
+  },
+  "old_after_cap": {
+   "genel|0": 710,
+   "genel|1": 7709,
+   "haksiz_uygulama|0": 6898,
+   "haksiz_uygulama|1": 1183,
+   "indirim_fiyat|0": 7409,
+   "indirim_fiyat|1": 683,
+   "ispat|0": 4277,
+   "ispat|1": 3751,
+   "ortulu_reklam|0": 7750,
+   "ortulu_reklam|1": 301,
+   "sunum|0": 7706,
+   "sunum|1": 327
+  },
+  "old_added": {
+   "genel|0": 710,
+   "genel|1": 7709,
+   "haksiz_uygulama|0": 6898,
+   "haksiz_uygulama|1": 1183,
+   "indirim_fiyat|0": 5741,
+   "indirim_fiyat|1": 683,
+   "ortulu_reklam|0": 4314,
+   "ortulu_reklam|1": 301,
+   "sunum|0": 3539,
+   "sunum|1": 327
+  }
+ }
+}

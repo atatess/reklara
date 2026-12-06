@@ -1,0 +1,507 @@
+{
+ "examples": [
+  {
+   "id": "mum",
+   "chip": "Mum indirimi",
+   "account": "ornek.mumatolyesi",
+   "image": "/assets/img/posts/mum.jpg",
+   "alt": "Keten örtü üstünde üç el yapımı mum. Görselin üstünde “Tüm mumlarda %50” yazıyor.",
+   "source": "form",
+   "caption": "Kış indirimi başladı 🕯️ Tüm mumlarda %50 indirim! Kokulu mumlar ve tütsüler hariç. Sipariş için DM 💌",
+   "rounds": [
+    {
+     "reply": {
+      "text": "İndirimden önceki fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "price_before",
+       "text": "İndirimden önceki fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": null
+     }
+    },
+    {
+     "reply_to": "price_before",
+     "answer": "400 TL",
+     "reply": {
+      "text": "İndirimli fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "discounted_price",
+       "text": "İndirimli fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 400.0
+      }
+     }
+    },
+    {
+     "reply_to": "discounted_price",
+     "answer": "200 TL",
+     "reply": {
+      "text": "Kampanya hangi tarihler arasında? (ör. 5-12 Aralık)",
+      "decision": null,
+      "question": {
+       "field": "dates",
+       "text": "Kampanya hangi tarihler arasında? (ör. 5-12 Aralık)"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 400.0,
+       "discounted_price": 200.0
+      }
+     }
+    },
+    {
+     "reply_to": "dates",
+     "answer": "5-12 Aralık",
+     "reply": {
+      "text": "Kampanyadan önceki 10 günde, indirimi yaptığınız satış kanalındaki en düşük fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "lowest_price_10d",
+       "text": "Kampanyadan önceki 10 günde, indirimi yaptığınız satış kanalındaki en düşük fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 400.0,
+       "discounted_price": 200.0,
+       "start_date": "2026-12-05",
+       "end_date": "2026-12-12"
+      }
+     }
+    },
+    {
+     "reply_to": "lowest_price_10d",
+     "answer": "400 TL",
+     "reply": {
+      "text": "Sonuç: Düzeltme gerekiyor. Fiyat bilgisi ve indirimli satış reklamları. İlgili madde: Madde 14/1.\n\nÖnerilen metin:\nKış indirimi başladı 🕯️ Tüm mumlarda %50 indirim! Kokulu mumlar ve tütsüler hariç. Sipariş için DM 💌\nİndirimden önceki fiyat: 400 TL · Kampanya: 5–12 Aralık\nBu metni yeniden kontrol ettik: sorun kalmadı.\n\nBu bir ön kontroldür, hukuki görüş değildir.",
+      "decision": "fix",
+      "question": null,
+      "caption": "Kış indirimi başladı 🕯️ Tüm mumlarda %50 indirim! Kokulu mumlar ve tütsüler hariç. Sipariş için DM 💌\nİndirimden önceki fiyat: 400 TL · Kampanya: 5–12 Aralık",
+      "similar": null,
+      "result": {
+       "decision": "fix",
+       "scope": [
+        "indirim_fiyat"
+       ],
+       "skipped": [],
+       "rules": [
+        {
+         "rule": "indirim_fiyat",
+         "title": "Fiyat bilgisi ve indirimli satış reklamları",
+         "decision": "fix",
+         "articles": [
+          "Madde 14/1"
+         ],
+         "card_articles": [
+          "Madde 14",
+          "Madde 13"
+         ],
+         "evidence": "records",
+         "discount": {
+          "applies": true,
+          "decision": "fix",
+          "checks": [
+           {
+            "id": "price_before_stated",
+            "ok": false,
+            "article": "14/1",
+            "message": "İndirimden önceki fiyatı reklamda açıkça yazın (ör. \"400 TL yerine 320 TL\")."
+           },
+           {
+            "id": "dates_stated",
+            "ok": false,
+            "article": "14/1",
+            "message": "Kampanyanın başlangıç ve bitiş tarihlerini reklamda yazın (ör. \"1-15 Aralık 2026\")."
+           },
+           {
+            "id": "reference_price",
+            "ok": true,
+            "article": "14/3",
+            "message": "İndirim öncesi fiyat, son 10 günün en düşük fiyatını aşmıyor."
+           },
+           {
+            "id": "percent_not_overstated",
+            "ok": true,
+            "article": "14/2",
+            "message": "Reklamdaki indirim oranı gerçek indirimle uyumlu."
+           }
+          ],
+          "missing": []
+         },
+         "similar_decisions": [
+          {
+           "case_id": "rk363-2025-3574",
+           "summary": "Firmaya ait \"Her Şeyde %50 İndirim\" kampanyası",
+           "meeting": 363,
+           "meeting_date": "2025-11-13",
+           "sanctions": [
+            "durdurma"
+           ],
+           "fine_tl": null
+          },
+          {
+           "case_id": "rk361-2025-2909",
+           "summary": "“Tüm Kış Ürünlerinde Net %50 + %20 İndirim\" kampanyasına yönelik reklam ve tanıtımlar",
+           "meeting": 361,
+           "meeting_date": "2025-09-11",
+           "sanctions": [
+            "durdurma"
+           ],
+           "fine_tl": null
+          },
+          {
+           "case_id": "rk359-2025-2335",
+           "summary": "\"Büyük Kış İndirimi %50'ye Varan İndirim\" başlıklı reklam ve tanıtımlar",
+           "meeting": 359,
+           "meeting_date": "2025-07-10",
+           "sanctions": [
+            "durdurma",
+            "idari para cezası"
+           ],
+           "fine_tl": 86358.0
+          }
+         ],
+         "fix": {
+          "caption": "Kış indirimi başladı 🕯️ Tüm mumlarda %50 indirim! Kokulu mumlar ve tütsüler hariç. Sipariş için DM 💌\nİndirimden önceki fiyat: 400 TL · Kampanya: 5–12 Aralık",
+          "changes": [
+           "İndirimden önceki fiyat eklendi.",
+           "Kampanya tarihleri eklendi."
+          ],
+          "recheck": {
+           "decision": "publish",
+           "passes": true,
+           "failed": []
+          }
+         }
+        }
+       ]
+      },
+      "discount": {
+       "price_before": 400.0,
+       "discounted_price": 200.0,
+       "start_date": "2026-12-05",
+       "end_date": "2026-12-12",
+       "lowest_price_10d": 400.0
+      }
+     }
+    }
+   ],
+   "record": "Sunucunun bu açıklama ve bu yanıtlar için verdiği gerçek çıktı (Madde 14 formu, model yok).",
+   "decision": "fix"
+  },
+  {
+   "id": "sabun",
+   "chip": "Marka iş birliği",
+   "account": "ornek.gunluk",
+   "image": "/assets/img/posts/sabun.jpg",
+   "alt": "Traverten üstünde iple bağlanmış üç lavantalı sabun ve birkaç dal kuru lavanta.",
+   "source": "reviewer",
+   "caption": "Sabah rutinimin yeni yıldızı 🌿 @ornek.sabunevi'nin lavantalı sabunu cildimi yumuşacık yaptı. Kokusu da harika, mutlaka deneyin! #ciltbakımı #doğalsabun",
+   "brand": "@ornek.sabunevi",
+   "sponsor": true,
+   "rounds": [
+    {
+     "reply": {
+      "text": "Sonuç: Düzeltme gerekiyor. Örtülü reklam ve sosyal medya etkileyicisi açıklaması. İlgili madde: Madde 23/A, Madde 6, Madde 22.\n\nÖnerilen metin:\nReklam — @ornek.sabunevi tarafından sağlandı. Sabah rutinimin yeni yıldızı 🌿 @ornek.sabunevi'nin lavantalı sabunu cildimi yumuşacık yaptı. Kokusu da harika, mutlaka deneyin! #Reklam #ciltbakımı #doğalsabun\nBu metni yeniden kontrol ettik: sorun kalmadı.\n\nAyrıca şu konuda uzman görüşü gerekebilir: Ana vaat, istisnalar, dipnot ve alt yazı sunumu.\n\nBu bir ön kontroldür, hukuki görüş değildir.",
+      "decision": "fix",
+      "question": null,
+      "caption": "Reklam — @ornek.sabunevi tarafından sağlandı. Sabah rutinimin yeni yıldızı 🌿 @ornek.sabunevi'nin lavantalı sabunu cildimi yumuşacık yaptı. Kokusu da harika, mutlaka deneyin! #Reklam #ciltbakımı #doğalsabun",
+      "similar": null,
+      "result": {
+       "decision": "fix",
+       "scope": [
+        "ortulu_reklam",
+        "sunum"
+       ],
+       "skipped": [],
+       "rules": [
+        {
+         "rule": "ortulu_reklam",
+         "title": "Örtülü reklam ve sosyal medya etkileyicisi açıklaması",
+         "decision": "fix",
+         "articles": [
+          "Madde 23/A",
+          "Madde 6",
+          "Madde 22"
+         ],
+         "card_articles": [
+          "Madde 22",
+          "Madde 23/A",
+          "Madde 6"
+         ],
+         "evidence": "creative",
+         "reason": "Reklam veya Tanıtım ibaresi yok yalnız ücretli işbirliği var",
+         "explanation": "Paylaşım marka tanıtımı ve övgü içerip satışa yönlendiriyor ama ilk görünen yerde 'Reklam' veya 'Tanıtım' yok; ücretli işbirliği ifadesi bunu tek başına karşılamaz.",
+         "question": "",
+         "confidence": {
+          "band": "Yüksek risk",
+          "decision": "fix"
+         },
+         "similar_decisions": [
+          {
+           "case_id": "rk347-2024-2957",
+           "summary": "Kişisel sosyal medya paylaşımlarında çeşitli markaların hesapları etiketlenmiş, tüketiciler kurumsal sayfalara yönlendirilmiş ancak reklam veya işbirliği açıklaması yer almamıştır",
+           "fix": "Paylaşımlara açık ve anlaşılır reklam veya işbirliği ibaresi eklenmelidir",
+           "date": "2024-07-09",
+           "articles": [
+            "6/1",
+            "6/3",
+            "6/4",
+            "22/1",
+            "22/2",
+            "23/1-a",
+            "23/1-b",
+            "23/1-c",
+            "32/1"
+           ]
+          },
+          {
+           "case_id": "rk352-2024-4164",
+           "summary": "Şahsi sosyal medya hesabında övücü tanıtım ve marka etiketlemesi vardı, reklam işbirliği ibaresi yoktu",
+           "fix": "Paylaşımların reklam olduğu açıkça ve kolayca anlaşılacak şekilde belirtilmesi gerekir",
+           "date": "2024-12-12",
+           "articles": [
+            "6/1",
+            "6/3",
+            "6/4",
+            "22/1",
+            "22/2",
+            "23/1-a",
+            "23/1-b",
+            "23/1-c",
+            "32/1"
+           ]
+          },
+          {
+           "case_id": "rk349-2024-3614",
+           "summary": "Kişisel sosyal medya hesabından marka etiketleri ve alışveriş bağlantısı içeren paylaşımlarda reklam, iş birliği veya ortaklık ibaresi yer almamıştır.",
+           "fix": "Paylaşımların başında reklam, iş birliği veya ortaklık bulunduğu açık ve görünür şekilde belirtilmelidir.",
+           "date": "2024-09-10",
+           "articles": [
+            "6/1",
+            "6/3",
+            "6/4",
+            "7/1",
+            "7/2",
+            "7/3",
+            "7/4",
+            "7/5",
+            "22/1",
+            "22/2",
+            "23/1-a",
+            "23/1-b",
+            "23/1-c",
+            "32/1"
+           ]
+          }
+         ],
+         "fix": {
+          "caption": "Reklam — @ornek.sabunevi tarafından sağlandı. Sabah rutinimin yeni yıldızı 🌿 @ornek.sabunevi'nin lavantalı sabunu cildimi yumuşacık yaptı. Kokusu da harika, mutlaka deneyin! #Reklam #ciltbakımı #doğalsabun",
+          "changes": [
+           "Paylaşım marka tanıtımı ve övgü içerip satışa yönlendiriyor ama ilk görünen yerde 'Reklam' veya 'Tanıtım' yok; ücretli işbirliği ifadesi bunu tek başına karşılamaz."
+          ],
+          "source": "model",
+          "recheck": {
+           "decision": "publish",
+           "passes": true,
+           "failed": []
+          }
+         }
+        },
+        {
+         "rule": "sunum",
+         "title": "Ana vaat, istisnalar, dipnot ve alt yazı sunumu",
+         "decision": "escalate",
+         "articles": [],
+         "card_articles": [
+          "Madde 18",
+          "Madde 19"
+         ],
+         "evidence": "creative",
+         "reason": "Dipnot alt yazı istisna çelişki görünmüyor",
+         "explanation": "Etiket ve açıklamaların renk ve fondan ayırt edilebilir, kolay okunur ve kaydırma olmadan ilk bakışta görünür konumda olması gerekir; bu paylaşımda görünmemektedir.",
+         "question": "Eklenen görseldeki dipnot veya alt yazı metni okunabilir büyüklükte ve görünür konumda mı?",
+         "review_reason": "Eklenen görseldeki dipnot veya alt yazı metni okunabilir büyüklükte ve görünür konumda mı?",
+         "confidence": {
+          "band": "Kontrol edilmeli",
+          "decision": "escalate"
+         }
+        }
+       ]
+      },
+      "discount": null,
+      "latency_ms": 13866
+     }
+    }
+   ],
+   "record": "İnceleyicinin deneme taslağı d03_before için kayıtlı çıktısı. Marka hesabının adı değiştirildi.",
+   "decision": "fix"
+  },
+  {
+   "id": "saat",
+   "chip": "Saat kampanyası",
+   "account": "ornek.saatci",
+   "image": "/assets/img/posts/saat.jpg",
+   "alt": "Ahşap masada, deri kordonlu sade bir kol saati takılı bir el.",
+   "source": "form",
+   "caption": "Yılbaşına özel ⌚ Deri kordonlu saatimiz 2.400 TL yerine 1.920 TL (%20 indirim). 5–12 Aralık 2026 tarihleri arasında geçerli.",
+   "rounds": [
+    {
+     "reply": {
+      "text": "İndirimden önceki fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "price_before",
+       "text": "İndirimden önceki fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": null
+     }
+    },
+    {
+     "reply_to": "price_before",
+     "answer": "2.400 TL",
+     "reply": {
+      "text": "İndirimli fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "discounted_price",
+       "text": "İndirimli fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 2400.0
+      }
+     }
+    },
+    {
+     "reply_to": "discounted_price",
+     "answer": "1.920 TL",
+     "reply": {
+      "text": "Kampanya hangi tarihler arasında? (ör. 5-12 Aralık)",
+      "decision": null,
+      "question": {
+       "field": "dates",
+       "text": "Kampanya hangi tarihler arasında? (ör. 5-12 Aralık)"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 2400.0,
+       "discounted_price": 1920.0
+      }
+     }
+    },
+    {
+     "reply_to": "dates",
+     "answer": "5-12 Aralık 2026",
+     "reply": {
+      "text": "Kampanyadan önceki 10 günde, indirimi yaptığınız satış kanalındaki en düşük fiyat kaç TL?",
+      "decision": null,
+      "question": {
+       "field": "lowest_price_10d",
+       "text": "Kampanyadan önceki 10 günde, indirimi yaptığınız satış kanalındaki en düşük fiyat kaç TL?"
+      },
+      "caption": null,
+      "similar": null,
+      "result": null,
+      "discount": {
+       "price_before": 2400.0,
+       "discounted_price": 1920.0,
+       "start_date": "2026-12-05",
+       "end_date": "2026-12-12"
+      }
+     }
+    },
+    {
+     "reply_to": "lowest_price_10d",
+     "answer": "2.400 TL",
+     "reply": {
+      "text": "Sonuç: Yayınlayabilirsiniz. Kontrol ettiğimiz kurallarda sorun görmedik.\n\nBu bir ön kontroldür, hukuki görüş değildir.",
+      "decision": "publish",
+      "question": null,
+      "caption": null,
+      "similar": null,
+      "result": {
+       "decision": "publish",
+       "scope": [
+        "indirim_fiyat"
+       ],
+       "skipped": [],
+       "rules": [
+        {
+         "rule": "indirim_fiyat",
+         "title": "Fiyat bilgisi ve indirimli satış reklamları",
+         "decision": "publish",
+         "articles": [],
+         "card_articles": [
+          "Madde 14",
+          "Madde 13"
+         ],
+         "evidence": "records",
+         "discount": {
+          "applies": true,
+          "decision": "publish",
+          "checks": [
+           {
+            "id": "price_before_stated",
+            "ok": true,
+            "article": "14/1",
+            "message": "İndirim öncesi fiyat reklamda yazıyor."
+           },
+           {
+            "id": "dates_stated",
+            "ok": true,
+            "article": "14/1",
+            "message": "Kampanya başlangıç ve bitiş tarihleri reklamda yazıyor."
+           },
+           {
+            "id": "reference_price",
+            "ok": true,
+            "article": "14/3",
+            "message": "İndirim öncesi fiyat, son 10 günün en düşük fiyatını aşmıyor."
+           },
+           {
+            "id": "percent_not_overstated",
+            "ok": true,
+            "article": "14/2",
+            "message": "Reklamdaki indirim oranı gerçek indirimle uyumlu."
+           }
+          ],
+          "missing": []
+         }
+        }
+       ]
+      },
+      "discount": {
+       "price_before": 2400.0,
+       "discounted_price": 1920.0,
+       "start_date": "2026-12-05",
+       "end_date": "2026-12-12",
+       "lowest_price_10d": 2400.0
+      }
+     }
+    }
+   ],
+   "record": "Sunucunun bu açıklama ve bu yanıtlar için verdiği gerçek çıktı (Madde 14 formu, model yok).",
+   "decision": "publish"
+  }
+ ]
+}

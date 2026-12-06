@@ -1,0 +1,741 @@
+{
+ "marker_rates": {
+  "B": {
+   "violation": {
+    "n": 3437,
+    "verdict_language": {
+     "k": 435,
+     "rate": 0.1266,
+     "wilson95": [
+      0.1159,
+      0.1381
+     ]
+    },
+    "missing_or_absent": {
+     "k": 259,
+     "rate": 0.0754,
+     "wilson95": [
+      0.067,
+      0.0847
+     ]
+    },
+    "advertiser_defence": {
+     "k": 22,
+     "rate": 0.0064,
+     "wilson95": [
+      0.0042,
+      0.0097
+     ]
+    },
+    "text_after_closing": {
+     "k": 9,
+     "rate": 0.0026,
+     "wilson95": [
+      0.0014,
+      0.005
+     ]
+    },
+    "decision_bleed": {
+     "k": 34,
+     "rate": 0.0099,
+     "wilson95": [
+      0.0071,
+      0.0138
+     ]
+    },
+    "any": {
+     "k": 662,
+     "rate": 0.1926,
+     "wilson95": [
+      0.1798,
+      0.2061
+     ]
+    }
+   },
+   "clear": {
+    "n": 475,
+    "verdict_language": {
+     "k": 16,
+     "rate": 0.0337,
+     "wilson95": [
+      0.0208,
+      0.054
+     ]
+    },
+    "missing_or_absent": {
+     "k": 20,
+     "rate": 0.0421,
+     "wilson95": [
+      0.0274,
+      0.0641
+     ]
+    },
+    "advertiser_defence": {
+     "k": 8,
+     "rate": 0.0168,
+     "wilson95": [
+      0.0086,
+      0.0329
+     ]
+    },
+    "text_after_closing": {
+     "k": 4,
+     "rate": 0.0084,
+     "wilson95": [
+      0.0033,
+      0.0214
+     ]
+    },
+    "decision_bleed": {
+     "k": 5,
+     "rate": 0.0105,
+     "wilson95": [
+      0.0045,
+      0.0244
+     ]
+    },
+    "any": {
+     "k": 42,
+     "rate": 0.0884,
+     "wilson95": [
+      0.0661,
+      0.1174
+     ]
+    }
+   }
+  },
+  "C": {
+   "violation": {
+    "n": 3243,
+    "verdict_language": {
+     "k": 309,
+     "rate": 0.0953,
+     "wilson95": [
+      0.0857,
+      0.1059
+     ]
+    },
+    "missing_or_absent": {
+     "k": 242,
+     "rate": 0.0746,
+     "wilson95": [
+      0.0661,
+      0.0842
+     ]
+    },
+    "advertiser_defence": {
+     "k": 54,
+     "rate": 0.0167,
+     "wilson95": [
+      0.0128,
+      0.0217
+     ]
+    },
+    "text_after_closing": {
+     "k": 53,
+     "rate": 0.0163,
+     "wilson95": [
+      0.0125,
+      0.0213
+     ]
+    },
+    "decision_bleed": {
+     "k": 28,
+     "rate": 0.0086,
+     "wilson95": [
+      0.006,
+      0.0125
+     ]
+    },
+    "any": {
+     "k": 558,
+     "rate": 0.1721,
+     "wilson95": [
+      0.1595,
+      0.1854
+     ]
+    }
+   },
+   "clear": {
+    "n": 367,
+    "verdict_language": {
+     "k": 14,
+     "rate": 0.0381,
+     "wilson95": [
+      0.0229,
+      0.063
+     ]
+    },
+    "missing_or_absent": {
+     "k": 18,
+     "rate": 0.049,
+     "wilson95": [
+      0.0312,
+      0.0762
+     ]
+    },
+    "advertiser_defence": {
+     "k": 7,
+     "rate": 0.0191,
+     "wilson95": [
+      0.0093,
+      0.0388
+     ]
+    },
+    "text_after_closing": {
+     "k": 6,
+     "rate": 0.0163,
+     "wilson95": [
+      0.0075,
+      0.0352
+     ]
+    },
+    "decision_bleed": {
+     "k": 1,
+     "rate": 0.0027,
+     "wilson95": [
+      0.0005,
+      0.0153
+     ]
+    },
+    "any": {
+     "k": 36,
+     "rate": 0.0981,
+     "wilson95": [
+      0.0717,
+      0.1328
+     ]
+    }
+   }
+  },
+  "D": {
+   "violation": {
+    "n": 3425,
+    "verdict_language": {
+     "k": 121,
+     "rate": 0.0353,
+     "wilson95": [
+      0.0296,
+      0.0421
+     ]
+    },
+    "missing_or_absent": {
+     "k": 210,
+     "rate": 0.0613,
+     "wilson95": [
+      0.0538,
+      0.0699
+     ]
+    },
+    "advertiser_defence": {
+     "k": 15,
+     "rate": 0.0044,
+     "wilson95": [
+      0.0027,
+      0.0072
+     ]
+    },
+    "text_after_closing": {
+     "k": 143,
+     "rate": 0.0418,
+     "wilson95": [
+      0.0356,
+      0.049
+     ]
+    },
+    "decision_bleed": {
+     "k": 9,
+     "rate": 0.0026,
+     "wilson95": [
+      0.0014,
+      0.005
+     ]
+    },
+    "any": {
+     "k": 463,
+     "rate": 0.1352,
+     "wilson95": [
+      0.1241,
+      0.147
+     ]
+    }
+   },
+   "clear": {
+    "n": 506,
+    "verdict_language": {
+     "k": 5,
+     "rate": 0.0099,
+     "wilson95": [
+      0.0042,
+      0.0229
+     ]
+    },
+    "missing_or_absent": {
+     "k": 13,
+     "rate": 0.0257,
+     "wilson95": [
+      0.0151,
+      0.0435
+     ]
+    },
+    "advertiser_defence": {
+     "k": 7,
+     "rate": 0.0138,
+     "wilson95": [
+      0.0067,
+      0.0283
+     ]
+    },
+    "text_after_closing": {
+     "k": 7,
+     "rate": 0.0138,
+     "wilson95": [
+      0.0067,
+      0.0283
+     ]
+    },
+    "decision_bleed": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.0075
+     ]
+    },
+    "any": {
+     "k": 31,
+     "rate": 0.0613,
+     "wilson95": [
+      0.0435,
+      0.0856
+     ]
+    }
+   }
+  },
+  "old 234-342": {
+   "violation": {
+    "n": 10105,
+    "verdict_language": {
+     "k": 865,
+     "rate": 0.0856,
+     "wilson95": [
+      0.0803,
+      0.0912
+     ]
+    },
+    "missing_or_absent": {
+     "k": 711,
+     "rate": 0.0704,
+     "wilson95": [
+      0.0655,
+      0.0755
+     ]
+    },
+    "advertiser_defence": {
+     "k": 91,
+     "rate": 0.009,
+     "wilson95": [
+      0.0073,
+      0.011
+     ]
+    },
+    "text_after_closing": {
+     "k": 205,
+     "rate": 0.0203,
+     "wilson95": [
+      0.0177,
+      0.0232
+     ]
+    },
+    "decision_bleed": {
+     "k": 71,
+     "rate": 0.007,
+     "wilson95": [
+      0.0056,
+      0.0089
+     ]
+    },
+    "any": {
+     "k": 1683,
+     "rate": 0.1666,
+     "wilson95": [
+      0.1594,
+      0.1739
+     ]
+    }
+   },
+   "clear": {
+    "n": 1348,
+    "verdict_language": {
+     "k": 35,
+     "rate": 0.026,
+     "wilson95": [
+      0.0187,
+      0.0359
+     ]
+    },
+    "missing_or_absent": {
+     "k": 51,
+     "rate": 0.0378,
+     "wilson95": [
+      0.0289,
+      0.0494
+     ]
+    },
+    "advertiser_defence": {
+     "k": 22,
+     "rate": 0.0163,
+     "wilson95": [
+      0.0108,
+      0.0246
+     ]
+    },
+    "text_after_closing": {
+     "k": 17,
+     "rate": 0.0126,
+     "wilson95": [
+      0.0079,
+      0.0201
+     ]
+    },
+    "decision_bleed": {
+     "k": 6,
+     "rate": 0.0045,
+     "wilson95": [
+      0.002,
+      0.0097
+     ]
+    },
+    "any": {
+     "k": 109,
+     "rate": 0.0809,
+     "wilson95": [
+      0.0675,
+      0.0966
+     ]
+    }
+   }
+  },
+  "current train 343-364": {
+   "violation": {
+    "n": 2858,
+    "verdict_language": {
+     "k": 107,
+     "rate": 0.0374,
+     "wilson95": [
+      0.0311,
+      0.045
+     ]
+    },
+    "missing_or_absent": {
+     "k": 170,
+     "rate": 0.0595,
+     "wilson95": [
+      0.0514,
+      0.0688
+     ]
+    },
+    "advertiser_defence": {
+     "k": 6,
+     "rate": 0.0021,
+     "wilson95": [
+      0.001,
+      0.0046
+     ]
+    },
+    "text_after_closing": {
+     "k": 1,
+     "rate": 0.0003,
+     "wilson95": [
+      0.0001,
+      0.002
+     ]
+    },
+    "decision_bleed": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.0013
+     ]
+    },
+    "any": {
+     "k": 271,
+     "rate": 0.0948,
+     "wilson95": [
+      0.0846,
+      0.1061
+     ]
+    }
+   },
+   "clear": {
+    "n": 317,
+    "verdict_language": {
+     "k": 4,
+     "rate": 0.0126,
+     "wilson95": [
+      0.0049,
+      0.032
+     ]
+    },
+    "missing_or_absent": {
+     "k": 7,
+     "rate": 0.0221,
+     "wilson95": [
+      0.0107,
+      0.0449
+     ]
+    },
+    "advertiser_defence": {
+     "k": 2,
+     "rate": 0.0063,
+     "wilson95": [
+      0.0017,
+      0.0227
+     ]
+    },
+    "text_after_closing": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.012
+     ]
+    },
+    "decision_bleed": {
+     "k": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.012
+     ]
+    },
+    "any": {
+     "k": 13,
+     "rate": 0.041,
+     "wilson95": [
+      0.0241,
+      0.0689
+     ]
+    }
+   }
+  },
+  "old repaired, before leak filter": {
+   "violation": {
+    "n": 8874,
+    "verdict_language": {
+     "k": 833,
+     "rate": 0.0939,
+     "wilson95": [
+      0.088,
+      0.1001
+     ]
+    },
+    "missing_or_absent": {
+     "k": 583,
+     "rate": 0.0657,
+     "wilson95": [
+      0.0607,
+      0.071
+     ]
+    },
+    "advertiser_defence": {
+     "k": 88,
+     "rate": 0.0099,
+     "wilson95": [
+      0.0081,
+      0.0122
+     ]
+    },
+    "text_after_closing": {
+     "k": 64,
+     "rate": 0.0072,
+     "wilson95": [
+      0.0057,
+      0.0092
+     ]
+    },
+    "decision_bleed": {
+     "k": 65,
+     "rate": 0.0073,
+     "wilson95": [
+      0.0058,
+      0.0093
+     ]
+    },
+    "any": {
+     "k": 1400,
+     "rate": 0.1578,
+     "wilson95": [
+      0.1503,
+      0.1655
+     ]
+    }
+   },
+   "clear": {
+    "n": 752,
+    "verdict_language": {
+     "k": 26,
+     "rate": 0.0346,
+     "wilson95": [
+      0.0237,
+      0.0502
+     ]
+    },
+    "missing_or_absent": {
+     "k": 33,
+     "rate": 0.0439,
+     "wilson95": [
+      0.0314,
+      0.061
+     ]
+    },
+    "advertiser_defence": {
+     "k": 10,
+     "rate": 0.0133,
+     "wilson95": [
+      0.0072,
+      0.0243
+     ]
+    },
+    "text_after_closing": {
+     "k": 5,
+     "rate": 0.0066,
+     "wilson95": [
+      0.0028,
+      0.0155
+     ]
+    },
+    "decision_bleed": {
+     "k": 5,
+     "rate": 0.0066,
+     "wilson95": [
+      0.0028,
+      0.0155
+     ]
+    },
+    "any": {
+     "k": 64,
+     "rate": 0.0851,
+     "wilson95": [
+      0.0672,
+      0.1072
+     ]
+    }
+   }
+  }
+ },
+ "verdict_auroc": {
+  "narrative (quoted ad copy removed)": {
+   "B": {
+    "auroc_mean": 0.8617,
+    "auroc_sd": 0.0086,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "C": {
+    "auroc_mean": 0.8618,
+    "auroc_sd": 0.0061,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "D": {
+    "auroc_mean": 0.86,
+    "auroc_sd": 0.0055,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "old 234-342": {
+    "auroc_mean": 0.8459,
+    "auroc_sd": 0.01,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "current train 343-364": {
+    "auroc_mean": 0.818,
+    "auroc_sd": 0.0071,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   }
+  },
+  "quoted ad copy only": {
+   "B": {
+    "auroc_mean": 0.8407,
+    "auroc_sd": 0.0105,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "C": {
+    "auroc_mean": 0.798,
+    "auroc_sd": 0.0054,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "D": {
+    "auroc_mean": 0.7371,
+    "auroc_sd": 0.0083,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "old 234-342": {
+    "auroc_mean": 0.7798,
+    "auroc_sd": 0.0111,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "current train 343-364": {
+    "auroc_mean": 0.7439,
+    "auroc_sd": 0.0102,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   }
+  },
+  "findings as trained": {
+   "B": {
+    "auroc_mean": 0.8813,
+    "auroc_sd": 0.0067,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "C": {
+    "auroc_mean": 0.8721,
+    "auroc_sd": 0.0055,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "D": {
+    "auroc_mean": 0.868,
+    "auroc_sd": 0.0078,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "old 234-342": {
+    "auroc_mean": 0.8594,
+    "auroc_sd": 0.009,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   },
+   "current train 343-364": {
+    "auroc_mean": 0.8395,
+    "auroc_sd": 0.0043,
+    "clear": 300,
+    "violation": 1500,
+    "repeats": 10
+   }
+  }
+ }
+}

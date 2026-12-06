@@ -1,0 +1,9 @@
+id,image_path,caption,ocr_text,medium,sponsorship_confirmed,evidence_ortulu_reklam,expected
+p1_before,../../mockups/final/p1_before.jpg,,@nurlukozmetik Bu serumu çok sevdim! Link profilimde,Instagram,1,Marka ile ücretli iş birliği.,fix
+p1_after,../../mockups/final/p1_after.jpg,,Reklam | @nurlukozmetik ile işbirliği Bu serumu çok sevdim! Link profilimde,Instagram,1,Marka ile ücretli iş birliği.,publish
+p2_before,../../mockups/final/p2_before.jpg,,"elif.kosuyor Sabah 10K koşusunu bu ayakkabılarla yaptım, inanılmaz hafif! Bu sabah... daha fazla",Instagram,1,Marka ile ücretli iş birliği.,fix
+p2_after,../../mockups/final/p2_after.jpg,,"elif.kosuyor Reklam | @kuzeyspor ile işbirliği. Sabah 10K koşusunu bu ayakkabılarla yaptım, inanılmaz hafif! #koşu #spor #motivasyon",Instagram,1,Marka ile ücretli iş birliği.,publish
+p3_before,../../mockups/final/p3_before.jpg,,Peri Ev %70'e varan indirim! 1.499 TL,Instagram,0,,fix
+p3_after,../../mockups/final/p3_after.jpg,,Peri Ev Önceki fiyat: 2.499 TL 1.499 TL %40 indirim 4–10 Aralık 2026 Stokla sınırlı: 200 adet,Instagram,0,,publish
+p4_before,../../mockups/final/p4_before.jpg,,"Mavikule 0 faiz, 12 taksit! *Seçili kartlarla, 50.000 TL üzeri alışverişlerde geçerlidir.",Instagram,0,,fix
+p4_after,../../mockups/final/p4_after.jpg,,"Mavikule Seçili kartlarla 50.000 TL üzeri alışverişte 0 faiz, 12 taksit",Instagram,0,,publish

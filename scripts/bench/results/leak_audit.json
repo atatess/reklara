@@ -1,0 +1,604 @@
+{
+ "V1": {
+  "decisions": {
+   "train": 2511,
+   "calib": 504,
+   "test": 621
+  },
+  "shared_case_id": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "shared_group": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "shared_file_no": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "exact_duplicate_ad_text": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "exact_duplicate_ad_description": {
+   "train&calib": 1,
+   "train&test": 1,
+   "calib&test": 1
+  },
+  "near_duplicates": {
+   "test->train": {
+    "max_similarity": 0.616,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   },
+   "test->calib": {
+    "max_similarity": 0.651,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   },
+   "calib->train": {
+    "max_similarity": 0.67,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   }
+  },
+  "shared_advertisers_strict_key": {
+   "test->train": {
+    "decisions": 31,
+    "of": 621,
+    "advertisers": 16,
+    "examples": [
+     {
+      "key": "ehm",
+      "test": "Ehm Mağazacılık Sanayi ve Ticaret A.Ş.",
+      "train": "EHM Mağazacılık San. ve Tic. A. Ş.",
+      "n_test": 6,
+      "n_train": 1
+     },
+     {
+      "key": "yeni",
+      "test": "Yeni Mağazacılık A.Ş.",
+      "train": "Yeni Mağazacılık A. Ş.",
+      "n_test": 4,
+      "n_train": 2
+     },
+     {
+      "key": "tt mobil",
+      "test": "Tt Mobil İletişim Hizmetleri A.Ş.",
+      "train": "TT Mobil iletişim Hizmetleri A.Ş.",
+      "n_test": 4,
+      "n_train": 1
+     },
+     {
+      "key": "ebebek",
+      "test": "Ebebek Mağazacılık A.Ş.",
+      "train": "Ebebek Mağazacılık A. Ş.",
+      "n_test": 3,
+      "n_train": 3
+     },
+     {
+      "key": "migros",
+      "test": "Migros Ticaret A.Ş.",
+      "train": "Migros Ticaret A. Ş.",
+      "n_test": 3,
+      "n_train": 1
+     },
+     {
+      "key": "lcw",
+      "test": "Lcw Mağazacılık Hizmetleri Tic. A.Ş.",
+      "train": "Lcw Mağazacılık Hizm. Tic. A.Ş.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "hayat kimya",
+      "test": "Hayat Kimya Sanayi A.Ş.",
+      "train": "Hayat Kimya San. A. Ş.",
+      "n_test": 1,
+      "n_train": 2
+     },
+     {
+      "key": "tofaş türk",
+      "test": "Tofaş Türk Otomobil Fabrikası A.Ş.",
+      "train": "Tofaş Türk Otomobil Fabrikası A.Ş.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "media markt",
+      "test": "Media Markt Turkey Ticaret Limited Şirketi",
+      "train": "Media Markt Ticaret Limited Şirketi",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "türksport spor",
+      "test": "Türksport Spor Ürünleri Sanayi ve Ticaret Limited Şirketi",
+      "train": "Türksport Spor Ürün. San. ve Tic. Ltd. Şti.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "kervan",
+      "test": "Kervan Tekstil San. ve Tic. A.Ş.",
+      "train": "Kervan Tekstil Sanayi ve Dış Ticaret A.Ş. (Home Sweet Home)",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "hes laç",
+      "test": "Hes İlaç ve Kozmetik A.Ş.",
+      "train": "HES İlaç ve Kozmetik Anonim Şirketi",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "madrid coffee",
+      "test": "Madrid Coffee Metromall Eryaman Gıda Turizm İnşaat Limited Şirketi",
+      "train": "Madrid Coffee Ankamall Gıda ve Tic. Ltd. Şti.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "emrah çataltaş",
+      "test": "Emrah ÇATALTAŞ (Suit Güzellik Salonu Çukurambar)",
+      "train": "Emrah ÇATALTAŞ",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "turkcell satış",
+      "test": "Turkcell Satış A.Ş.",
+      "train": "Turkcell Satış ve Dijital İş Servisleri A.Ş.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "mib",
+      "test": "Mib Mağazacılık Ticaret Anonim Şirketi",
+      "train": "Mib Mağazacılık Ticaret A. Ş.",
+      "n_test": 1,
+      "n_train": 1
+     }
+    ]
+   },
+   "test->calib": {
+    "decisions": 9,
+    "of": 621,
+    "advertisers": 5,
+    "examples": [
+     {
+      "key": "arçelik",
+      "test": "Arçelik Pazarlama A.Ş.",
+      "calib": "Arçelik A.Ş.",
+      "n_test": 5,
+      "n_calib": 1
+     },
+     {
+      "key": "sahibinden bilgi",
+      "test": "Sahibinden Bilgi Teknolojileri Pazarlama ve Ticaret A.Ş.",
+      "calib": "Sahibinden Bilgi Teknojileri Pazarlama ve Ticaret A.Ş.",
+      "n_test": 1,
+      "n_calib": 1
+     },
+     {
+      "key": "flo",
+      "test": "Flo Mağazacılık Hizmetleri ve Pazarlama A.Ş.",
+      "calib": "Flo Mağazacılık ve Pazarlama A.Ş.",
+      "n_test": 1,
+      "n_calib": 4
+     },
+     {
+      "key": "eve",
+      "test": "Eve Mağazacılık A.Ş.",
+      "calib": "Eve Mağazacılık A. Ş.",
+      "n_test": 1,
+      "n_calib": 1
+     },
+     {
+      "key": "tab",
+      "test": "Tab Gıda Sanayi e Ticaret Anonim Şirketi",
+      "calib": "Tab Gıda Sanayi ve Ticaret Anonim Şirketi",
+      "n_test": 1,
+      "n_calib": 2
+     }
+    ]
+   },
+   "calib->train": {
+    "decisions": 7,
+    "of": 504,
+    "advertisers": 6,
+    "examples": [
+     {
+      "key": "turknet letişim",
+      "calib": "Turknet İletişim Hizmetleri A.Ş.",
+      "train": "Turknet İletişim Hizmetleri Anonim Şirketi",
+      "n_calib": 2,
+      "n_train": 1
+     },
+     {
+      "key": "pitaya sağlık",
+      "calib": "Pitaya Sağlık ve Ticaret Anonim Şirketi (Mersin Özel Niv Göz Merkezi)",
+      "train": "Pitaya Sağlık ve Ticaret A.Ş. (Özel Nivgöz Merkezi)",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "gusto giyim",
+      "calib": "Gusto Giyim Sanayii ve Ticaret Anonim Şirketi",
+      "train": "Gusto Giyim Sanayi ve Ticaret A.Ş.",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "tasfiye halinde",
+      "calib": "Tasfiye Halinde Korpus Fizyoterapi ve Sağlık Hizmetleri Ltd. Şti.",
+      "train": "Tasfiye Halinde Hak Hasar Danışmanlık San. ve Tic. Ltd. Şti.",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "avva",
+      "calib": "Avva Mağazacılık Anonim Şirketi",
+      "train": "Avva E-Ticaret Anonim Şirketi",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "özlenir giyim",
+      "calib": "Özlenir Giyim Sanayi ve Ticaret A.Ş",
+      "train": "Özlenir Giyim San. ve Tic. A.Ş. (Glocal Giyim)",
+      "n_calib": 1,
+      "n_train": 1
+     }
+    ]
+   }
+  }
+ },
+ "V2": {
+  "decisions": {
+   "train": 2532,
+   "calib": 504,
+   "test": 621
+  },
+  "shared_case_id": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "shared_group": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "shared_file_no": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "exact_duplicate_ad_text": {
+   "train&calib": 0,
+   "train&test": 0,
+   "calib&test": 0
+  },
+  "exact_duplicate_ad_description": {
+   "train&calib": 1,
+   "train&test": 1,
+   "calib&test": 1
+  },
+  "near_duplicates": {
+   "test->train": {
+    "max_similarity": 0.616,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   },
+   "test->calib": {
+    "max_similarity": 0.651,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   },
+   "calib->train": {
+    "max_similarity": 0.67,
+    ">=0.9": 0,
+    ">=0.8": 0,
+    ">=0.7": 0
+   }
+  },
+  "shared_advertisers_strict_key": {
+   "test->train": {
+    "decisions": 29,
+    "of": 621,
+    "advertisers": 14,
+    "examples": [
+     {
+      "key": "ehm",
+      "test": "Ehm Mağazacılık Sanayi ve Ticaret A.Ş.",
+      "train": "EHM Mağazacılık San. ve Tic. A. Ş.",
+      "n_test": 6,
+      "n_train": 1
+     },
+     {
+      "key": "yeni",
+      "test": "Yeni Mağazacılık A.Ş.",
+      "train": "Yeni Mağazacılık A. Ş.",
+      "n_test": 4,
+      "n_train": 2
+     },
+     {
+      "key": "tt mobil",
+      "test": "Tt Mobil İletişim Hizmetleri A.Ş.",
+      "train": "TT Mobil iletişim Hizmetleri A.Ş.",
+      "n_test": 4,
+      "n_train": 1
+     },
+     {
+      "key": "ebebek",
+      "test": "Ebebek Mağazacılık A.Ş.",
+      "train": "Ebebek Mağazacılık A. Ş.",
+      "n_test": 3,
+      "n_train": 3
+     },
+     {
+      "key": "migros",
+      "test": "Migros Ticaret A.Ş.",
+      "train": "Migros Ticaret A. Ş.",
+      "n_test": 3,
+      "n_train": 1
+     },
+     {
+      "key": "lcw",
+      "test": "Lcw Mağazacılık Hizmetleri Tic. A.Ş.",
+      "train": "Lcw Mağazacılık Hizm. Tic. A.Ş.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "hayat kimya",
+      "test": "Hayat Kimya Sanayi A.Ş.",
+      "train": "Hayat Kimya San. A. Ş.",
+      "n_test": 1,
+      "n_train": 2
+     },
+     {
+      "key": "media markt",
+      "test": "Media Markt Turkey Ticaret Limited Şirketi",
+      "train": "Media Markt Ticaret Limited Şirketi",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "türksport spor",
+      "test": "Türksport Spor Ürünleri Sanayi ve Ticaret Limited Şirketi",
+      "train": "Türksport Spor Ürün. San. ve Tic. Ltd. Şti.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "kervan",
+      "test": "Kervan Tekstil San. ve Tic. A.Ş.",
+      "train": "Kervan Tekstil Sanayi ve Dış Ticaret A.Ş. (Home Sweet Home)",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "madrid coffee",
+      "test": "Madrid Coffee Metromall Eryaman Gıda Turizm İnşaat Limited Şirketi",
+      "train": "Madrid Coffee Ankamall Gıda ve Tic. Ltd. Şti.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "emrah çataltaş",
+      "test": "Emrah ÇATALTAŞ (Suit Güzellik Salonu Çukurambar)",
+      "train": "Emrah ÇATALTAŞ",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "turkcell satış",
+      "test": "Turkcell Satış A.Ş.",
+      "train": "Turkcell Satış ve Dijital İş Servisleri A.Ş.",
+      "n_test": 1,
+      "n_train": 1
+     },
+     {
+      "key": "mib",
+      "test": "Mib Mağazacılık Ticaret Anonim Şirketi",
+      "train": "Mib Mağazacılık Ticaret A. Ş.",
+      "n_test": 1,
+      "n_train": 1
+     }
+    ]
+   },
+   "test->calib": {
+    "decisions": 9,
+    "of": 621,
+    "advertisers": 5,
+    "examples": [
+     {
+      "key": "arçelik",
+      "test": "Arçelik Pazarlama A.Ş.",
+      "calib": "Arçelik A.Ş.",
+      "n_test": 5,
+      "n_calib": 1
+     },
+     {
+      "key": "sahibinden bilgi",
+      "test": "Sahibinden Bilgi Teknolojileri Pazarlama ve Ticaret A.Ş.",
+      "calib": "Sahibinden Bilgi Teknojileri Pazarlama ve Ticaret A.Ş.",
+      "n_test": 1,
+      "n_calib": 1
+     },
+     {
+      "key": "flo",
+      "test": "Flo Mağazacılık Hizmetleri ve Pazarlama A.Ş.",
+      "calib": "Flo Mağazacılık ve Pazarlama A.Ş.",
+      "n_test": 1,
+      "n_calib": 4
+     },
+     {
+      "key": "eve",
+      "test": "Eve Mağazacılık A.Ş.",
+      "calib": "Eve Mağazacılık A. Ş.",
+      "n_test": 1,
+      "n_calib": 1
+     },
+     {
+      "key": "tab",
+      "test": "Tab Gıda Sanayi e Ticaret Anonim Şirketi",
+      "calib": "Tab Gıda Sanayi ve Ticaret Anonim Şirketi",
+      "n_test": 1,
+      "n_calib": 2
+     }
+    ]
+   },
+   "calib->train": {
+    "decisions": 5,
+    "of": 504,
+    "advertisers": 5,
+    "examples": [
+     {
+      "key": "pitaya sağlık",
+      "calib": "Pitaya Sağlık ve Ticaret Anonim Şirketi (Mersin Özel Niv Göz Merkezi)",
+      "train": "Pitaya Sağlık ve Ticaret A.Ş. (Özel Nivgöz Merkezi)",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "gusto giyim",
+      "calib": "Gusto Giyim Sanayii ve Ticaret Anonim Şirketi",
+      "train": "Gusto Giyim Sanayi ve Ticaret A.Ş.",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "tasfiye halinde",
+      "calib": "Tasfiye Halinde Korpus Fizyoterapi ve Sağlık Hizmetleri Ltd. Şti.",
+      "train": "Tasfiye Halinde Hak Hasar Danışmanlık San. ve Tic. Ltd. Şti.",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "avva",
+      "calib": "Avva Mağazacılık Anonim Şirketi",
+      "train": "Avva E-Ticaret Anonim Şirketi",
+      "n_calib": 1,
+      "n_train": 1
+     },
+     {
+      "key": "özlenir giyim",
+      "calib": "Özlenir Giyim Sanayi ve Ticaret A.Ş",
+      "train": "Özlenir Giyim San. ve Tic. A.Ş. (Glocal Giyim)",
+      "n_calib": 1,
+      "n_train": 1
+     }
+    ]
+   }
+  }
+ },
+ "test_auroc_with_and_without_shared_advertisers": {
+  "V1 LoRA": {
+   "genel": {
+    "all": 0.8349,
+    "without_shared_advertisers": 0.8429,
+    "rows_removed": 31
+   },
+   "ortulu_reklam": {
+    "all": 0.9907,
+    "without_shared_advertisers": 0.9902,
+    "rows_removed": 31
+   },
+   "indirim_fiyat": {
+    "all": 0.966,
+    "without_shared_advertisers": 0.9714,
+    "rows_removed": 31
+   },
+   "ispat": {
+    "all": 0.8271,
+    "without_shared_advertisers": 0.8363,
+    "rows_removed": 31
+   },
+   "sunum": {
+    "all": 0.8039,
+    "without_shared_advertisers": 0.806,
+    "rows_removed": 31
+   }
+  },
+  "V2 frozen base": {
+   "genel": {
+    "all": 0.7086,
+    "without_shared_advertisers": 0.7148,
+    "rows_removed": 29
+   },
+   "ortulu_reklam": {
+    "all": 0.9408,
+    "without_shared_advertisers": 0.9376,
+    "rows_removed": 29
+   },
+   "indirim_fiyat": {
+    "all": 0.9301,
+    "without_shared_advertisers": 0.9358,
+    "rows_removed": 29
+   },
+   "ispat": {
+    "all": 0.5829,
+    "without_shared_advertisers": 0.5902,
+    "rows_removed": 29
+   },
+   "sunum": {
+    "all": 0.6201,
+    "without_shared_advertisers": 0.621,
+    "rows_removed": 29
+   }
+  },
+  "V2 LoRA": {
+   "genel": {
+    "all": 0.8573,
+    "without_shared_advertisers": 0.8582,
+    "rows_removed": 29
+   },
+   "ortulu_reklam": {
+    "all": 0.9749,
+    "without_shared_advertisers": 0.9747,
+    "rows_removed": 29
+   },
+   "indirim_fiyat": {
+    "all": 0.9596,
+    "without_shared_advertisers": 0.9654,
+    "rows_removed": 29
+   },
+   "ispat": {
+    "all": 0.8374,
+    "without_shared_advertisers": 0.8403,
+    "rows_removed": 29
+   },
+   "sunum": {
+    "all": 0.8355,
+    "without_shared_advertisers": 0.836,
+    "rows_removed": 29
+   }
+  }
+ },
+ "pooled_auroc": {
+  "V1 LoRA test": 0.8935,
+  "V1 LoRA calib": 0.9185,
+  "V2 frozen base test": 0.737,
+  "V2 LoRA test": 0.9161,
+  "V2 frozen base calib": 0.7681,
+  "V2 LoRA calib": 0.9478
+ },
+ "notes": [
+  "V1 logged a held-out AUROC of 0.920 at its selected step. Its pooled test AUROC is lower, so the logged set was not the test split. V1's notebook is not archived, so its dev set cannot be confirmed.",
+  "V2 chose its step on 300 grouped dev rows held out from training (training.log)."
+ ]
+}

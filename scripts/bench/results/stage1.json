@@ -1,0 +1,1427 @@
+{
+ "auroc": {
+  "genel": {
+   "A1 base": [
+    0.765,
+    0.674,
+    0.847
+   ],
+   "B2 probe": [
+    0.65,
+    0.546,
+    0.748
+   ],
+   "C2 base+decisions": [
+    0.821,
+    0.762,
+    0.876
+   ],
+   "A3 V1": [
+    0.87,
+    0.826,
+    0.91
+   ],
+   "A5 V2": [
+    0.876,
+    0.829,
+    0.916
+   ],
+   "C1 retrieval": [
+    0.802,
+    0.711,
+    0.882
+   ],
+   "C1+B2 retrieval and probe": [
+    0.751,
+    0.661,
+    0.84
+   ]
+  },
+  "ortulu_reklam": {
+   "A1 base": [
+    0.729,
+    0.633,
+    0.812
+   ],
+   "B2 probe": [
+    0.814,
+    0.687,
+    0.915
+   ],
+   "C2 base+decisions": [
+    0.724,
+    0.627,
+    0.812
+   ],
+   "A3 V1": [
+    0.95,
+    0.894,
+    0.988
+   ],
+   "A5 V2": [
+    0.973,
+    0.944,
+    0.992
+   ],
+   "C1 retrieval": [
+    0.985,
+    0.971,
+    0.994
+   ],
+   "C1+B2 retrieval and probe": [
+    0.956,
+    0.926,
+    0.981
+   ]
+  },
+  "indirim_fiyat": {
+   "A1 base": [
+    0.876,
+    0.817,
+    0.926
+   ],
+   "B2 probe": [
+    0.909,
+    0.862,
+    0.949
+   ],
+   "C2 base+decisions": [
+    0.863,
+    0.806,
+    0.913
+   ],
+   "A3 V1": [
+    0.932,
+    0.892,
+    0.964
+   ],
+   "A5 V2": [
+    0.938,
+    0.901,
+    0.968
+   ],
+   "C1 retrieval": [
+    0.914,
+    0.862,
+    0.958
+   ],
+   "C1+B2 retrieval and probe": [
+    0.931,
+    0.892,
+    0.966
+   ]
+  },
+  "ispat": {
+   "A1 base": [
+    0.548,
+    0.488,
+    0.607
+   ],
+   "B2 probe": [
+    0.709,
+    0.658,
+    0.756
+   ],
+   "C2 base+decisions": [
+    0.53,
+    0.47,
+    0.587
+   ],
+   "A3 V1": [
+    0.819,
+    0.781,
+    0.858
+   ],
+   "A5 V2": [
+    0.86,
+    0.826,
+    0.893
+   ],
+   "C1 retrieval": [
+    0.848,
+    0.811,
+    0.883
+   ],
+   "C1+B2 retrieval and probe": [
+    0.826,
+    0.788,
+    0.863
+   ]
+  },
+  "sunum": {
+   "A1 base": [
+    0.556,
+    0.481,
+    0.627
+   ],
+   "B2 probe": [
+    0.757,
+    0.7,
+    0.813
+   ],
+   "C2 base+decisions": [
+    0.536,
+    0.46,
+    0.614
+   ],
+   "A3 V1": [
+    0.854,
+    0.814,
+    0.891
+   ],
+   "A5 V2": [
+    0.862,
+    0.821,
+    0.9
+   ],
+   "C1 retrieval": [
+    0.78,
+    0.717,
+    0.84
+   ],
+   "C1+B2 retrieval and probe": [
+    0.792,
+    0.736,
+    0.844
+   ]
+  }
+ },
+ "diff": {
+  "genel": {
+   "best_rival": "C2 base+decisions",
+   "A3 V1": [
+    0.048,
+    0.005,
+    0.096
+   ],
+   "A5 V2": [
+    0.054,
+    0.002,
+    0.112
+   ]
+  },
+  "ortulu_reklam": {
+   "best_rival": "B2 probe",
+   "A3 V1": [
+    0.136,
+    0.036,
+    0.261
+   ],
+   "A5 V2": [
+    0.158,
+    0.061,
+    0.285
+   ]
+  },
+  "indirim_fiyat": {
+   "best_rival": "B2 probe",
+   "A3 V1": [
+    0.023,
+    0.001,
+    0.043
+   ],
+   "A5 V2": [
+    0.029,
+    0.008,
+    0.051
+   ]
+  },
+  "ispat": {
+   "best_rival": "B2 probe",
+   "A3 V1": [
+    0.11,
+    0.057,
+    0.168
+   ],
+   "A5 V2": [
+    0.15,
+    0.102,
+    0.203
+   ]
+  },
+  "sunum": {
+   "best_rival": "B2 probe",
+   "A3 V1": [
+    0.097,
+    0.038,
+    0.153
+   ],
+   "A5 V2": [
+    0.105,
+    0.043,
+    0.167
+   ]
+  }
+ },
+ "thresholds": {
+  "genel": {
+   "A1 base": {
+    "threshold": -4.5,
+    "recall": 0.902,
+    "held": 0.633
+   },
+   "B2 probe": {
+    "threshold": -4.537,
+    "recall": 0.902,
+    "held": 0.8
+   },
+   "C2 base+decisions": {
+    "threshold": -4.0,
+    "recall": 0.902,
+    "held": 0.633
+   },
+   "A3 V1": {
+    "threshold": -5.0625,
+    "recall": 0.902,
+    "held": 0.567
+   },
+   "A5 V2": {
+    "threshold": -8.25,
+    "recall": 0.902,
+    "held": 0.467
+   },
+   "C1 retrieval": {
+    "threshold": 0.8041,
+    "recall": 0.902,
+    "held": 0.533
+   },
+   "C1+B2 retrieval and probe": {
+    "threshold": 0.4594,
+    "recall": 0.902,
+    "held": 0.533
+   }
+  },
+  "ortulu_reklam": {
+   "A1 base": {
+    "threshold": -3.0625,
+    "recall": 0.938,
+    "held": 0.553
+   },
+   "B2 probe": {
+    "threshold": -8.7154,
+    "recall": 0.938,
+    "held": 0.663
+   },
+   "C2 base+decisions": {
+    "threshold": -4.0,
+    "recall": 0.938,
+    "held": 0.527
+   },
+   "A3 V1": {
+    "threshold": -6.0625,
+    "recall": 0.938,
+    "held": 0.176
+   },
+   "A5 V2": {
+    "threshold": -7.9375,
+    "recall": 0.938,
+    "held": 0.097
+   },
+   "C1 retrieval": {
+    "threshold": 0.1963,
+    "recall": 0.938,
+    "held": 0.052
+   },
+   "C1+B2 retrieval and probe": {
+    "threshold": 0.1098,
+    "recall": 0.938,
+    "held": 0.135
+   }
+  },
+  "indirim_fiyat": {
+   "A1 base": {
+    "threshold": -4.125,
+    "recall": 0.909,
+    "held": 0.326
+   },
+   "B2 probe": {
+    "threshold": -3.4024,
+    "recall": 0.909,
+    "held": 0.226
+   },
+   "C2 base+decisions": {
+    "threshold": -4.8125,
+    "recall": 0.909,
+    "held": 0.481
+   },
+   "A3 V1": {
+    "threshold": -5.625,
+    "recall": 0.909,
+    "held": 0.112
+   },
+   "A5 V2": {
+    "threshold": -3.875,
+    "recall": 0.909,
+    "held": 0.099
+   },
+   "C1 retrieval": {
+    "threshold": 0.1072,
+    "recall": 0.909,
+    "held": 0.206
+   },
+   "C1+B2 retrieval and probe": {
+    "threshold": 0.1307,
+    "recall": 0.909,
+    "held": 0.204
+   }
+  },
+  "ispat": {
+   "A1 base": {
+    "threshold": -5.5,
+    "recall": 0.917,
+    "held": 0.936
+   },
+   "B2 probe": {
+    "threshold": -4.5658,
+    "recall": 0.904,
+    "held": 0.676
+   },
+   "C2 base+decisions": {
+    "threshold": -4.875,
+    "recall": 0.91,
+    "held": 0.925
+   },
+   "A3 V1": {
+    "threshold": -4.75,
+    "recall": 0.904,
+    "held": 0.42
+   },
+   "A5 V2": {
+    "threshold": 1.5,
+    "recall": 0.904,
+    "held": 0.331
+   },
+   "C1 retrieval": {
+    "threshold": 0.1974,
+    "recall": 0.904,
+    "held": 0.317
+   },
+   "C1+B2 retrieval and probe": {
+    "threshold": 0.2545,
+    "recall": 0.904,
+    "held": 0.352
+   }
+  },
+  "sunum": {
+   "A1 base": {
+    "threshold": -4.5625,
+    "recall": 0.934,
+    "held": 0.806
+   },
+   "B2 probe": {
+    "threshold": -3.7846,
+    "recall": 0.918,
+    "held": 0.561
+   },
+   "C2 base+decisions": {
+    "threshold": -5.125,
+    "recall": 0.934,
+    "held": 0.92
+   },
+   "A3 V1": {
+    "threshold": -6.75,
+    "recall": 0.918,
+    "held": 0.306
+   },
+   "A5 V2": {
+    "threshold": -12.3438,
+    "recall": 0.918,
+    "held": 0.34
+   },
+   "C1 retrieval": {
+    "threshold": 0.0,
+    "recall": 1.0,
+    "held": 1.0
+   },
+   "C1+B2 retrieval and probe": {
+    "threshold": 0.0415,
+    "recall": 0.918,
+    "held": 0.484
+   }
+  }
+ },
+ "probe_dev_auroc": 0.9188368055555556,
+ "n": {
+  "genel": [
+   407,
+   30
+  ],
+  "ortulu_reklam": [
+   16,
+   421
+  ],
+  "indirim_fiyat": [
+   44,
+   393
+  ],
+  "ispat": [
+   156,
+   281
+  ],
+  "sunum": [
+   61,
+   376
+  ]
+ },
+ "against_cleared": {
+  "genel": {
+   "n": {
+    "violations": 407,
+    "cleared": 30,
+    "other_rule": 0
+   },
+   "cleared": {
+    "A1 base": [
+     0.765,
+     0.674,
+     0.847
+    ],
+    "B2 probe": [
+     0.65,
+     0.546,
+     0.748
+    ],
+    "C2 base+decisions": [
+     0.821,
+     0.762,
+     0.876
+    ],
+    "A3 V1": [
+     0.87,
+     0.826,
+     0.91
+    ],
+    "A5 V2": [
+     0.876,
+     0.829,
+     0.916
+    ],
+    "C1 retrieval": [
+     0.802,
+     0.711,
+     0.882
+    ],
+    "C1+B2 retrieval and probe": [
+     0.751,
+     0.661,
+     0.84
+    ]
+   },
+   "cleared_minus_base": {
+    "A3 V1": [
+     0.104,
+     0.032,
+     0.183
+    ],
+    "A5 V2": [
+     0.11,
+     0.048,
+     0.176
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     30
+    ],
+    "B2 probe": [
+     7,
+     30
+    ],
+    "C2 base+decisions": [
+     0,
+     30
+    ],
+    "A3 V1": [
+     3,
+     30
+    ],
+    "A5 V2": [
+     1,
+     30
+    ],
+    "C1 retrieval": [
+     29,
+     30
+    ],
+    "C1+B2 retrieval and probe": [
+     14,
+     30
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     69,
+     407
+    ],
+    "B2 probe": [
+     202,
+     407
+    ],
+    "C2 base+decisions": [
+     52,
+     407
+    ],
+    "A3 V1": [
+     304,
+     407
+    ],
+    "A5 V2": [
+     271,
+     407
+    ],
+    "C1 retrieval": [
+     405,
+     407
+    ],
+    "C1+B2 retrieval and probe": [
+     348,
+     407
+    ]
+   }
+  },
+  "ortulu_reklam": {
+   "n": {
+    "violations": 16,
+    "cleared": 30,
+    "other_rule": 391
+   },
+   "cleared": {
+    "A1 base": [
+     0.97,
+     0.918,
+     1.0
+    ],
+    "B2 probe": [
+     0.877,
+     0.743,
+     0.979
+    ],
+    "C2 base+decisions": [
+     0.989,
+     0.959,
+     1.0
+    ],
+    "A3 V1": [
+     0.99,
+     0.963,
+     1.0
+    ],
+    "A5 V2": [
+     0.99,
+     0.961,
+     1.0
+    ],
+    "C1 retrieval": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "C1+B2 retrieval and probe": [
+     0.992,
+     0.963,
+     1.0
+    ]
+   },
+   "cleared_minus_base": {
+    "A3 V1": [
+     0.02,
+     -0.019,
+     0.074
+    ],
+    "A5 V2": [
+     0.02,
+     -0.022,
+     0.074
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.711,
+     0.612,
+     0.797
+    ],
+    "B2 probe": [
+     0.809,
+     0.678,
+     0.918
+    ],
+    "C2 base+decisions": [
+     0.704,
+     0.599,
+     0.801
+    ],
+    "A3 V1": [
+     0.947,
+     0.888,
+     0.987
+    ],
+    "A5 V2": [
+     0.971,
+     0.942,
+     0.992
+    ],
+    "C1 retrieval": [
+     0.984,
+     0.968,
+     0.994
+    ],
+    "C1+B2 retrieval and probe": [
+     0.953,
+     0.919,
+     0.979
+    ]
+   },
+   "other_rule_minus_base": {
+    "A3 V1": [
+     0.236,
+     0.117,
+     0.354
+    ],
+    "A5 V2": [
+     0.26,
+     0.166,
+     0.365
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     30
+    ],
+    "B2 probe": [
+     0,
+     30
+    ],
+    "C2 base+decisions": [
+     0,
+     30
+    ],
+    "A3 V1": [
+     0,
+     30
+    ],
+    "A5 V2": [
+     0,
+     30
+    ],
+    "C1 retrieval": [
+     0,
+     30
+    ],
+    "C1+B2 retrieval and probe": [
+     0,
+     30
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     1,
+     16
+    ],
+    "B2 probe": [
+     6,
+     16
+    ],
+    "C2 base+decisions": [
+     0,
+     16
+    ],
+    "A3 V1": [
+     12,
+     16
+    ],
+    "A5 V2": [
+     13,
+     16
+    ],
+    "C1 retrieval": [
+     9,
+     16
+    ],
+    "C1+B2 retrieval and probe": [
+     7,
+     16
+    ]
+   }
+  },
+  "indirim_fiyat": {
+   "n": {
+    "violations": 44,
+    "cleared": 30,
+    "other_rule": 363
+   },
+   "cleared": {
+    "A1 base": [
+     0.736,
+     0.609,
+     0.839
+    ],
+    "B2 probe": [
+     0.697,
+     0.553,
+     0.82
+    ],
+    "C2 base+decisions": [
+     0.714,
+     0.586,
+     0.824
+    ],
+    "A3 V1": [
+     0.73,
+     0.601,
+     0.836
+    ],
+    "A5 V2": [
+     0.735,
+     0.61,
+     0.846
+    ],
+    "C1 retrieval": [
+     0.776,
+     0.658,
+     0.875
+    ],
+    "C1+B2 retrieval and probe": [
+     0.764,
+     0.649,
+     0.868
+    ]
+   },
+   "cleared_minus_base": {
+    "A3 V1": [
+     -0.006,
+     -0.069,
+     0.059
+    ],
+    "A5 V2": [
+     -0.001,
+     -0.069,
+     0.062
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.888,
+     0.826,
+     0.936
+    ],
+    "B2 probe": [
+     0.927,
+     0.879,
+     0.962
+    ],
+    "C2 base+decisions": [
+     0.876,
+     0.823,
+     0.923
+    ],
+    "A3 V1": [
+     0.948,
+     0.912,
+     0.977
+    ],
+    "A5 V2": [
+     0.954,
+     0.923,
+     0.979
+    ],
+    "C1 retrieval": [
+     0.926,
+     0.878,
+     0.967
+    ],
+    "C1+B2 retrieval and probe": [
+     0.945,
+     0.909,
+     0.974
+    ]
+   },
+   "other_rule_minus_base": {
+    "A3 V1": [
+     0.061,
+     0.019,
+     0.107
+    ],
+    "A5 V2": [
+     0.067,
+     0.024,
+     0.116
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     1,
+     30
+    ],
+    "B2 probe": [
+     13,
+     30
+    ],
+    "C2 base+decisions": [
+     0,
+     30
+    ],
+    "A3 V1": [
+     12,
+     30
+    ],
+    "A5 V2": [
+     12,
+     30
+    ],
+    "C1 retrieval": [
+     7,
+     30
+    ],
+    "C1+B2 retrieval and probe": [
+     12,
+     30
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     6,
+     44
+    ],
+    "B2 probe": [
+     33,
+     44
+    ],
+    "C2 base+decisions": [
+     0,
+     44
+    ],
+    "A3 V1": [
+     32,
+     44
+    ],
+    "A5 V2": [
+     29,
+     44
+    ],
+    "C1 retrieval": [
+     24,
+     44
+    ],
+    "C1+B2 retrieval and probe": [
+     34,
+     44
+    ]
+   }
+  },
+  "ispat": {
+   "n": {
+    "violations": 156,
+    "cleared": 30,
+    "other_rule": 251
+   },
+   "cleared": {
+    "A1 base": [
+     0.715,
+     0.627,
+     0.794
+    ],
+    "B2 probe": [
+     0.534,
+     0.423,
+     0.637
+    ],
+    "C2 base+decisions": [
+     0.727,
+     0.634,
+     0.814
+    ],
+    "A3 V1": [
+     0.666,
+     0.561,
+     0.761
+    ],
+    "A5 V2": [
+     0.646,
+     0.548,
+     0.742
+    ],
+    "C1 retrieval": [
+     0.498,
+     0.381,
+     0.618
+    ],
+    "C1+B2 retrieval and probe": [
+     0.536,
+     0.419,
+     0.651
+    ]
+   },
+   "cleared_minus_base": {
+    "A3 V1": [
+     -0.049,
+     -0.161,
+     0.059
+    ],
+    "A5 V2": [
+     -0.068,
+     -0.19,
+     0.05
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.528,
+     0.469,
+     0.589
+    ],
+    "B2 probe": [
+     0.73,
+     0.681,
+     0.78
+    ],
+    "C2 base+decisions": [
+     0.506,
+     0.446,
+     0.565
+    ],
+    "A3 V1": [
+     0.838,
+     0.797,
+     0.874
+    ],
+    "A5 V2": [
+     0.885,
+     0.854,
+     0.914
+    ],
+    "C1 retrieval": [
+     0.89,
+     0.857,
+     0.92
+    ],
+    "C1+B2 retrieval and probe": [
+     0.861,
+     0.823,
+     0.895
+    ]
+   },
+   "other_rule_minus_base": {
+    "A3 V1": [
+     0.31,
+     0.241,
+     0.377
+    ],
+    "A5 V2": [
+     0.357,
+     0.296,
+     0.416
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     30
+    ],
+    "B2 probe": [
+     11,
+     30
+    ],
+    "C2 base+decisions": [
+     0,
+     30
+    ],
+    "A3 V1": [
+     20,
+     30
+    ],
+    "A5 V2": [
+     27,
+     30
+    ],
+    "C1 retrieval": [
+     18,
+     30
+    ],
+    "C1+B2 retrieval and probe": [
+     12,
+     30
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     20,
+     156
+    ],
+    "B2 probe": [
+     76,
+     156
+    ],
+    "C2 base+decisions": [
+     3,
+     156
+    ],
+    "A3 V1": [
+     129,
+     156
+    ],
+    "A5 V2": [
+     145,
+     156
+    ],
+    "C1 retrieval": [
+     102,
+     156
+    ],
+    "C1+B2 retrieval and probe": [
+     88,
+     156
+    ]
+   }
+  },
+  "sunum": {
+   "n": {
+    "violations": 61,
+    "cleared": 30,
+    "other_rule": 346
+   },
+   "cleared": {
+    "A1 base": [
+     0.574,
+     0.451,
+     0.688
+    ],
+    "B2 probe": [
+     0.46,
+     0.328,
+     0.599
+    ],
+    "C2 base+decisions": [
+     0.567,
+     0.438,
+     0.683
+    ],
+    "A3 V1": [
+     0.531,
+     0.412,
+     0.65
+    ],
+    "A5 V2": [
+     0.575,
+     0.45,
+     0.701
+    ],
+    "C1 retrieval": [
+     0.511,
+     0.38,
+     0.643
+    ],
+    "C1+B2 retrieval and probe": [
+     0.474,
+     0.339,
+     0.609
+    ]
+   },
+   "cleared_minus_base": {
+    "A3 V1": [
+     -0.044,
+     -0.16,
+     0.073
+    ],
+    "A5 V2": [
+     0.001,
+     -0.133,
+     0.141
+    ]
+   },
+   "other_rule": {
+    "A1 base": [
+     0.554,
+     0.482,
+     0.627
+    ],
+    "B2 probe": [
+     0.783,
+     0.728,
+     0.839
+    ],
+    "C2 base+decisions": [
+     0.534,
+     0.45,
+     0.611
+    ],
+    "A3 V1": [
+     0.882,
+     0.847,
+     0.916
+    ],
+    "A5 V2": [
+     0.887,
+     0.852,
+     0.923
+    ],
+    "C1 retrieval": [
+     0.803,
+     0.743,
+     0.86
+    ],
+    "C1+B2 retrieval and probe": [
+     0.819,
+     0.766,
+     0.869
+    ]
+   },
+   "other_rule_minus_base": {
+    "A3 V1": [
+     0.327,
+     0.255,
+     0.401
+    ],
+    "A5 V2": [
+     0.333,
+     0.259,
+     0.408
+    ]
+   },
+   "cleared_yes": {
+    "A1 base": [
+     0,
+     30
+    ],
+    "B2 probe": [
+     16,
+     30
+    ],
+    "C2 base+decisions": [
+     0,
+     30
+    ],
+    "A3 V1": [
+     20,
+     30
+    ],
+    "A5 V2": [
+     20,
+     30
+    ],
+    "C1 retrieval": [
+     3,
+     30
+    ],
+    "C1+B2 retrieval and probe": [
+     10,
+     30
+    ]
+   },
+   "violation_yes": {
+    "A1 base": [
+     0,
+     61
+    ],
+    "B2 probe": [
+     29,
+     61
+    ],
+    "C2 base+decisions": [
+     0,
+     61
+    ],
+    "A3 V1": [
+     40,
+     61
+    ],
+    "A5 V2": [
+     41,
+     61
+    ],
+    "C1 retrieval": [
+     5,
+     61
+    ],
+    "C1+B2 retrieval and probe": [
+     20,
+     61
+    ]
+   }
+  }
+ },
+ "general_by_kind": {
+  "A1 base": {
+   "served_rule_violations": [
+    0.671,
+    100
+   ],
+   "other_violations": [
+    0.796,
+    307
+   ],
+   "own_yes": {
+    "served": 6,
+    "other": 63,
+    "cleared": 0
+   }
+  },
+  "B2 probe": {
+   "served_rule_violations": [
+    0.514,
+    100
+   ],
+   "other_violations": [
+    0.694,
+    307
+   ],
+   "own_yes": {
+    "served": 26,
+    "other": 176,
+    "cleared": 7
+   }
+  },
+  "C2 base+decisions": {
+   "served_rule_violations": [
+    0.692,
+    100
+   ],
+   "other_violations": [
+    0.864,
+    307
+   ],
+   "own_yes": {
+    "served": 0,
+    "other": 52,
+    "cleared": 0
+   }
+  },
+  "A3 V1": {
+   "served_rule_violations": [
+    0.688,
+    100
+   ],
+   "other_violations": [
+    0.929,
+    307
+   ],
+   "own_yes": {
+    "served": 37,
+    "other": 267,
+    "cleared": 3
+   }
+  },
+  "A5 V2": {
+   "served_rule_violations": [
+    0.709,
+    100
+   ],
+   "other_violations": [
+    0.93,
+    307
+   ],
+   "own_yes": {
+    "served": 18,
+    "other": 253,
+    "cleared": 1
+   }
+  },
+  "C1 retrieval": {
+   "served_rule_violations": [
+    0.684,
+    100
+   ],
+   "other_violations": [
+    0.84,
+    307
+   ],
+   "own_yes": {
+    "served": 99,
+    "other": 306,
+    "cleared": 29
+   }
+  },
+  "C1+B2 retrieval and probe": {
+   "served_rule_violations": [
+    0.613,
+    100
+   ],
+   "other_violations": [
+    0.796,
+    307
+   ],
+   "own_yes": {
+    "served": 69,
+    "other": 279,
+    "cleared": 14
+   }
+  }
+ },
+ "timing": {
+  "A1_base": {
+   "ads": 30,
+   "checks": 90,
+   "check_p50": 0.353,
+   "check_p95": 0.386,
+   "ad_p50": 1.039,
+   "ad_p95": 1.145,
+   "prompt_tokens_mean": 1173.0,
+   "peak_gb": 55.7
+  },
+  "C2_base_ctx": {
+   "ads": 30,
+   "checks": 90,
+   "check_p50": 0.741,
+   "check_p95": 0.84,
+   "ad_p50": 2.32,
+   "ad_p95": 2.526,
+   "prompt_tokens_mean": 2534.0,
+   "peak_gb": 56.0
+  },
+  "A3_v1": {
+   "ads": 30,
+   "checks": 90,
+   "check_p50": 0.467,
+   "check_p95": 0.513,
+   "ad_p50": 1.378,
+   "ad_p95": 1.527,
+   "prompt_tokens_mean": 1173.0,
+   "peak_gb": 56.7
+  },
+  "A5_v2": {
+   "ads": 30,
+   "checks": 90,
+   "check_p50": 0.469,
+   "check_p95": 0.516,
+   "ad_p50": 1.382,
+   "ad_p95": 1.534,
+   "prompt_tokens_mean": 1173.0,
+   "peak_gb": 56.7
+  }
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "stats": {
+  "A1_base": {
+   "rows": 2185,
+   "seconds": 734.3,
+   "mean_prompt_tokens": 1138.3
+  },
+  "C2_base_ctx": {
+   "rows": 2185,
+   "seconds": 1646.7,
+   "mean_prompt_tokens": 2509.1
+  },
+  "A3_v1": {
+   "rows": 2185,
+   "seconds": 964.5,
+   "mean_prompt_tokens": 1138.3
+  },
+  "A5_v2": {
+   "rows": 2185,
+   "seconds": 964.3,
+   "mean_prompt_tokens": 1138.3
+  }
+ },
+ "sanity": {
+  "base_wrapped_vs_plain_max": 0.0,
+  "base_vs_v2_run_max": 0.5,
+  "v2_vs_v2_run_max": 1.3125,
+  "v2_vs_v2_run_corr": 0.9997934480235111,
+  "v1_vs_v2_corr": 0.9484212910664549
+ },
+ "context": {
+  "mean_cleared_in_context": 2.02,
+  "mean_top_similarity": 0.278
+ }
+}

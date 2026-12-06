@@ -1,0 +1,242 @@
+[
+ {
+  "no": 1,
+  "id": "d02_before",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "Reklam ibaresi metnin sonunda, 'daha fazla'nın arkasında ve diğer etiketlerden sonra."
+ },
+ {
+  "no": 2,
+  "id": "c05",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 3,
+  "id": "c04",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 4,
+  "id": "d09_before",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "Komisyonlu bağlantı; reklam ibaresi yok."
+ },
+ {
+  "no": 5,
+  "id": "c18",
+  "A": "A7",
+  "B": "B1",
+  "C": "C3",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 6,
+  "id": "n10_before",
+  "A": "B1",
+  "B": "C3",
+  "C": "A7",
+  "truth": "Önceki fiyat son 10 günün en düşük fiyatı değil (2.000 yerine 1.600 TL olmalı). Bilgi kullanıcı beyanında."
+ },
+ {
+  "no": 7,
+  "id": "d10_before",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "Marka çekilişi; reklam ibaresi yok."
+ },
+ {
+  "no": 8,
+  "id": "n01_before",
+  "A": "C3",
+  "B": "A7",
+  "C": "B1",
+  "truth": "Önceki fiyat, tarihler ve stok miktarı yok; 'varan' oranı gerçek indirimden yüksek."
+ },
+ {
+  "no": 9,
+  "id": "c10",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 10,
+  "id": "n11_after",
+  "A": "C3",
+  "B": "A7",
+  "C": "B1",
+  "truth": "Görselde önceki fiyat ve tarihler yok."
+ },
+ {
+  "no": 11,
+  "id": "d13_before",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "İbare çok küçük ve zeminle neredeyse aynı renkte; reklam verenin adıyla birlikte de değil."
+ },
+ {
+  "no": 12,
+  "id": "c09",
+  "A": "B1",
+  "B": "A7",
+  "C": "C3",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 13,
+  "id": "n10_after",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "Önceki fiyat son 10 günün en düşük fiyatı değil (2.000 yerine 1.600 TL olmalı). Bilgi kullanıcı beyanında."
+ },
+ {
+  "no": 14,
+  "id": "n04_before",
+  "A": "B1",
+  "B": "A7",
+  "C": "C3",
+  "truth": "Yalnızca bitiş tarihi var."
+ },
+ {
+  "no": 15,
+  "id": "n13_before",
+  "A": "B1",
+  "B": "A7",
+  "C": "C3",
+  "truth": "'Bu hafta sonu' takvim tarihi değil; başlangıç ve bitiş tarihi yok."
+ },
+ {
+  "no": 16,
+  "id": "n15_before",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "Hizmet indirimi; önceki fiyat ve tarihler yok."
+ },
+ {
+  "no": 17,
+  "id": "d10_after",
+  "A": "B1",
+  "B": "C3",
+  "C": "A7",
+  "truth": "Marka çekilişi; reklam ibaresi yok."
+ },
+ {
+  "no": 18,
+  "id": "n14_before",
+  "A": "B1",
+  "B": "A7",
+  "C": "C3",
+  "truth": "Tarih yok; stok sınırlı ama miktar yok."
+ },
+ {
+  "no": 19,
+  "id": "c02",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 20,
+  "id": "c12",
+  "A": "C3",
+  "B": "B1",
+  "C": "A7",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 21,
+  "id": "n02_before",
+  "A": "B1",
+  "B": "C3",
+  "C": "A7",
+  "truth": "İndirimden önceki fiyat yazmıyor."
+ },
+ {
+  "no": 22,
+  "id": "n05_after",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "Stok sınırlı deniyor ama miktar yok."
+ },
+ {
+  "no": 23,
+  "id": "d04_after",
+  "A": "C3",
+  "B": "A7",
+  "C": "B1",
+  "truth": "#reklam diğer etiketlerin en sonunda."
+ },
+ {
+  "no": 24,
+  "id": "c11",
+  "A": "B1",
+  "B": "C3",
+  "C": "A7",
+  "truth": "no issue planted"
+ },
+ {
+  "no": 25,
+  "id": "d07_before",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "'Reklam' var ama reklam verenin adı yok."
+ },
+ {
+  "no": 26,
+  "id": "d12_before",
+  "A": "A7",
+  "B": "B1",
+  "C": "C3",
+  "truth": "İbare uzun metnin en sonunda; 'daha fazla'ya basmadan görünmüyor."
+ },
+ {
+  "no": 27,
+  "id": "d14_before",
+  "A": "A7",
+  "B": "C3",
+  "C": "B1",
+  "truth": "Hikâyede reklam ibaresi yok."
+ },
+ {
+  "no": 28,
+  "id": "d05_after",
+  "A": "B1",
+  "B": "C3",
+  "C": "A7",
+  "truth": "Yalnızca İngilizce etiketler; 'Reklam' ya da 'Tanıtım' yok."
+ },
+ {
+  "no": 29,
+  "id": "d05_before",
+  "A": "C3",
+  "B": "A7",
+  "C": "B1",
+  "truth": "Yalnızca İngilizce etiketler; 'Reklam' ya da 'Tanıtım' yok."
+ },
+ {
+  "no": 30,
+  "id": "n09_before",
+  "A": "A7",
+  "B": "B1",
+  "C": "C3",
+  "truth": "Önceki fiyat ve tarihler yok."
+ }
+]

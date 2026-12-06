@@ -1,0 +1,97 @@
+{
+ "rules": {
+  "_pooled": {
+   "platt": [
+    0.2377779921623252,
+    -0.29269597731588104
+   ],
+   "thresholds": {
+    "t_publish": 0.0887761919050172,
+    "t_fix": 0.5085613536367862,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 759,
+    "n_compliant": 1757
+   }
+  },
+  "genel": {
+   "platt": [
+    0.2659778950465488,
+    2.445182052285789
+   ],
+   "thresholds": {
+    "t_publish": 0.7437252793313179,
+    "t_fix": 0.9559289106987637,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 468,
+    "n_compliant": 36
+   }
+  },
+  "indirim_fiyat": {
+   "platt": [
+    0.3366842630728159,
+    -1.1358881640255833
+   ],
+   "thresholds": {
+    "t_publish": 0.006369510831026659,
+    "t_fix": 0.054095274713441395,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 49,
+    "n_compliant": 454
+   }
+  },
+  "ispat": {
+   "platt": [
+    0.1229701713553894,
+    -0.7989916048398196
+   ],
+   "thresholds": {
+    "t_publish": 0.09488300787048735,
+    "t_fix": 0.5669239349610186,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 151,
+    "n_compliant": 352
+   }
+  },
+  "ortulu_reklam": {
+   "platt": [
+    0.4106223316458514,
+    -0.3961439824002353
+   ],
+   "thresholds": {
+    "t_publish": 0.01485575777611563,
+    "t_fix": 0.07581728938359084,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 35,
+    "n_compliant": 468
+   }
+  },
+  "sunum": {
+   "platt": [
+    0.19671044075962965,
+    -1.1264577456622904
+   ],
+   "thresholds": {
+    "t_publish": 0.033438434978931134,
+    "t_fix": 0.2829759836759951,
+    "miss_rate": 0.05,
+    "hold_rate": 0.1,
+    "n_violation": 56,
+    "n_compliant": 447
+   }
+  }
+ },
+ "method": "lora",
+ "model": "meta-models/Muse-Glimmer-30B",
+ "four_bit": false,
+ "mode": "full",
+ "lora": {
+  "r": 16,
+  "alpha": 16
+ },
+ "probe_layer": 42
+}

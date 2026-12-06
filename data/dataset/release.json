@@ -1,0 +1,17 @@
+{
+  "version": "board-citations-v2",
+  "splits": {
+    "train": {
+      "rows": 15182,
+      "sha256": "e41416338d22d9129a0b1d858a9150ad2932b0dba507e43fdecbcc4787c6acc9"
+    },
+    "calib": {
+      "rows": 3024,
+      "sha256": "2ecf1afce042e56a036584318f1500fc512276add571d85ab011b58664b2c58a"
+    },
+    "test": {
+      "rows": 3721,
+      "sha256": "52dedd2d6ce08bf8737bfbf262e824242b1d54296deed8ef2b377a3267c0cd1d"
+    }
+  }
+}

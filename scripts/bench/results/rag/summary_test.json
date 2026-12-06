@@ -1,0 +1,325 @@
+{
+ "tfidf-rag (MET-45)": {
+  "board": {
+   "genel": {
+    "all": 0.5842741935483872,
+    "vs_cleared": 0.5842741935483872,
+    "n": 162,
+    "pos": 100
+   },
+   "ortulu_reklam": {
+    "all": 0.8521516393442623,
+    "vs_cleared": 0.8546370967741934,
+    "n": 162,
+    "pos": 40
+   },
+   "indirim_fiyat": {
+    "all": 0.7962090163934428,
+    "vs_cleared": 0.7578629032258064,
+    "n": 162,
+    "pos": 40
+   },
+   "ispat": {
+    "all": 0.6934395014713519,
+    "vs_cleared": 0.6664637857577602,
+    "n": 162,
+    "pos": 53
+   },
+   "sunum": {
+    "all": 0.6528769841269841,
+    "vs_cleared": 0.6632104454685099,
+    "n": 162,
+    "pos": 42
+   },
+   "own_yes": {
+    "cleared_flagged": "12/62",
+    "served_violation_flagged": "43/100",
+    "genel_yes_on_cleared": "13/62"
+   },
+   "n": 162
+  },
+  "cost_per_call": 0.00067,
+  "median_s": 4.21,
+  "cached_share": 0.59,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.061,
+    -0.004,
+    0.054
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.124,
+    -0.037,
+    0.035
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.109,
+    -0.07,
+    -0.034
+   ],
+   "sunum vs cleared": [
+    -0.059,
+    0.008,
+    0.081
+   ],
+   "ispat vs cleared": [
+    -0.05,
+    0.013,
+    0.076
+   ]
+  }
+ },
+ "cards": {
+  "board": {
+   "genel": {
+    "all": 0.5883870967741937,
+    "vs_cleared": 0.5883870967741937,
+    "n": 162,
+    "pos": 100
+   },
+   "ortulu_reklam": {
+    "all": 0.8845286885245901,
+    "vs_cleared": 0.895766129032258,
+    "n": 162,
+    "pos": 40
+   },
+   "indirim_fiyat": {
+    "all": 0.8479508196721312,
+    "vs_cleared": 0.8278225806451613,
+    "n": 162,
+    "pos": 40
+   },
+   "ispat": {
+    "all": 0.662108360740869,
+    "vs_cleared": 0.6536822884966524,
+    "n": 162,
+    "pos": 53
+   },
+   "sunum": {
+    "all": 0.6270325203252034,
+    "vs_cleared": 0.6490952006294258,
+    "n": 161,
+    "pos": 41
+   },
+   "own_yes": {
+    "cleared_flagged": "13/62",
+    "served_violation_flagged": "51/100",
+    "genel_yes_on_cleared": "16/62"
+   },
+   "n": 162
+  },
+  "cost_per_call": 0.0005,
+  "median_s": 4.17,
+  "cached_share": 0.85
+ },
+ "law-full": {
+  "board": {
+   "genel": {
+    "all": 0.6307258064516129,
+    "vs_cleared": 0.6307258064516129,
+    "n": 162,
+    "pos": 100
+   },
+   "ortulu_reklam": {
+    "all": 0.934016393442623,
+    "vs_cleared": 0.9483870967741935,
+    "n": 162,
+    "pos": 40
+   },
+   "indirim_fiyat": {
+    "all": 0.8257172131147539,
+    "vs_cleared": 0.8096774193548387,
+    "n": 162,
+    "pos": 40
+   },
+   "ispat": {
+    "all": 0.681668686169292,
+    "vs_cleared": 0.6688983566646378,
+    "n": 162,
+    "pos": 53
+   },
+   "sunum": {
+    "all": 0.6398809523809524,
+    "vs_cleared": 0.6547619047619048,
+    "n": 162,
+    "pos": 42
+   },
+   "own_yes": {
+    "cleared_flagged": "10/62",
+    "served_violation_flagged": "48/100",
+    "genel_yes_on_cleared": "9/62"
+   },
+   "n": 162
+  },
+  "cost_per_call": 0.00075,
+  "median_s": 3.9,
+  "cached_share": 0.95,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.017,
+    0.043,
+    0.102
+   ],
+   "ortulu_reklam vs cleared": [
+    0.0,
+    0.052,
+    0.109
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.053,
+    -0.019,
+    0.016
+   ],
+   "sunum vs cleared": [
+    -0.083,
+    -0.004,
+    0.076
+   ],
+   "ispat vs cleared": [
+    -0.032,
+    0.016,
+    0.065
+   ]
+  }
+ },
+ "law-full+post5": {
+  "board": {
+   "genel": {
+    "all": 0.610725806451613,
+    "vs_cleared": 0.610725806451613,
+    "n": 162,
+    "pos": 100
+   },
+   "ortulu_reklam": {
+    "all": 0.9148565573770491,
+    "vs_cleared": 0.923991935483871,
+    "n": 162,
+    "pos": 40
+   },
+   "indirim_fiyat": {
+    "all": 0.8452868852459017,
+    "vs_cleared": 0.8068548387096776,
+    "n": 162,
+    "pos": 40
+   },
+   "ispat": {
+    "all": 0.692920200796261,
+    "vs_cleared": 0.6661594643944004,
+    "n": 162,
+    "pos": 53
+   },
+   "sunum": {
+    "all": 0.658829365079365,
+    "vs_cleared": 0.6557219662058372,
+    "n": 162,
+    "pos": 42
+   },
+   "own_yes": {
+    "cleared_flagged": "13/62",
+    "served_violation_flagged": "47/100",
+    "genel_yes_on_cleared": "17/62"
+   },
+   "n": 162
+  },
+  "cost_per_call": 0.00076,
+  "median_s": 4.33,
+  "cached_share": 0.96,
+  "vs_norag_bootstrap": {
+   "genel": [
+    -0.038,
+    0.023,
+    0.084
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.032,
+    0.029,
+    0.088
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.061,
+    -0.02,
+    0.016
+   ],
+   "sunum vs cleared": [
+    -0.084,
+    -0.004,
+    0.076
+   ],
+   "ispat vs cleared": [
+    -0.051,
+    0.012,
+    0.076
+   ]
+  }
+ },
+ "cards+post5": {
+  "board": {
+   "genel": {
+    "all": 0.6433870967741935,
+    "vs_cleared": 0.6433870967741935,
+    "n": 162,
+    "pos": 100
+   },
+   "ortulu_reklam": {
+    "all": 0.88422131147541,
+    "vs_cleared": 0.8879032258064518,
+    "n": 162,
+    "pos": 40
+   },
+   "indirim_fiyat": {
+    "all": 0.8403688524590165,
+    "vs_cleared": 0.8213709677419354,
+    "n": 162,
+    "pos": 40
+   },
+   "ispat": {
+    "all": 0.7147308291500779,
+    "vs_cleared": 0.6950699939135727,
+    "n": 162,
+    "pos": 53
+   },
+   "sunum": {
+    "all": 0.6610119047619049,
+    "vs_cleared": 0.6758832565284177,
+    "n": 162,
+    "pos": 42
+   },
+   "own_yes": {
+    "cleared_flagged": "13/62",
+    "served_violation_flagged": "49/100",
+    "genel_yes_on_cleared": "16/62"
+   },
+   "n": 162
+  },
+  "cost_per_call": 0.00059,
+  "median_s": 4.45,
+  "cached_share": 0.74,
+  "vs_norag_bootstrap": {
+   "genel": [
+    0.0,
+    0.056,
+    0.111
+   ],
+   "ortulu_reklam vs cleared": [
+    -0.07,
+    -0.007,
+    0.053
+   ],
+   "indirim_fiyat vs cleared": [
+    -0.042,
+    -0.007,
+    0.029
+   ],
+   "sunum vs cleared": [
+    -0.066,
+    0.018,
+    0.099
+   ],
+   "ispat vs cleared": [
+    -0.016,
+    0.042,
+    0.102
+   ]
+  }
+ }
+}

@@ -1,0 +1,4 @@
+# Rendered films go to Drive, not git (see motion/README.md).
+# The DM film with sound is the exception: the deck plays it.
+Reklara-film-*.mp4
+!Reklara-film-dm-sound.mp4

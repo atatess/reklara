@@ -1,0 +1,5643 @@
+{
+ "label": {
+  "counts": {
+   "all|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "all|B|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|C|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|D|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|all|all": {
+    "errors": 0,
+    "n": 239,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0158
+    ]
+   },
+   "all|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0602
+    ]
+   },
+   "all|all|positive": {
+    "errors": 0,
+    "n": 131,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0285
+    ]
+   },
+   "genel|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|B|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|all|all": {
+    "errors": 0,
+    "n": 71,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0513
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0928
+    ],
+    "population": 1374
+   },
+   "genel|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.177
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.149
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1542
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.247
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2449
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.157
+    ],
+    "population": 551
+   }
+  }
+ },
+ "articles": {
+  "counts": {
+   "all|A|all": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "all|B|all": {
+    "errors": 0,
+    "n": 62,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0583
+    ]
+   },
+   "all|C|all": {
+    "errors": 0,
+    "n": 62,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0583
+    ]
+   },
+   "all|D|all": {
+    "errors": 2,
+    "n": 62,
+    "rate": 0.03225806451612903,
+    "wilson95": [
+     0.0089,
+     0.1102
+    ]
+   },
+   "all|all|all": {
+    "errors": 2,
+    "n": 191,
+    "rate": 0.010471204188481676,
+    "wilson95": [
+     0.0029,
+     0.0374
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 1,
+    "n": 60,
+    "rate": 0.016666666666666666,
+    "wilson95": [
+     0.0029,
+     0.0886
+    ]
+   },
+   "all|all|positive": {
+    "errors": 1,
+    "n": 131,
+    "rate": 0.007633587786259542,
+    "wilson95": [
+     0.0013,
+     0.042
+    ]
+   },
+   "genel|A|all": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|B|all": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|all": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|all": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|all|all": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 1,
+    "n": 36,
+    "rate": 0.027777777777777776,
+    "wilson95": [
+     0.0049,
+     0.1417
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 1,
+    "n": 36,
+    "rate": 0.027777777777777776,
+    "wilson95": [
+     0.0049,
+     0.1417
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.177
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.0441,
+    "ci95": [
+     0.0,
+     0.2023
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1542
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.247
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.0859,
+    "ci95": [
+     0.0,
+     0.3414
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.157
+    ],
+    "population": 551
+   }
+  }
+ },
+ "row_label": {
+  "counts": {
+   "all|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "all|B|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|C|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|D|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|all|all": {
+    "errors": 0,
+    "n": 239,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0158
+    ]
+   },
+   "all|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0602
+    ]
+   },
+   "all|all|positive": {
+    "errors": 0,
+    "n": 131,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0285
+    ]
+   },
+   "genel|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|B|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|all|all": {
+    "errors": 0,
+    "n": 71,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0513
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0928
+    ],
+    "population": 1374
+   },
+   "genel|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.177
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.149
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1542
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.247
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2449
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.157
+    ],
+    "population": 551
+   }
+  }
+ },
+ "findings": {
+  "counts": {
+   "all|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "all|B|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|C|all": {
+    "errors": 0,
+    "n": 76,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0481
+    ]
+   },
+   "all|D|all": {
+    "errors": 4,
+    "n": 76,
+    "rate": 0.05263157894736842,
+    "wilson95": [
+     0.0207,
+     0.1277
+    ]
+   },
+   "all|all|all": {
+    "errors": 4,
+    "n": 239,
+    "rate": 0.016736401673640166,
+    "wilson95": [
+     0.0065,
+     0.0422
+    ]
+   },
+   "all|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 1,
+    "n": 60,
+    "rate": 0.016666666666666666,
+    "wilson95": [
+     0.0029,
+     0.0886
+    ]
+   },
+   "all|all|positive": {
+    "errors": 3,
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "wilson95": [
+     0.0078,
+     0.0652
+    ]
+   },
+   "genel|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|B|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|all": {
+    "errors": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|all|all": {
+    "errors": 0,
+    "n": 71,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0513
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 0,
+    "n": 48,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 0,
+    "n": 23,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1431
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 2,
+    "n": 36,
+    "rate": 0.05555555555555555,
+    "wilson95": [
+     0.0154,
+     0.1814
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 2,
+    "n": 24,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0232,
+     0.2585
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 2,
+    "n": 36,
+    "rate": 0.05555555555555555,
+    "wilson95": [
+     0.0154,
+     0.1814
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0928
+    ],
+    "population": 1374
+   },
+   "genel|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.177
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.0881,
+    "ci95": [
+     0.0,
+     0.2527
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0858,
+    "ci95": [
+     0.0,
+     0.3414
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.0529,
+    "ci95": [
+     0.0,
+     0.2199
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.247
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2449
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.157
+    ],
+    "population": 551
+   }
+  }
+ },
+ "respondent": {
+  "counts": {
+   "all|A|all": {
+    "errors": 1,
+    "n": 11,
+    "rate": 0.09090909090909091,
+    "wilson95": [
+     0.0162,
+     0.3774
+    ]
+   },
+   "all|B|all": {
+    "errors": 1,
+    "n": 76,
+    "rate": 0.013157894736842105,
+    "wilson95": [
+     0.0023,
+     0.0708
+    ]
+   },
+   "all|C|all": {
+    "errors": 6,
+    "n": 76,
+    "rate": 0.07894736842105263,
+    "wilson95": [
+     0.0367,
+     0.1617
+    ]
+   },
+   "all|D|all": {
+    "errors": 8,
+    "n": 76,
+    "rate": 0.10526315789473684,
+    "wilson95": [
+     0.0543,
+     0.1942
+    ]
+   },
+   "all|all|all": {
+    "errors": 16,
+    "n": 239,
+    "rate": 0.06694560669456066,
+    "wilson95": [
+     0.0416,
+     0.106
+    ]
+   },
+   "all|all|clear": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 3,
+    "n": 60,
+    "rate": 0.05,
+    "wilson95": [
+     0.0171,
+     0.137
+    ]
+   },
+   "all|all|positive": {
+    "errors": 10,
+    "n": 131,
+    "rate": 0.07633587786259542,
+    "wilson95": [
+     0.042,
+     0.1348
+    ]
+   },
+   "genel|A|all": {
+    "errors": 1,
+    "n": 11,
+    "rate": 0.09090909090909091,
+    "wilson95": [
+     0.0162,
+     0.3774
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 1,
+    "n": 5,
+    "rate": 0.2,
+    "wilson95": [
+     0.0362,
+     0.6245
+    ]
+   },
+   "genel|B|all": {
+    "errors": 1,
+    "n": 20,
+    "rate": 0.05,
+    "wilson95": [
+     0.0089,
+     0.2361
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|C|all": {
+    "errors": 1,
+    "n": 20,
+    "rate": 0.05,
+    "wilson95": [
+     0.0089,
+     0.2361
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|D|all": {
+    "errors": 3,
+    "n": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 2,
+    "n": 6,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+     0.0968,
+     0.7
+    ]
+   },
+   "genel|all|all": {
+    "errors": 6,
+    "n": 71,
+    "rate": 0.08450704225352113,
+    "wilson95": [
+     0.0393,
+     0.1724
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 3,
+    "n": 23,
+    "rate": 0.13043478260869565,
+    "wilson95": [
+     0.0454,
+     0.3213
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 1,
+    "n": 36,
+    "rate": 0.027777777777777776,
+    "wilson95": [
+     0.0049,
+     0.1417
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 3,
+    "n": 12,
+    "rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 3,
+    "n": 36,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0287,
+     0.2183
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 2,
+    "n": 24,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0232,
+     0.2585
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 2,
+    "n": 24,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0232,
+     0.2585
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 36,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0964
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 3,
+    "n": 12,
+    "rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson95": [
+     0.15,
+     0.85
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 4,
+    "n": 36,
+    "rate": 0.1111111111111111,
+    "wilson95": [
+     0.0441,
+     0.2531
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 2,
+    "n": 24,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0232,
+     0.2585
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0701,
+    "ci95": [
+     0.0,
+     0.18
+    ],
+    "population": 1374
+   },
+   "genel|positive": {
+    "rate": 0.117,
+    "ci95": [
+     0.0,
+     0.3087
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.046,
+    "ci95": [
+     0.0,
+     0.2051
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0858,
+    "ci95": [
+     0.0,
+     0.3414
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.1058,
+    "ci95": [
+     0.0,
+     0.2814
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.247
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.1622,
+    "ci95": [
+     0.0,
+     0.4259
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.1664,
+    "ci95": [
+     0.0,
+     0.4246
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.0873,
+    "ci95": [
+     0.0,
+     0.2642
+    ],
+    "population": 551
+   }
+  }
+ },
+ "leak": {
+  "counts": {
+   "all|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "all|B|all": {
+    "errors": 13,
+    "n": 76,
+    "rate": 0.17105263157894737,
+    "wilson95": [
+     0.1028,
+     0.271
+    ]
+   },
+   "all|C|all": {
+    "errors": 17,
+    "n": 76,
+    "rate": 0.2236842105263158,
+    "wilson95": [
+     0.1446,
+     0.3293
+    ]
+   },
+   "all|D|all": {
+    "errors": 15,
+    "n": 76,
+    "rate": 0.19736842105263158,
+    "wilson95": [
+     0.1234,
+     0.3004
+    ]
+   },
+   "all|all|all": {
+    "errors": 45,
+    "n": 239,
+    "rate": 0.18828451882845187,
+    "wilson95": [
+     0.1438,
+     0.2426
+    ]
+   },
+   "all|all|clear": {
+    "errors": 1,
+    "n": 48,
+    "rate": 0.020833333333333332,
+    "wilson95": [
+     0.0037,
+     0.109
+    ]
+   },
+   "all|all|negative_on_violation": {
+    "errors": 12,
+    "n": 60,
+    "rate": 0.2,
+    "wilson95": [
+     0.1183,
+     0.3178
+    ]
+   },
+   "all|all|positive": {
+    "errors": 32,
+    "n": 131,
+    "rate": 0.24427480916030533,
+    "wilson95": [
+     0.1787,
+     0.3244
+    ]
+   },
+   "genel|A|all": {
+    "errors": 0,
+    "n": 11,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2588
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "genel|A|positive": {
+    "errors": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "genel|B|all": {
+    "errors": 3,
+    "n": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|B|positive": {
+    "errors": 3,
+    "n": 6,
+    "rate": 0.5,
+    "wilson95": [
+     0.1876,
+     0.8124
+    ]
+   },
+   "genel|C|all": {
+    "errors": 2,
+    "n": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.0279,
+     0.301
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|C|positive": {
+    "errors": 1,
+    "n": 6,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ]
+   },
+   "genel|D|all": {
+    "errors": 3,
+    "n": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.0524,
+     0.3604
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|D|positive": {
+    "errors": 3,
+    "n": 6,
+    "rate": 0.5,
+    "wilson95": [
+     0.1876,
+     0.8124
+    ]
+   },
+   "genel|all|all": {
+    "errors": 8,
+    "n": 71,
+    "rate": 0.11267605633802817,
+    "wilson95": [
+     0.0582,
+     0.2069
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 1,
+    "n": 48,
+    "rate": 0.020833333333333332,
+    "wilson95": [
+     0.0037,
+     0.109
+    ]
+   },
+   "genel|all|positive": {
+    "errors": 7,
+    "n": 23,
+    "rate": 0.30434782608695654,
+    "wilson95": [
+     0.156,
+     0.5087
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "haksiz_uygulama|B|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 3,
+    "n": 12,
+    "rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ]
+   },
+   "haksiz_uygulama|C|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 7,
+    "n": 12,
+    "rate": 0.5833333333333334,
+    "wilson95": [
+     0.3195,
+     0.8067
+    ]
+   },
+   "haksiz_uygulama|D|negative_on_violation": {
+    "errors": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson95": [
+     0.15,
+     0.85
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 5,
+    "n": 8,
+    "rate": 0.625,
+    "wilson95": [
+     0.3057,
+     0.8632
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 12,
+    "n": 36,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+     0.2021,
+     0.4967
+    ]
+   },
+   "haksiz_uygulama|all|negative_on_violation": {
+    "errors": 4,
+    "n": 12,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+     0.1381,
+     0.6094
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 8,
+    "n": 24,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+     0.1797,
+     0.5329
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 3,
+    "n": 12,
+    "rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ]
+   },
+   "indirim_fiyat|B|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 4,
+    "n": 12,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+     0.1381,
+     0.6094
+    ]
+   },
+   "indirim_fiyat|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson95": [
+     0.2152,
+     0.7848
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 3,
+    "n": 12,
+    "rate": 0.25,
+    "wilson95": [
+     0.0889,
+     0.5323
+    ]
+   },
+   "indirim_fiyat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson95": [
+     0.1368,
+     0.6943
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 10,
+    "n": 36,
+    "rate": 0.2777777777777778,
+    "wilson95": [
+     0.1585,
+     0.4399
+    ]
+   },
+   "indirim_fiyat|all|negative_on_violation": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 9,
+    "n": 24,
+    "rate": 0.375,
+    "wilson95": [
+     0.2116,
+     0.5729
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "ispat|B|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "ispat|C|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ispat|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 4,
+    "n": 24,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.0668,
+     0.3585
+    ]
+   },
+   "ispat|all|negative_on_violation": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 1,
+    "n": 12,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0149,
+     0.3539
+    ]
+   },
+   "ortulu_reklam|B|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|C|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 1,
+    "n": 36,
+    "rate": 0.027777777777777776,
+    "wilson95": [
+     0.0049,
+     0.1417
+    ]
+   },
+   "ortulu_reklam|all|negative_on_violation": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "sunum|B|negative_on_violation": {
+    "errors": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 6,
+    "n": 12,
+    "rate": 0.5,
+    "wilson95": [
+     0.2538,
+     0.7462
+    ]
+   },
+   "sunum|C|negative_on_violation": {
+    "errors": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 2,
+    "n": 12,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.047,
+     0.448
+    ]
+   },
+   "sunum|D|negative_on_violation": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 10,
+    "n": 36,
+    "rate": 0.2777777777777778,
+    "wilson95": [
+     0.1585,
+     0.4399
+    ]
+   },
+   "sunum|all|negative_on_violation": {
+    "errors": 5,
+    "n": 12,
+    "rate": 0.4166666666666667,
+    "wilson95": [
+     0.1933,
+     0.6805
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 5,
+    "n": 24,
+    "rate": 0.20833333333333334,
+    "wilson95": [
+     0.0924,
+     0.4047
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0191,
+    "ci95": [
+     0.0,
+     0.1158
+    ],
+    "population": 1374
+   },
+   "genel|positive": {
+    "rate": 0.3749,
+    "ci95": [
+     0.1596,
+     0.5903
+    ],
+    "population": 10593
+   },
+   "haksiz_uygulama|negative_on_violation": {
+    "rate": 0.3383,
+    "ci95": [
+     0.0609,
+     0.6157
+    ],
+    "population": 8066
+   },
+   "haksiz_uygulama|positive": {
+    "rate": 0.3472,
+    "ci95": [
+     0.159,
+     0.5355
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|negative_on_violation": {
+    "rate": 0.0849,
+    "ci95": [
+     0.0,
+     0.3403
+    ],
+    "population": 8480
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.3987,
+    "ci95": [
+     0.1945,
+     0.603
+    ],
+    "population": 1158
+   },
+   "ispat|negative_on_violation": {
+    "rate": 0.1505,
+    "ci95": [
+     0.0,
+     0.4135
+    ],
+    "population": 4810
+   },
+   "ispat|positive": {
+    "rate": 0.173,
+    "ci95": [
+     0.0,
+     0.4391
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|negative_on_violation": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.245
+    ],
+    "population": 9205
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0153,
+    "ci95": [
+     0.0,
+     0.1763
+    ],
+    "population": 433
+   },
+   "sunum|negative_on_violation": {
+    "rate": 0.4138,
+    "ci95": [
+     0.1594,
+     0.6681
+    ],
+    "population": 9087
+   },
+   "sunum|positive": {
+    "rate": 0.2123,
+    "ci95": [
+     0.0174,
+     0.4073
+    ],
+    "population": 551
+   }
+  }
+ },
+ "procedural_clear": {
+  "counts": {
+   "all|A|all": {
+    "errors": 1,
+    "n": 6,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ]
+   },
+   "all|B|all": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "all|C|all": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "all|D|all": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "all|all|all": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   },
+   "all|all|clear": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   },
+   "genel|A|all": {
+    "errors": 1,
+    "n": 6,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ]
+   },
+   "genel|A|clear": {
+    "errors": 1,
+    "n": 6,
+    "rate": 0.16666666666666666,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ]
+   },
+   "genel|B|all": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|B|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|C|all": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|C|clear": {
+    "errors": 0,
+    "n": 14,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2153
+    ]
+   },
+   "genel|D|all": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|D|clear": {
+    "errors": 1,
+    "n": 14,
+    "rate": 0.07142857142857142,
+    "wilson95": [
+     0.0127,
+     0.3147
+    ]
+   },
+   "genel|all|all": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   },
+   "genel|all|clear": {
+    "errors": 3,
+    "n": 48,
+    "rate": 0.0625,
+    "wilson95": [
+     0.0215,
+     0.1684
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "genel|clear": {
+    "rate": 0.0542,
+    "ci95": [
+     0.0,
+     0.1607
+    ],
+    "population": 1374
+   }
+  }
+ },
+ "incidental_positive": {
+  "counts": {
+   "all|B|all": {
+    "errors": 5,
+    "n": 36,
+    "rate": 0.1388888888888889,
+    "wilson95": [
+     0.0608,
+     0.2866
+    ]
+   },
+   "all|C|all": {
+    "errors": 3,
+    "n": 36,
+    "rate": 0.08333333333333333,
+    "wilson95": [
+     0.0287,
+     0.2183
+    ]
+   },
+   "all|D|all": {
+    "errors": 5,
+    "n": 36,
+    "rate": 0.1388888888888889,
+    "wilson95": [
+     0.0608,
+     0.2866
+    ]
+   },
+   "all|all|all": {
+    "errors": 13,
+    "n": 108,
+    "rate": 0.12037037037037036,
+    "wilson95": [
+     0.0717,
+     0.1951
+    ]
+   },
+   "all|all|positive": {
+    "errors": 13,
+    "n": 108,
+    "rate": 0.12037037037037036,
+    "wilson95": [
+     0.0717,
+     0.1951
+    ]
+   },
+   "haksiz_uygulama|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "haksiz_uygulama|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "haksiz_uygulama|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "indirim_fiyat|B|all": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "indirim_fiyat|B|positive": {
+    "errors": 1,
+    "n": 8,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ]
+   },
+   "indirim_fiyat|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "indirim_fiyat|all|all": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "indirim_fiyat|all|positive": {
+    "errors": 1,
+    "n": 24,
+    "rate": 0.041666666666666664,
+    "wilson95": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "ispat|B|all": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|B|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|all": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|C|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|all": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|D|positive": {
+    "errors": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4899
+    ]
+   },
+   "ispat|all|all": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ispat|all|positive": {
+    "errors": 0,
+    "n": 12,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.2425
+    ]
+   },
+   "ortulu_reklam|B|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|B|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|C|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|all": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|D|positive": {
+    "errors": 0,
+    "n": 8,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.3244
+    ]
+   },
+   "ortulu_reklam|all|all": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "ortulu_reklam|all|positive": {
+    "errors": 0,
+    "n": 24,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.138
+    ]
+   },
+   "sunum|B|all": {
+    "errors": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson95": [
+     0.2152,
+     0.7848
+    ]
+   },
+   "sunum|B|positive": {
+    "errors": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson95": [
+     0.2152,
+     0.7848
+    ]
+   },
+   "sunum|C|all": {
+    "errors": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson95": [
+     0.1368,
+     0.6943
+    ]
+   },
+   "sunum|C|positive": {
+    "errors": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson95": [
+     0.1368,
+     0.6943
+    ]
+   },
+   "sunum|D|all": {
+    "errors": 5,
+    "n": 8,
+    "rate": 0.625,
+    "wilson95": [
+     0.3057,
+     0.8632
+    ]
+   },
+   "sunum|D|positive": {
+    "errors": 5,
+    "n": 8,
+    "rate": 0.625,
+    "wilson95": [
+     0.3057,
+     0.8632
+    ]
+   },
+   "sunum|all|all": {
+    "errors": 12,
+    "n": 24,
+    "rate": 0.5,
+    "wilson95": [
+     0.3143,
+     0.6857
+    ]
+   },
+   "sunum|all|positive": {
+    "errors": 12,
+    "n": 24,
+    "rate": 0.5,
+    "wilson95": [
+     0.3143,
+     0.6857
+    ]
+   }
+  },
+  "weighted_by_stratum": {
+   "haksiz_uygulama|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.149
+    ],
+    "population": 1572
+   },
+   "indirim_fiyat|positive": {
+    "rate": 0.0242,
+    "ci95": [
+     0.0,
+     0.1811
+    ],
+    "population": 1158
+   },
+   "ispat|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.2451
+    ],
+    "population": 4828
+   },
+   "ortulu_reklam|positive": {
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1601
+    ],
+    "population": 433
+   },
+   "sunum|positive": {
+    "rate": 0.5392,
+    "ci95": [
+     0.3308,
+     0.7476
+    ],
+    "population": 551
+   }
+  }
+ }
+}

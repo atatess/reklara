@@ -1,0 +1,15 @@
+{
+  "name": "reklara-motion",
+  "private": true,
+  "type": "module",
+  "description": "Pitch films for Reklara: HTML animations driven by seek(t), rendered to MP4 with Playwright and ffmpeg.",
+  "scripts": {
+    "render:a": "node render.mjs film-a.html ../Reklara-film-dm.mp4 --fps 60 --sub 4 --hisub 16 --hi 5.05-5.95,11.95-12.8,18.45-19.35,20.45-21.45",
+    "sound:a": "node sound.mjs --music audio/music.mp3 --video ../Reklara-film-dm.mp4 --out ../Reklara-film-dm-sound.mp4",
+    "render:b":"node render.mjs film-b.html ../Reklara-film-promo.mp4 --fps 60 --sub 4"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "playwright": "^1.49.0"
+  }
+}
